@@ -1,0 +1,1004 @@
+customerid,subscription_start_date,subscription_type,renewal_date,plan_type,contract_type,cancellation_date,cancellation_reason,monthly_charges,cltv,churn_score,churn_or_not,customer_name,country,state,gender,dob,complaint_date,escalations,csat_score,complain_count
+0002-ORFBO,2021-03-15,Refferal,2025-03-15,Standard,Annual,,,13.99,627,12.0,0,keshav,India,Maharashtra,Male,1982-04-12 00:00:00,,,,
+0003-MKNFE,2020-08-01,Paid,2024-08-01,Premium,Annual,2024-09-10,Switched to competitor,12.99,1150,91.0,1,raghav,India,Karnataka,Male,1995-11-23 00:00:00,2024-08-28,N,60,2.0
+0004-TLHLJ,2022-11-20,Organic,2025-11-20,Basic,Monthly,,,6.99,210,34.0,0,lalita,India,Delhi,Female,1978-02-15 00:00:00,,,,
+0011-IGKFF,2019-05-10,Paid,2025-05-10,Premium,Annual,,,22.99,1725,8.0,0,mohan,India,Nagaland,Male,2001-08-30 00:00:00,,,,
+0013-EXCHZ,2023-01-05,Refferal,2024-01-05,Standard,Monthly,2024-02-28,Too expensive,13.99,195,88.0,1,mira,India,Delhi,Female,1990-05-05 00:00:00,2024-01-20,Y,20,1.0
+0013-MHZWF,2022-06-18,Paid,2025-06-18,Standard,Annual,,,17.99,720,22.0,0,durga,India,Delhi,Female,1988-12-10 00:00:00,2025-03-18,N,90,1.0
+0013-SMEOE,2021-09-30,Refferal,2024-09-30,Basic,Monthly,2024-11-15,Not enough content,8.99,230,79.0,1,mina,India,Meghalaya,Female,1976-09-21 00:00:00,2024-11-01,N,30,1.0
+0014-BMAQU,2020-02-14,Organic,2025-02-14,Premium,Annual,,,22.99,1840,5.0,0,madan,India,Rajasthan,Male,1999-03-14 00:00:00,,,,
+0015-UOCOJ,2023-07-22,Organic,2024-07-22,Standard,Monthly,,,13.99,240,34.0,0,maya,Nepal,Kathmandu,Female,1985-07-07 00:00:00,,,,
+0016-QLJIS,2022-04-03,Organic,2025-04-03,Basic,Annual,,,6.99,335,41.0,0,arjun,Nepal,Kathmandu,Male,1993-10-29 00:00:00,,,,
+0017-DINOC,2021-12-01,Organic,2025-12-01,Premium,Annual,,,22.99,1610,14.0,0,shiva,India,Maharashtra,Male,1997-01-22 00:00:00,,,,
+0017-IUDMW,2023-03-17,Refferal,2024-03-17,Standard,Monthly,2024-05-01,Poor streaming quality,7.99,270,83.0,1,rangadevi,India,Karnataka,Female,1981-06-18 00:00:00,2024-04-10,Y,25,1.0
+0018-NYROU,2020-10-09,Organic,2025-10-09,Standard,Annual,,,13.99,980,19.0,0,chitra,India,Telangana,Female,2004-12-01 00:00:00,,,,
+0019-EFAEP,2022-08-25,Refferal,2024-08-25,Basic,Monthly,2024-10-31,Switched to competitor,12.99,160,76.0,1,raju,India,Meghalaya,Female,1992-04-25 00:00:00,2024-09-27,Y,30,1.0
+0019-GFNTW,2019-11-11,Paid,2025-11-11,Premium,Annual,,,92.99,2185,3.0,0,Madhav,India,Uttar Pradesh,Male,1979-11-11 00:00:00,,,,
+0020-INWCK,2023-05-06,Organic,2025-05-06,Standard,Monthly,,,13.99,640,58.0,0,parvati,India,Delhi,Female,1986-02-28 00:00:00,,,,
+0020-JDNXP,2022-01-19,Organic,2024-01-19,Premium,Annual,,,20.99,550,62.0,0,rikim,India,Meghalaya,Female,1994-08-19 00:00:00,,,,
+0021-IKXGC,2021-07-07,Paid,2025-07-07,Standard,Annual,,,13.99,840,27.0,0,vishakha,India,Rajasthan,Female,2000-09-02 00:00:00,,,,
+0022-TCJCI,2023-09-14,Refferal,2024-09-14,Basic,Monthly,2024-09-14,Forgot to cancel trial,16.99,42,99.0,1,raghvendra,India,Telangana,Male,1983-12-30 00:00:00,2024-09-14,N,90,2.0
+0023-HGHWL,2020-06-23,Organic,2025-06-23,Premium,Annual,,,22.99,1955,7.0,0,rishabh,India,Uttar Pradesh,Male,1991-05-14 00:00:00,,,,
+0023-UYUPN,2022-12-31,Paid,2025-12-31,Standard,Monthly,,,13.99,790,47.0,0,sudevi,India,Maharashtra,Female,1977-10-06 00:00:00,,,,
+CUST-00001,2026-06-25,Paid,2027-01-25,Basic,Annual,,,24.79,722,59.0,0,Vivaan Sharma,India,Delhi,Male,1994-08-27 05:03:54,2026-02-18,N,67,2.0
+CUST-00002,2025-07-11,Paid,2026-05-17,Standard,Annual,,,48.56,759,35.0,0,Rahul Gupta,India,Uttar Pradesh,Female,1988-02-03 23:03:25,,,,
+CUST-00003,2021-03-02,Paid,2021-11-27,Standard,Annual,,,28.45,415,5.0,0,Priya Sharma,India,Maharashtra,Male,1990-12-31 17:04:09,2024-11-21,N,62,2.0
+CUST-00004,2024-04-02,Organic,2024-10-10,Standard,Monthly,2025-11-21,Forgot to cancel trial,37.36,777,46.0,1,Rohan Patel,Nepal,Maharashtra,Female,1992-12-26 09:10:00,,,,
+CUST-00005,2024-04-13,Organic,2025-03-20,Basic,Monthly,,,24.11,421,44.0,0,Nisha Joshi,India,Tamil Nadu,Female,2002-06-23 17:09:32,2023-12-16,N,78,1.0
+CUST-00005,2024-04-13,Organic,2025-03-20,Basic,Monthly,,,24.11,421,44.0,0,Nisha Joshi,India,Tamil Nadu,Female,2002-06-23 17:09:32,2023-12-16,N,78,1.0
+CUST-00006,2021-05-17,Refferal,2022-01-04,Premium,Monthly,,,31.48,580,49.0,0,Riya Khan,India,Bihar,Female,1965-08-08 04:21:57,,,,
+CUST-00007,2024-07-28,Organic,2024-10-26,Standard,Monthly,2026-08-07,Switched to competitor,81.02,772,76.0,1,Neha Patel,India,Gujarat,Female,1979-03-16 19:30:29,,,,
+CUST-00008,2023-11-12,Referral,2024-07-28,Basic,Monthly,,,60.83,685,36.0,0,Riya Das,India,Tamil Nadu,Male,1970-07-12 22:49:10,2026-03-26,N,76,3.0
+CUST-00009,2024-09-30,Organic,2025-09-01,Basic,Monthly,,,15.05,430,42.0,0,Nisha Yadav,India,Maharashtra,Male,2000-07-19 13:36:22,2022-10-01,Y,31,1.0
+CUST-00010,2022-08-21,Referral,2023-06-22,Standard,Annual,2022-11-23,Switched to competitor,81.59,775,39.0,1,Priya Mehta,India,Karnataka,Male,1984-04-16 00:28:05,2024-09-08,Y,47,1.0
+CUST-00011,2022-05-29,Organic,2023-01-26,Basic,Annual,,,92.11,1933,38.0,0,Nisha Singh,India,Rajasthan,Male,1964-06-03 22:21:20,2024-10-03,Y,44,3.0
+CUST-00012,2025-01-17,Refferal,2025-08-24,Basic,Monthly,2025-07-06,Not enough content,89.59,2204,99.0,1,Rahul Rao,India,Haryana,Female,1991-02-23 03:23:24,2024-12-17,N,66,1.0
+CUST-00013,2024-12-19,Paid,2025-07-30,Basic,Annual,,,84.59,699,27.0,0,Rahul Gupta,India,Bihar,Male,1961-12-07 01:14:14,2025-03-25,Y,57,1.0
+CUST-00014,2021-11-21,Organic,2022-09-14,Basic,Monthly,2022-09-06,Too expensive,99.31,1281,66.0,1,Ananya Singh,India,Telangana,Male,1972-05-03 07:12:36,2024-10-06,N,87,1.0
+CUST-00015,2022-03-11,Paid,2023-01-01,Standard,Monthly,2024-03-26,Not enough content,64.01,1043,48.0,1,Simran Rao,India,Karnataka,Male,1992-06-17 10:03:10,2023-09-08,N,77,1.0
+CUST-00016,2024-03-22,Paid,2024-07-29,Standard,Monthly,2026-05-10,Too expensive,96.74,1853,83.0,1,Rohan Mehta,India,Telangana,Male,1982-10-08 16:50:32,2025-02-12,N,66,2.0
+CUST-00017,2025-07-22,Organic,2026-03-04,Basic,Monthly,2025-09-18,Forgot to cancel trial,95.54,1482,80.0,1,Nisha Mishra,India,Uttar Pradesh,Male,1994-03-31 03:36:49,2026-03-28,N,75,1.0
+CUST-00018,2022-02-10,Organic,2022-06-30,Standard,Monthly,2022-08-25,Customer service issue,40.24,896,52.0,1,Arjun Joshi,India,Karnataka,Male,1985-09-14 01:49:16,,,,
+CUST-00019,2022-03-16,Paid,2022-09-20,Basic,Monthly,,,88.11,1144,58.0,0,Isha Joshi,India,West Bengal,Male,1997-12-08 12:07:33,,,,
+CUST-00020,2025-06-10,Referral,2025-09-15,Basic,Monthly,2026-01-28,Not enough content,81.94,701,69.0,1,Aarav Singh,Nepal,Uttar Pradesh,Male,1985-04-25 08:00:16,,,,
+CUST-00021,2024-10-30,Organic,2025-08-17,Basic,Monthly,2026-01-01,Switched to competitor,80.48,647,85.0,1,Riya Gupta,India,Telangana,Female,1962-07-22 20:31:43,,,,
+CUST-00022,2025-12-16,Referral,2026-12-13,Standard,Annual,2026-03-13,Forgot to cancel trial,90.97,1419,91.0,1,Rohan Singh,India,Telangana,Male,1963-03-17 06:08:20,2025-06-08,N,73,2.0
+CUST-00023,2025-04-22,Organic,2025-11-08,Premium,Monthly,,,46.41,741,55.0,0,Arjun Verma,India,West Bengal,Male,1994-12-17 05:51:52,2022-03-21,N,85,1.0
+CUST-00024,2026-03-29,Organic,2027-02-12,Standard,Monthly,2026-07-27,Too expensive,47.79,1380,64.0,1,Rahul Rao,India,Delhi,Female,1961-09-26 10:57:22,2025-05-09,Y,47,1.0
+CUST-00025,2022-01-15,Paid,2022-10-18,Basic,Monthly,,,68.67,617,45.0,0,Aarav Singh,India,Maharashtra,Male,1976-12-10 18:58:28,,,,
+CUST-00026,2022-06-30,Organic,2022-08-20,Basic,Monthly,,,77.18,1517,43.0,0,Vivaan Mehta,India,Bihar,Male,1960-09-21 16:20:55,,,,
+CUST-00027,2022-04-23,Organic,2022-05-31,Basic,Monthly,,,89.53,1854,74.0,0,Kabir Yadav,India,West Bengal,Female,1973-08-25 15:46:33,,,,
+CUST-00028,2021-04-22,Paid,2022-02-25,Premium,Monthly,2022-03-11,Forgot to cancel trial,89.19,2086,83.0,1,Ananya Yadav,India,Tamil Nadu,Male,1986-10-12 16:07:40,,,,
+CUST-00029,2025-04-13,Organic,2025-08-12,Basic,Monthly,,,75.75,1670,56.0,0,Isha Patel,India,Bihar,Female,1967-10-14 19:42:28,,,,
+CUST-00030,2024-08-21,Organic,2025-06-20,Premium,Monthly,,,96.24,787,73.0,0,Riya Patel,India,Maharashtra,Male,1980-12-21 19:12:36,2022-08-24,N,70,1.0
+CUST-00031,2021-06-22,Paid,2022-06-08,Standard,Annual,2023-12-13,Forgot to cancel trial,28.53,625,43.0,1,Nisha Das,India,Maharashtra,Female,2004-10-26 12:21:31,,,,
+CUST-00032,2022-02-02,Paid,2022-04-19,Standard,Monthly,,,95.67,1444,,0,Ananya Mishra,India,Tamil Nadu,Female,1963-03-04 15:27:04,2026-04-02,N,60,2.0
+CUST-00033,2022-01-18,Referral,2022-04-05,Premium,Monthly,,,18.57,464,51.0,0,Kabir Yadav,India,Maharashtra,Female,1962-11-12 08:59:38,2025-01-12,N,65,2.0
+CUST-00034,2023-03-20,Paid,2023-08-19,Basic,Monthly,2025-03-07,Too expensive,61.33,745,70.0,1,Aisha Rao,India,Haryana,Female,1972-03-16 05:31:37,,,,
+CUST-00035,2023-07-04,Paid,2023-10-05,Standard,Monthly,,,20.84,495,33.0,0,Kabir Yadav,India,Maharashtra,Male,1997-03-19 16:53:22,2026-03-04,N,86,1.0
+CUST-00036,2022-08-04,Organic,2022-12-13,Basic,Monthly,,,62.41,1358,53.0,0,Neha Gupta,India,Madhya Pradesh,Female,1978-04-05 16:33:35,,,,
+CUST-00037,2026-02-10,Referral,2026-06-09,Premium,Monthly,2026-08-21,Forgot to cancel trial,46.93,1049,78.0,1,Arjun Mehta,India,Haryana,Male,1988-10-10 17:31:58,,,,
+CUST-00038,2022-03-04,Organic,2022-04-19,Standard,Monthly,,,20.09,238,39.0,0,Rohan Verma,India,Gujarat,Female,1961-07-10 16:40:04,,,,
+CUST-00039,2024-02-02,Organic,2024-04-04,Basic,Monthly,2026-03-05,Poor streaming quality,69.38,1576,80.0,1,Karan Joshi,India,Uttar Pradesh,Female,1993-01-28 18:46:20,2024-08-23,N,62,1.0
+CUST-00040,2023-05-30,Referral,2023-09-19,Premium,Monthly,2023-12-16,Not enough content,76.6,1855,57.0,1,Rohan Das,India,Telangana,Male,1963-01-13 05:04:31,2026-08-12,N,70,2.0
+CUST-00041,2023-02-18,Referral,2023-04-07,Basic,Monthly,2025-01-13,Switched to competitor,28.14,528,85.0,1,Pooja Mehta,India,Karnataka ,Male,1992-01-10 18:46:55,,,,
+CUST-00042,2025-07-16,Paid,2026-02-25,Basic,Monthly,2025-12-24,Switched to competitor,73.41,1137,86.0,1,Simran Patel,India,West Bengal,Male,1966-08-28 04:50:54,2022-10-18,N,49,1.0
+CUST-00043,2026-05-18,Organic,2026-09-21,Standard,Monthly,,,28.57,333,29.0,0,Aditya Sharma,India,Haryana,Female,1998-08-18 05:30:02,,,,
+CUST-00044,2021-01-12,Organic,2021-09-09,Standard,Annual,,,24.94,359,22.0,0,Simran Das,India,Madhya Pradesh,Female,1973-04-29 05:48:57,,,,
+CUST-00045,2023-07-20,Paid,2024-06-27,Premium,Annual,,,25.81,640,39.0,0,Sneha Verma,India,Uttar Pradesh,Male,1968-04-08 19:21:18,2026-02-16,N,81,2.0
+CUST-00046,2021-08-28,Referral,2022-05-05,Standard,Annual,,,65.11,1107,6.0,0,Rohan Sharma,India,Tamil Nadu,Female,1975-02-25 01:58:29,,,,
+CUST-00047,2023-05-21,Paid,2023-10-27,Standard,Monthly,,,80.74,1894,39.0,0,Aarav Gupta,India,Maharashtra,Female,1960-01-14 13:16:53,2024-12-03,N,72,3.0
+CUST-00048,2024-05-23,Organic,2024-11-13,Basic,Monthly,2025-10-03,Switched to competitor,64.92,1576,72.0,1,Ananya Sharma,India,Madhya Pradesh,Male,1967-06-06 23:04:08,,,,
+CUST-00049,2023-04-07,Organic,2023-05-17,Basic,Monthly,2025-09-05,Too expensive,83.4,1904,99.0,1,Nisha Patel,India,Bihar,Female,1986-12-07 09:56:30,,,,
+CUST-00050,2022-09-13,Paid,2023-05-10,Premium,Monthly,,,64.45,1471,37.0,0,Kabir Mehta,India,Delhi,Male,1973-07-14 14:36:38,2024-01-01,N,59,1.0
+CUST-00051,2022-09-19,Paid,2022-11-10,Basic,Monthly,,,82.36,1766,70.0,0,Pooja Singh,India,Gujarat,Female,1975-12-04 00:29:39,2026-02-12,N,69,1.0
+CUST-00052,2022-08-25,Organic,2023-04-26,Standard,Monthly,,,97.95,1901,59.0,0,Aarav Sharma,India,Maharashtra,Male,1996-04-28 14:59:25,,,,
+CUST-00053,2022-10-16,Organic,2023-07-21,Basic,Monthly,,,47,581,46.0,0,Riya Verma,India,Haryana,Female,1965-07-27 13:38:44,2024-03-22,N,70,1.0
+CUST-00054,2023-01-21,Organic,2023-02-23,Basic,Monthly,,,26.03,691,57.0,0,Isha Khan,India,Karnataka,Male,1977-10-24 21:05:06,2024-05-31,Y,61,1.0
+CUST-00055,2024-10-12,Organic,2025-07-11,Standard,Monthly,2025-01-29,Switched to competitor,24.77,724,,1,Sneha Sharma,India,Delhi,Male,1968-05-17 09:02:14,,,,
+CUST-00056,2021-07-12,Paid,2021-11-06,Standard,Monthly,,,64.97,1187,42.0,0,Simran Mishra,India,West Bengal,Male,1981-09-23 02:04:07,2026-06-30,N,85,2.0
+CUST-00057,2021-03-23,Organic,2022-03-15,Standard,Annual,,,60.59,1729,1.0,0,Neha Gupta,India,Madhya Pradesh,Female,1974-12-05 15:09:38,,,,
+CUST-00058,2023-11-04,Paid,2024-10-19,Premium,Monthly,,,29.02,869,47.0,0,Nisha Singh,India,West Bengal,Female,1962-01-29 19:43:32,,,,
+CUST-00059,2024-09-30,Referral,2025-09-25,Basic,Monthly,2025-01-08,Too expensive,89.73,1678,94.0,1,Neha Khan,India,West Bengal,Female,1963-02-28 08:32:11,2026-03-12,Y,36,1.0
+CUST-00060,2022-06-04,Refferal,2023-01-15,Standard,Annual,2024-04-17,Switched to competitor,96.23,2303,52.0,1,Kabir Khan,India,West Bengal,Male,1998-05-09 23:09:53,2024-04-02,N,55,2.0
+CUST-00060,2022-06-04,Refferal,2023-01-15,Standard,Annual,2024-04-17,Switched to competitor,96.23,2303,52.0,1,Kabir Khan,India,West Bengal,Male,1998-05-09 23:09:53,2024-04-02,N,55,2.0
+CUST-00061,2022-02-08,Referral,2022-05-14,Basic,Monthly,,,35.02,776,71.0,0,Aditya Sharma,India,Telangana,Male,1962-07-24 10:12:33,2022-06-29,Y,40,1.0
+CUST-00062,2024-06-07,Organic,2025-02-08,Standard,Monthly,,,30.99,410,56.0,0,Rohan Verma,India,Rajasthan,Female,1995-03-22 14:47:34,2023-05-17,N,89,1.0
+CUST-00063,2023-02-11,Organic,2023-10-05,Basic,Annual,,,31.6,286,32.0,0,Karan Rao,India,Tamil Nadu,Female,2001-03-21 19:22:49,2026-06-14,N,63,2.0
+CUST-00064,2025-01-17,Organic,2025-10-04,Standard,Monthly,,,46.7,839,38.0,0,Aditya Sharma,India,Tamil Nadu,Male,1980-12-17 01:24:17,2025-11-26,N,100,3.0
+CUST-00065,2021-10-22,Paid,2022-03-04,Basic,Monthly,2024-04-18,Poor streaming quality,87.22,2208,74.0,1,Vivaan Mehta,India,Haryana,Female,1974-01-16 17:17:55,,,,
+CUST-00066,2021-09-01,Organic,2022-08-09,Premium,Annual,2023-09-25,Customer service issue,64.84,983,21.0,1,Kabir Patel,India,Telangana,Male,1994-12-07 13:14:09,2023-02-20,N,80,1.0
+CUST-00067,2024-01-15,Organic,2024-07-16,Premium,Annual,,,18.87,477,21.0,0,Aarav Singh,India,Tamil Nadu,Male,2004-03-13 22:38:59,,,,
+CUST-00068,2023-02-27,Organic,2023-04-10,Premium,Annual,2023-09-18,Poor streaming quality,54.14,1213,45.0,1,Karan Patel,India,Karnataka,Male,1965-06-02 08:11:58,2026-01-22,N,91,2.0
+CUST-00069,2025-01-03,Organic,2025-05-16,Basic,Annual,,,20.85,486,59.0,0,Priya Yadav,India,Tamil Nadu,Male,2003-05-25 08:04:03,2025-09-15,N,87,3.0
+CUST-00070,2023-10-13,Paid,2024-06-02,Premium,Monthly,,,48.33,690,55.0,0,Neha Rao,India,Madhya Pradesh,Female,2002-06-20 06:11:44,,,,
+CUST-00071,2022-12-13,Paid,2023-05-01,Basic,Annual,,,48.1,882,20.0,0,Priya Singh,India,Delhi,Male,1966-06-01 07:14:17,,,,
+CUST-00072,2021-11-17,Paid,2022-01-12,Basic,Monthly,2022-04-27,Switched to competitor,69.4,833,51.0,1,Kabir Singh,India,Madhya Pradesh,Male,1962-06-18 16:17:28,2023-03-01,N,71,1.0
+CUST-00073,2021-11-24,Referral,2022-01-27,Basic,Monthly,2025-03-26,Too expensive,60.79,816,70.0,1,Ananya Gupta,India,Delhi,Female,1992-03-03 11:54:00,2023-02-13,N,49,1.0
+CUST-00074,2025-02-25,Organic,2026-02-06,Basic,Annual,2026-04-09,Customer service issue,89.09,889,71.0,1,Simran Patel,India,West Bengal,Male,1963-06-30 13:24:38,2023-02-10,N,100,2.0
+CUST-00075,2022-03-31,Organic,2022-09-16,Standard,Annual,,,14.41,155,22.0,0,Riya Mishra,India,Tamil Nadu,Male,1987-01-13 19:53:59,2024-07-27,N,100,1.0
+CUST-00076,2023-10-06,Organic,2024-06-04,Basic,Annual,,,80.33,1015,49.0,0,Rahul Gupta,India,Karnataka,Male,1962-11-30 08:03:01,,,,
+CUST-00077,2025-06-30,Paid,2025-09-08,Basic,Monthly,2025-11-04,Customer service issue,14.96,311,70.0,1,Sneha Singh,India,Rajasthan,Male,1991-01-29 11:24:25,,,,
+CUST-00078,2025-12-07,Paid,2026-01-07,Standard,Monthly,2026-02-26,Forgot to cancel trial,39.46,699,76.0,1,Kabir Das,India,Tamil Nadu,Female,1970-06-05 07:16:08,,,,
+CUST-00079,2022-06-22,Organic,2023-03-04,Premium,Monthly,2025-06-17,Too expensive,89.52,1242,49.0,1,Neha Sharma,India,Gujarat,Male,1964-04-29 23:53:11,2026-06-05,N,71,3.0
+CUST-00080,2021-08-09,Refferal,2022-05-22,Standard,Monthly,,,73.06,1969,79.0,0,Neha Patel,India,Haryana,Male,1962-12-30 21:17:45,,,,
+CUST-00081,2025-04-04,Organic,2026-01-26,Standard,Annual,,,27.95,547,8.0,0,Riya Mishra,India,Uttar Pradesh,Female,1968-06-26 04:09:46,,,,
+CUST-00082,2024-10-11,Organic,2025-04-06,Basic,Annual,,,55.69,1576,45.0,0,Arjun Verma,India,Madhya Pradesh,Male,1984-05-01 19:17:15,,,,
+CUST-00083,2022-10-27,Paid,2023-05-13,Premium,Monthly,,,75.8,1665,51.0,0,Ananya Sharma,India,Tamil Nadu,Female,1963-06-13 15:11:34,2024-08-27,N,37,1.0
+CUST-00084,2024-04-06,Referral,2024-07-22,Basic,Monthly,2025-05-24,Not enough content,94.54,789,79.0,1,Rohan Verma,India,Haryana,Male,1996-02-07 03:57:26,2023-10-11,N,52,1.0
+CUST-00085,2022-01-14,Paid,2022-03-28,Basic,Monthly,,,68.18,1916,51.0,0,Aarav Das,India,Maharashtra,Female,1987-03-09 13:11:42,2025-07-04,N,82,1.0
+CUST-00086,2024-11-07,Refferal,2025-06-27,Basic,Monthly,2025-05-12,Forgot to cancel trial,15.14,407,77.0,1,Vivaan Sharma,India,Haryana,Female,1973-05-18 10:57:00,,,,
+CUST-00087,2024-12-30,Organic,2025-09-28,Standard,Monthly,,,56.46,1241,54.0,0,Simran Gupta,India,Rajasthan,Male,2004-05-24 14:39:43,,,,
+CUST-00088,2022-08-24,Paid,2022-12-04,Basic,Annual,2023-10-20,Poor streaming quality,26.3,520,67.0,1,Pooja Sharma,India,Rajasthan,Male,1989-08-19 18:02:07,,,,
+CUST-00089,2023-07-30,Referral,2023-10-02,Standard,Monthly,,,17.15,308,68.0,0,Aditya Verma,India,Rajasthan,Male,1990-03-28 17:42:30,2024-04-23,N,57,1.0
+CUST-00090,2022-11-02,Paid,2023-07-19,Basic,Annual,2025-12-27,Not enough content,65.06,1211,56.0,1,Aisha Joshi,India,Bihar,Male,1967-10-29 23:39:17,,,,
+CUST-00091,2021-03-04,Organic,2021-11-14,Standard,Monthly,,,80.58,2008,81.0,0,Neha Gupta,India,Bihar,Female,1991-12-26 01:50:17,2023-11-18,Y,70,1.0
+CUST-00092,2021-09-13,Refferal,2022-04-08,Standard,Annual,2023-07-28,Customer service issue,16.13,311,44.0,1,Vivaan Mehta,India,Gujarat,Male,1985-02-28 21:50:39,,,,
+CUST-00093,2026-04-11,Organic,2027-02-14,Basic,Monthly,,,81.16,964,79.0,0,Kabir Joshi,India,Uttar Pradesh,Male,2004-04-21 15:21:13,,,,
+CUST-00094,2023-07-05,Organic,2023-11-11,Standard,Annual,2024-08-08,Not enough content,74.45,691,57.0,1,Aisha Rao,India,Haryana,Male,1981-07-05 08:43:30,2023-07-20,N,79,1.0
+CUST-00095,2021-10-24,Referral,2022-01-30,Standard,Monthly,,,78.41,845,47.0,0,Neha Sharma,India,Karnataka,Male,1990-07-05 19:08:58,,,,
+CUST-00096,2021-03-30,Referral,2021-12-23,Standard,Annual,,,34.28,464,28.0,0,Rohan Rao,India,Maharashtra,Male,1975-05-08 19:04:39,2022-03-13,N,67,1.0
+CUST-00097,2022-12-11,Refferal,2023-04-08,Basic,Annual,2023-10-24,Too expensive,47.23,760,59.0,1,Priya Joshi,India,Bihar,Male,1961-10-22 10:11:01,,,,
+CUST-00098,2026-05-27,Referral,2026-07-05,Standard,Monthly,2026-07-09,Forgot to cancel trial,23.41,647,65.0,1,Neha Verma,India,Rajasthan,Male,1965-10-03 10:32:01,2023-04-11,N,74,2.0
+CUST-00099,2023-02-12,Organic,2023-11-01,Basic,Monthly,2025-02-01,Too expensive,33.77,448,79.0,1,Simran Yadav,India,Bihar,Female,1999-01-06 02:29:50,2025-07-30,N,100,3.0
+CUST-00100,2026-06-29,Referral,2026-12-27,Basic,Monthly,,,39.33,591,68.0,0,Nisha Rao,India,Telangana,Male,1993-03-19 18:25:00,,,,
+CUST-00101,2023-09-10,Paid,2024-05-07,Basic,Annual,,,40.78,526,33.0,0,Rohan Singh,India,Maharashtra,Male,1976-05-29 20:27:25,,,,
+CUST-00102,2025-03-14,Paid,2026-01-11,Standard,Monthly,2025-12-23,Forgot to cancel trial,28.22,565,21.0,1,Kabir Das,India,Delhi,Female,1991-05-27 10:46:12,,,,
+CUST-00103,2025-04-26,Organic,2025-08-20,Basic,Monthly,2025-09-12,Switched to competitor,29.41,635,98.0,1,Ananya Patel,India,West Bengal,Female,1960-03-12 17:17:29,2024-04-17,N,45,1.0
+CUST-00104,2021-02-26,Referral,2021-10-01,Standard,Monthly,2024-09-29,Switched to competitor,91.42,1802,69.0,1,Nisha Joshi,India,Tamil Nadu,Male,1961-09-03 02:45:51,,,,
+CUST-00105,2021-01-13,Paid,2021-07-27,Basic,Monthly,2021-09-02,Too expensive,81.19,2350,69.0,1,Simran Das,India,Bihar,Female,1982-10-28 21:37:21,2026-05-18,N,97,2.0
+CUST-00106,2026-01-26,Referral,2026-11-12,Standard,Annual,,,42.96,1284,8.0,0,Vivaan Khan,India,Rajasthan,Female,1988-02-14 21:51:27,,,,
+CUST-00107,2026-02-15,Organic,2026-06-03,Basic,Annual,,,95.43,2522,36.0,0,Sneha Yadav,India,Bihar,Female,2002-03-01 18:41:06,2025-05-12,N,83,1.0
+CUST-00108,2021-09-24,Organic,2022-08-06,Standard,Annual,,,33.78,869,17.0,0,Aditya Singh,India,Haryana,Male,1994-03-08 18:10:04,2023-11-18,N,85,1.0
+CUST-00109,2024-07-20,Paid,2025-06-09,Standard,Annual,,,48.38,777,14.0,0,Priya Yadav,India,Gujarat,Female,1971-07-31 11:41:31,2024-08-24,N,68,1.0
+CUST-00110,2026-01-28,Organic,2026-11-10,Basic,Annual,,,83.77,1739,31.0,0,Aditya Joshi,India,Telangana,Male,1996-09-05 13:52:11,2026-04-09,N,78,2.0
+CUST-00111,2026-03-23,Paid,2026-12-16,Basic,Monthly,,,51.52,811,63.0,0,Rohan Gupta,India,Tamil Nadu,Male,1982-02-12 12:15:07,,,,
+CUST-00112,2022-08-18,Organic,2023-07-02,Standard,Annual,2024-03-09,Switched to competitor,33.4,844,73.0,1,Priya Khan,India,Delhi,Female,1997-03-03 15:17:13,2025-01-04,N,58,1.0
+CUST-00113,2025-06-29,Paid,2026-05-24,Premium,Monthly,,,45.05,531,59.0,0,Isha Singh,India,Karnataka,Female,1967-10-27 04:43:34,2025-12-12,N,59,1.0
+CUST-00114,2024-07-21,Organic,2024-09-11,Premium,Monthly,,,56.55,722,64.0,0,Pooja Sharma,India,Tamil Nadu,Female,1961-03-07 01:13:51,2023-03-27,N,67,2.0
+CUST-00115,2026-02-06,Organic,2026-08-28,Basic,Annual,,,66.99,593,27.0,0,Riya Sharma,India,Karnataka,Male,1962-08-06 05:40:55,,,,
+CUST-00116,2021-10-22,Paid,2022-08-01,Standard,Monthly,2025-10-11,Switched to competitor,48.28,1033,67.0,1,Sneha Khan,India,Rajasthan,Female,2004-08-03 04:00:51,,,,
+CUST-00117,2024-04-21,Organic,2025-02-01,Basic,Monthly,,,50.51,1169,61.0,0,Rahul Sharma,India,Karnataka,Male,1963-08-16 20:04:54,,,,
+CUST-00118,2021-02-19,Organic,2021-04-08,Basic,Monthly,,,35.95,290,45.0,0,Aisha Verma,India,Bihar,Female,2002-04-09 05:05:44,2024-08-29,N,83,2.0
+CUST-00119,2022-12-19,Organic,2023-09-16,Standard,Monthly,,,59.57,1146,41.0,0,Isha Mishra,India,Delhi,Female,1992-09-18 03:37:47,2023-06-14,N,77,2.0
+CUST-00120,2021-01-23,Organic,2021-05-29,Standard,Annual,,,32.08,523,38.0,0,Riya Mishra,India,Bihar,Female,1966-07-28 07:10:54,,,,
+CUST-00121,2023-06-08,Paid,2023-07-13,Standard,Monthly,,,88.46,2250,71.0,0,Rohan Mishra,India,Haryana,Male,1998-11-18 22:16:19,2024-10-13,N,70,2.0
+CUST-00122,2025-06-16,Organic,2025-10-03,Premium,Monthly,,,78.01,691,56.0,0,Pooja Singh,India,Tamil Nadu,Female,1966-06-28 05:48:14,2022-08-24,Y,21,1.0
+CUST-00123,2024-08-13,Organic,2025-05-17,Basic,Monthly,,,48.68,441,37.0,0,Aditya Rao,India,Haryana,Female,1966-06-13 06:13:59,,,,
+CUST-00124,2022-09-28,Paid,2023-08-15,Standard,Monthly,2023-02-19,Poor streaming quality,78,1688,69.0,1,Aditya Joshi,India,Uttar Pradesh,,1985-11-24 06:39:45,,,,
+CUST-00125,2023-05-07,Paid,2023-11-07,Basic,Monthly,2025-12-15,Switched to competitor,13.6,286,51.0,1,Kabir Verma,Nepal,Gujarat,Female,1972-12-21 19:17:43,,,,
+CUST-00126,2023-01-08,Paid,2023-12-26,Basic,Monthly,,,42.96,1129,56.0,0,Sneha Verma,India,Karnataka,Male,1973-01-31 23:27:46,,,,
+CUST-00127,2025-01-08,Organic,2025-05-20,Basic,Monthly,,,51.3,1079,59.0,0,Aisha Mishra,India,Haryana,Male,1968-10-10 12:06:14,,,,
+CUST-00128,2022-06-19,Referral,2023-03-30,Premium,Monthly,,,53.86,1556,43.0,0,Vivaan Gupta,India,Madhya Pradesh,Female,1987-05-06 19:45:12,2026-06-30,N,93,2.0
+CUST-00129,2021-07-04,Organic,2021-12-28,Standard,Monthly,,,78.13,1165,59.0,0,Pooja Mehta,India,Delhi,Male,1961-03-17 09:38:13,,,,
+CUST-00130,2023-10-15,Organic,2023-11-19,Basic,Monthly,,,96.75,1621,69.0,0,Aditya Das,India,West Bengal,Male,1971-01-11 00:49:47,2023-12-28,Y,65,3.0
+CUST-00131,2025-07-24,Referral,2026-07-06,Standard,Annual,,,46.05,1359,29.0,0,Kabir Sharma,India,Bihar,Female,1984-11-26 04:45:06,2025-01-12,N,69,2.0
+CUST-00132,2023-08-16,Paid,2023-10-18,Premium,Monthly,2026-06-15,Switched to competitor,43.49,451,47.0,1,Simran Sharma,Nepal,Gujarat,Male,1981-11-22 20:16:49,,,,
+CUST-00133,2022-02-14,Paid,2022-05-07,Premium,Monthly,,,66.1,1686,43.0,0,Priya Das,India,Gujarat,Male,1991-06-30 22:05:55,2025-02-28,N,71,1.0
+CUST-00134,2021-04-03,Referral,2021-12-18,Standard,Annual,2023-03-07,Not enough content,37.46,309,49.0,1,Ananya Joshi,India,Uttar Pradesh,Male,1969-09-24 04:09:09,2024-09-19,N,100,1.0
+CUST-00135,2026-03-10,Organic,2027-02-28,Basic,Monthly,,,25.29,473,79.0,0,Rahul Verma,India,Gujarat,Female,1989-02-25 12:20:33,2026-06-04,N,56,2.0
+CUST-00136,2025-03-07,Referral,2025-06-25,Standard,Monthly,,,96.64,1099,51.0,0,Ananya Rao,India,Rajasthan,Male,1994-03-13 10:07:36,,,,
+CUST-00137,2021-11-09,Paid,2022-02-19,Premium,Annual,2022-03-29,Poor streaming quality,83.42,1766,59.0,1,Vivaan Rao,India,Tamil Nadu,Male,1977-06-18 01:09:15,,,,
+CUST-00138,2021-05-29,Organic,2022-01-17,Premium,Monthly,2021-08-06,Customer service issue,96.38,2463,86.0,1,Karan Mehta,India,Telangana,Male,1971-07-22 22:28:49,2026-04-15,N,94,1.0
+CUST-00139,2021-09-17,Organic,2022-08-29,Premium,Annual,,,31.94,279,22.0,0,Aditya Joshi,India,Tamil Nadu,Female,1984-12-22 03:33:41,,,,
+CUST-00140,2023-01-26,Organic,2024-01-02,Standard,Annual,,,14.54,169,42.0,0,Arjun Singh,India,Uttar Pradesh,Male,1986-01-18 03:52:26,2024-11-21,N,69,2.0
+CUST-00141,2025-06-18,Referral,2025-10-12,Basic,Annual,,,51.03,793,51.0,0,Aisha Sharma,India,Telangana,Male,1964-03-26 14:47:19,2023-11-17,N,86,1.0
+CUST-00142,2021-11-17,Organic,2022-08-11,Standard,Annual,2023-10-20,Poor streaming quality,94.21,1284,72.0,1,Neha Joshi,India,Rajasthan,Female,1985-06-06 04:37:30,2022-12-17,N,78,1.0
+CUST-00143,2025-07-02,Organic,2026-02-15,Basic,Monthly,,,25.02,411,62.0,0,Aditya Singh,India,Rajasthan,Female,1966-12-11 03:15:43,,,,
+CUST-00144,2021-01-04,Paid,2021-12-19,Basic,Annual,2024-01-28,Forgot to cancel trial,23.19,671,86.0,1,Rahul Joshi,India,Haryana,Female,1985-08-06 05:22:15,,,,
+CUST-00145,2025-01-22,Paid,2025-03-31,Standard,Monthly,,,18.99,194,38.0,0,Nisha Rao,India,Telangana,Male,2001-12-05 23:25:57,,,,
+CUST-00146,2022-07-21,Organic,2023-07-08,Standard,Monthly,,,79.55,1377,87.0,0,Arjun Sharma,India,Uttar Pradesh,Male,1984-03-02 07:39:54,2025-04-01,N,49,2.0
+CUST-00147,2026-04-12,Referral,2027-02-09,Premium,Monthly,2026-06-28,Poor streaming quality,81.37,1469,85.0,1,Aarav Joshi,India,Rajasthan,Male,1994-04-08 03:23:31,,,,
+CUST-00148,2023-08-14,Paid,2024-06-02,Standard,Monthly,2026-01-30,Too expensive,73.49,1041,93.0,1,Aditya Gupta,India,Madhya Pradesh,Female,1973-12-08 07:09:25,2023-12-25,N,82,1.0
+CUST-00149,2022-06-27,Referral,2022-10-16,Premium,Monthly,,,17.63,249,42.0,0,Riya Rao,India,West Bengal,Male,2001-07-10 03:21:16,,,,
+CUST-00150,2022-05-03,Organic,2022-11-24,Standard,Monthly,,,75.92,1801,68.0,0,Riya Singh,India,Delhi,Male,1996-07-28 11:48:07,2024-07-03,N,84,2.0
+CUST-00151,2025-07-18,Organic,2026-05-28,Standard,Monthly,2026-04-22,Poor streaming quality,52.02,1123,86.0,1,Isha Joshi,India,West Bengal,Female,2001-04-01 13:22:18,2022-12-16,N,60,1.0
+CUST-00152,2023-03-20,Paid,2023-09-21,Basic,Monthly,,,26.73,692,,0,Arjun Mehta,India,Telangana,Female,1993-05-15 21:07:20,2024-03-31,N,77,1.0
+CUST-00153,2022-12-08,Organic,2023-05-09,Standard,Annual,,,38.67,654,23.0,0,Priya Khan,India,Karnataka,Female,1989-03-22 10:00:33,2025-07-02,N,92,1.0
+CUST-00154,2025-01-16,Paid,2025-10-31,Basic,Monthly,2025-07-31,Too expensive,56.59,1208,41.0,1,Sneha Mishra,India,Madhya Pradesh,Female,1983-08-16 22:15:40,,,,
+CUST-00155,2023-12-15,Organic,2024-05-19,Basic,Annual,,,41.67,1153,30.0,0,Priya Mishra,India,Madhya Pradesh,Female,2001-10-08 12:43:48,,,,
+CUST-00156,2024-08-25,Referral,2025-03-28,Basic,Annual,,,97.36,2602,29.0,0,Sneha Mehta,India,Telangana,Female,1998-03-02 21:22:54,2026-01-07,Y,25,3.0
+CUST-00157,2023-06-14,Referral,2024-02-07,Premium,Annual,2026-05-31,Forgot to cancel trial,54.29,1533,40.0,1,Kabir Yadav,India,Delhi,Male,1978-10-01 22:46:02,,,,
+CUST-00158,2021-05-09,Referral,2022-03-08,Standard,Monthly,,,45.37,631,91.0,0,Aisha Das,India,Karnataka,Female,1963-11-08 18:44:13,2025-05-13,N,75,1.0
+CUST-00159,2021-01-12,Refferal,2021-06-10,Premium,Annual,,,71.56,2124,59.0,0,Aditya Patel,India,West Bengal,Female,1960-02-29 10:28:42,,,,
+CUST-00160,2021-03-20,Referral,2021-06-03,Premium,Annual,,,69.59,1807,3.0,0,Simran Mehta,India,West Bengal,Female,1970-07-04 12:19:23,,,,
+CUST-00161,2024-02-27,Paid,2024-06-20,Premium,Annual,,,13.2,336,33.0,0,Simran Sharma,India,Rajasthan,Male,1962-10-25 10:03:09,2023-05-29,N,100,2.0
+CUST-00162,2023-10-28,Organic,2024-07-03,Basic,Annual,,,66.8,1515,45.0,0,Aarav Yadav,India,Tamil Nadu,Female,1969-07-08 05:53:07,2025-06-30,Y,62,1.0
+CUST-00163,2025-02-09,Referral,2025-11-29,Premium,Monthly,,,34.2,1013,42.0,0,Rahul Mehta,India,Tamil Nadu,Male,1964-12-04 12:48:30,,,,
+CUST-00164,2025-12-01,Referral,2026-07-23,Premium,Monthly,,,45.64,808,50.0,0,Karan Khan,India,Karnataka,Male,2004-02-23 13:41:59,,,,
+CUST-00165,2021-12-17,Refferal,2022-09-15,Premium,Annual,2022-07-04,Switched to competitor,74.44,1810,55.0,1,Simran Verma,India,Tamil Nadu,Male,1964-04-16 05:30:16,,,,
+CUST-00166,2026-04-06,Referral,2026-10-21,Basic,Monthly,,,61.48,1437,35.0,0,Sneha Rao,India,Karnataka,Male,1988-03-17 13:59:49,2026-01-01,N,61,3.0
+CUST-00167,2026-02-13,Organic,2027-01-09,Basic,Annual,,,45.06,1086,18.0,0,Isha Khan,India,Rajasthan,Male,1975-10-29 13:55:54,,,,
+CUST-00168,2024-05-21,Referral,2024-07-29,Premium,Monthly,2026-08-14,Poor streaming quality,27.55,676,68.0,1,Aditya Mishra,India,Uttar Pradesh,Male,1967-11-03 09:43:56,,,,
+CUST-00169,2023-12-01,Referral,2024-09-18,Basic,Monthly,2026-06-30,Forgot to cancel trial,56.97,695,74.0,1,Neha Verma,India,Rajasthan,Female,1991-07-23 02:05:15,,,,
+CUST-00170,2021-12-21,Paid,2022-05-25,Basic,Monthly,,,40.77,639,44.0,0,Rahul Das,India,Haryana,Female,2003-09-04 01:00:00,2024-12-22,N,48,1.0
+CUST-00171,2021-12-24,Referral,2022-02-24,Standard,Monthly,2025-01-29,Forgot to cancel trial,92.41,1537,61.0,1,Kabir Gupta,India,Gujarat,Male,1995-07-31 02:29:26,,,,
+CUST-00172,2021-02-07,Paid,2022-01-29,Basic,Annual,,,59.48,1455,32.0,0,Aisha Gupta,India,Madhya Pradesh,Male,2003-11-20 00:42:51,2024-05-23,Y,,1.0
+CUST-00173,2024-07-20,Referral,2025-01-23,Basic,Monthly,,,88.33,2098,76.0,0,Simran Rao,India,Maharashtra,Male,1986-07-23 17:53:20,,,,
+CUST-00174,2023-05-20,Organic,2023-12-13,Premium,Annual,2024-12-01,Forgot to cancel trial,46.94,1236,42.0,1,Nisha Rao,India,Bihar,Male,1990-04-23 20:56:50,,,,
+CUST-00175,2022-01-21,Referral,2022-05-25,Premium,Monthly,,,84.98,2154,79.0,0,Kabir Gupta,India,Rajasthan,Male,1966-08-03 19:47:56,,,,
+CUST-00176,2021-09-26,Organic,2022-09-12,Premium,Annual,,,17.91,378,15.0,0,Rahul Patel,India,Madhya Pradesh,Male,1993-08-27 12:15:27,2022-06-21,N,77,1.0
+CUST-00177,2021-05-08,Organic,2022-01-10,Basic,Monthly,,,38.93,431,58.0,0,Riya Mishra,India,Haryana,Female,1971-06-07 03:21:43,2026-07-06,N,73,1.0
+CUST-00178,2024-07-10,Organic,2025-06-26,Basic,Monthly,,,19.79,435,50.0,0,Isha Rao,India,West Bengal,Male,1975-12-19 12:35:03,2023-01-09,Y,55,1.0
+CUST-00179,2024-10-07,Paid,2025-05-29,Standard,Monthly,,,15.74,433,56.0,0,Isha Khan,India,Maharashtra,Male,1987-06-28 14:10:03,2023-01-16,N,83,1.0
+CUST-00180,2024-06-21,Organic,2025-04-20,Standard,Monthly,,,92.93,2058,43.0,0,Karan Mehta,India,Gujarat,Female,1960-08-01 13:24:29,,,,
+CUST-00181,2021-08-11,Refferal,2022-02-20,Basic,Annual,2023-10-22,Switched to competitor,75.36,2088,88.0,1,Vivaan Mishra,India,Maharashtra,Female,1996-10-21 05:10:00,2026-04-30,N,72,1.0
+CUST-00182,2021-03-25,Paid,2021-05-04,Standard,Annual,,,67.37,2020,1.0,0,Isha Mishra,India,Gujarat,Female,1972-08-16 18:06:34,2026-08-09,N,35,1.0
+CUST-00183,2021-08-02,Referral,2022-01-06,Premium,Monthly,2026-03-09,Switched to competitor,59.32,943,91.0,1,Priya Yadav,India,Uttar Pradesh,Male,1963-05-17 07:54:33,,,,
+CUST-00184,2025-02-17,Organic,2026-01-27,Standard,Monthly,,,62.54,1495,48.0,0,Nisha Mehta,India,Bihar,Female,1974-11-16 18:01:01,,,,
+CUST-00185,2025-01-25,Organic,2025-08-16,Basic,Monthly,,,68.56,1363,63.0,0,Karan Verma,India,Delhi,Male,1997-08-10 16:38:01,2026-08-10,N,46,2.0
+CUST-00186,2022-08-15,Referral,2023-05-25,Basic,Monthly,2022-09-16,Forgot to cancel trial,84.9,1529,99.0,1,Pooja Rao,India,Karnataka,Male,1972-05-04 11:59:26,,,,
+CUST-00187,2021-04-21,Paid,2022-03-26,Basic,Monthly,,,64.92,862,68.0,0,Aisha Rao,India,Uttar Pradesh,Female,1984-04-06 03:18:51,2023-01-01,N,80,1.0
+CUST-00188,2022-10-04,Paid,2022-12-02,Basic,Monthly,2026-06-19,Not enough content,78.12,1048,70.0,1,Riya Yadav,India,Telangana,Male,1961-07-08 01:47:33,2023-11-19,N,65,2.0
+CUST-00189,2025-06-14,Referral,2025-09-10,Standard,Monthly,2026-02-02,Forgot to cancel trial,37.44,452,74.0,1,Priya Verma,India,Telangana,Male,1994-03-13 03:36:23,2022-07-21,Y,20,1.0
+CUST-00190,2021-10-15,Referral,2022-03-06,Standard,Annual,,,97.97,2145,61.0,0,Aarav Gupta,India,Tamil Nadu,Female,1972-12-27 22:57:08,2022-08-02,N,48,1.0
+CUST-00191,2025-05-17,Paid,2025-08-26,Standard,Monthly,,,15.77,175,34.0,0,Karan Mishra,India,Uttar Pradesh,Male,1991-04-20 02:14:09,2022-02-20,Y,32,1.0
+CUST-00192,2023-07-19,Refferal,2024-06-29,Premium,Monthly,2024-03-13,Forgot to cancel trial,46.62,815,97.0,1,Neha Sharma,India,Rajasthan,Male,1968-06-18 11:35:08,,,,
+CUST-00193,2021-10-11,Paid,2022-02-19,Basic,Monthly,,,89.73,1751,69.0,0,Arjun Das,India,Haryana,Male,1966-04-03 16:29:57,,,,
+CUST-00194,2026-02-18,Paid,2026-11-05,Basic,Monthly,,,28.7,506,49.0,0,Nisha Khan,India,West Bengal,Female,1995-06-22 11:14:05,,,,
+CUST-00195,2023-11-07,Organic,2024-08-29,Basic,Monthly,2025-05-25,Too expensive,25.29,678,60.0,1,Pooja Mishra,India,Maharashtra,Male,1996-05-08 13:23:43,2026-03-30,N,81,1.0
+CUST-00196,2024-09-09,Organic,2025-03-29,Basic,Monthly,,,44.78,795,52.0,0,Simran Rao,India,Maharashtra,Female,2004-02-28 01:34:49,2023-11-12,N,63,1.0
+CUST-00197,2021-07-13,Organic,2022-01-29,Standard,Monthly,2024-03-15,Poor streaming quality,50.24,493,36.0,1,Isha Khan,India,Delhi,Male,1990-06-22 01:32:18,,,,
+CUST-00198,2023-01-16,Referral,2023-12-28,Premium,Annual,,,94.2,2810,27.0,0,Isha Singh,India,Haryana,,1980-12-18 04:40:11,,,,
+CUST-00199,2024-06-23,Paid,2024-12-03,Premium,Annual,2025-05-30,Not enough content,85.73,2280,47.0,1,Rahul Joshi,India,Karnataka,Female,1968-10-07 08:27:11,2024-01-06,N,61,2.0
+CUST-00200,2024-07-19,Organic,2024-11-09,Standard,Annual,,,53.37,1202,9.0,0,Ananya Mehta,India,Telangana,Male,1973-04-14 04:39:36,2025-04-19,N,77,2.0
+CUST-00201,2021-05-07,Paid,2022-03-29,Standard,Monthly,,,97.64,2406,66.0,0,Rahul Khan,India,Madhya Pradesh,Male,1989-03-01 01:43:26,2025-02-21,Y,38,1.0
+CUST-00202,2024-04-27,Organic,2025-02-09,Basic,Monthly,2026-06-20,Switched to competitor,68.87,745,70.0,1,Aarav Joshi,India,Haryana,Male,1975-07-29 13:08:01,,,,
+CUST-00203,2026-03-11,Organic,2026-08-30,Standard,Monthly,2026-07-06,Switched to competitor,89,2212,63.0,1,Ananya Das,India,Tamil Nadu,Female,1981-10-03 23:56:09,2022-03-11,N,74,1.0
+CUST-00204,2025-04-28,Referral,2026-01-19,Basic,Monthly,2025-12-21,Switched to competitor,34.4,432,68.0,1,Priya Patel,India,Delhi,Male,1967-07-25 07:13:54,2025-04-13,N,26,1.0
+CUST-00205,2022-02-21,Organic,2022-08-17,Premium,Annual,2024-08-01,Not enough content,55.53,1042,48.0,1,Vivaan Gupta,India,Tamil Nadu,Female,1979-10-09 03:46:58,2023-02-13,N,41,2.0
+CUST-00206,2026-01-06,Organic,2026-02-26,Standard,Annual,,,15.58,186,26.0,0,Rahul Khan,India,Karnataka,Male,1970-09-16 07:25:05,,,,
+CUST-00207,2024-10-02,Paid,2025-02-20,Basic,Monthly,,,13.76,338,44.0,0,Rahul Khan,India,Delhi,Female,1965-01-16 20:33:05,2025-12-18,N,79,1.0
+CUST-00208,2021-04-25,Organic,2022-03-17,Basic,Monthly,,,74.36,997,65.0,0,Sneha Verma,India,Karnataka,Female,1965-12-08 16:49:09,2026-04-20,N,86,1.0
+CUST-00209,2021-09-15,Referral,2022-01-12,Basic,Monthly,,,23.28,316,54.0,0,Rohan Verma,India,Maharashtra,Female,1983-04-28 20:22:40,,,,
+CUST-00210,2026-01-23,Refferal,2026-06-14,Premium,Monthly,,,60.65,631,30.0,0,Rohan Mishra,India,Maharashtra,Female,1976-06-27 12:01:12,,,,
+CUST-00211,2022-02-25,Paid,2022-05-14,Basic,Annual,,,73.54,1754,37.0,0,Aarav Khan,India,Karnataka,Male,1964-06-30 11:30:03,2026-02-06,N,56,1.0
+CUST-00212,2021-07-14,Paid,2022-04-10,Basic,Monthly,2022-04-03,Poor streaming quality,15.79,229,82.0,1,Aarav Das,India,Maharashtra,Female,1983-02-22 00:24:12,2023-06-19,N,64,3.0
+CUST-00213,2023-06-25,Organic,2024-05-19,Basic,Monthly,2024-04-01,Too expensive,52.03,1009,82.0,1,Sneha Gupta,India,Rajasthan,Male,1967-05-23 16:02:53,2023-07-04,N,60,1.0
+CUST-00214,2023-11-21,Paid,2024-05-14,Premium,Monthly,2026-08-30,Switched to competitor,72.51,1110,70.0,1,Arjun Verma,India,Uttar Pradesh,Female,1960-09-10 20:11:29,2023-09-04,N,87,1.0
+CUST-00215,2024-02-25,Organic,2024-08-05,Standard,Monthly,2026-05-31,Poor streaming quality,90.4,2264,83.0,1,Neha Yadav,India,Uttar Pradesh,Male,1965-12-18 12:44:57,,,,
+CUST-00216,2024-08-15,Organic,2025-06-02,Standard,Monthly,,,39.02,507,32.0,0,Ananya Rao,India,Haryana,Female,1980-03-07 22:40:04,2025-05-12,Y,57,1.0
+CUST-00217,2026-06-28,Referral,2027-03-23,Basic,Annual,2026-08-17,Too expensive,97.75,2805,45.0,1,Rahul Singh,India,Maharashtra,Female,2002-12-07 17:22:05,,,,
+CUST-00218,2025-03-04,Paid,2025-10-07,Basic,Monthly,2025-11-02,Customer service issue,86.47,1303,77.0,1,Neha Gupta,India,Uttar Pradesh,Male,1970-11-16 02:53:22,,,,
+CUST-00219,2021-02-22,Paid,2022-01-01,Premium,Monthly,,,69.6,716,69.0,0,Nisha Gupta,India,Uttar Pradesh,Male,1972-10-26 00:51:54,,,,
+CUST-00220,2021-06-27,Organic,2022-01-31,Basic,Monthly,2023-03-03,Customer service issue,47.09,626,75.0,1,Neha Mehta,India,Maharashtra,Male,1970-12-02 06:32:20,2024-05-04,N,82,1.0
+CUST-00221,2021-01-01,Referral,2021-01-29,Basic,Monthly,2023-07-27,Forgot to cancel trial,74.86,721,77.0,1,Vivaan Patel,India,West Bengal,Female,1975-12-26 03:19:05,2024-01-18,N,74,2.0
+CUST-00222,2023-03-05,Organic,2023-06-02,Standard,Monthly,2025-12-29,Too expensive,84,1538,96.0,1,Neha Singh,India,Tamil Nadu,Female,1992-04-11 23:36:46,,,,
+CUST-00223,2022-12-05,Organic,2023-09-01,Basic,Monthly,,,39.38,532,51.0,0,Aditya Sharma,India,Madhya Pradesh,Male,1974-06-29 17:12:15,2023-01-04,N,97,1.0
+CUST-00224,2026-02-17,Referral,2027-01-07,Basic,Monthly,,,99.37,2732,97.0,0,Aarav Patel,India,West Bengal,Male,1989-08-03 19:08:43,,,,
+CUST-00225,2023-01-05,Paid,2023-04-17,Premium,Monthly,,,92.04,1783,47.0,0,Vivaan Das,India,Maharashtra,Male,2000-06-02 15:27:48,,,,
+CUST-00226,2021-03-03,Referral,2022-02-20,Standard,Annual,2024-11-26,Too expensive,55.23,725,28.0,1,Kabir Joshi,India,Tamil Nadu,Male,2002-07-30 10:46:45,,,,
+CUST-00227,2025-11-09,Organic,2026-08-14,Basic,Annual,2026-04-02,Poor streaming quality,75.88,1360,57.0,1,Aisha Patel,India,Uttar Pradesh,Male,1985-05-01 21:47:06,,,,
+CUST-00228,2022-06-07,Paid,2023-04-03,Basic,Annual,,,58.58,721,29.0,0,Riya Verma,India,Bihar,Male,1992-02-04 19:13:23,,,,
+CUST-00229,2026-01-06,Refferal,2026-10-24,Standard,Monthly,2026-04-16,Forgot to cancel trial,79.19,945,61.0,1,Kabir Singh,India,Rajasthan,Female,2001-05-12 07:29:25,2022-09-03,Y,65,1.0
+CUST-00230,2025-04-04,Paid,2025-11-24,Basic,Annual,,,84.94,1241,80.0,0,Aditya Singh,India,Telangana,Male,1995-05-27 01:32:15,2023-07-06,N,65,1.0
+CUST-00231,2025-11-03,Paid,2026-06-09,Basic,Monthly,,,15.01,156,60.0,0,Rohan Yadav,India,Delhi,Female,1973-06-30 13:34:40,,,,
+CUST-00232,2025-07-04,Organic,2026-02-10,Standard,Monthly,2026-07-05,Poor streaming quality,19.87,241,72.0,1,Rohan Rao,India,Bihar,Female,1965-12-10 00:27:34,2023-07-04,N,73,1.0
+CUST-00233,2021-10-15,Referral,2022-08-02,Standard,Monthly,2023-03-11,Forgot to cancel trial,42.26,1210,58.0,1,Sneha Rao,India,Gujarat,Male,1965-03-02 10:08:42,2026-07-28,N,55,2.0
+CUST-00234,2024-06-10,Referral,2024-09-25,Premium,Monthly,,,92.82,2104,46.0,0,Vivaan Das,India,West Bengal,Male,1999-09-10 09:48:20,,,,
+CUST-00235,2023-04-08,Paid,2023-11-14,Basic,Annual,,,47.64,1347,48.0,0,Isha Das,India,Haryana,Male,1985-01-11 00:09:20,2026-04-26,N,,1.0
+CUST-00236,2024-06-15,Referral,2025-02-27,Basic,Monthly,2025-08-21,Switched to competitor,90.2,1231,56.0,1,Rahul Das,India,Madhya Pradesh,Male,1973-05-02 17:51:33,2025-05-11,N,93,2.0
+CUST-00237,2025-02-05,Paid,2025-05-17,Standard,Monthly,2025-05-20,Poor streaming quality,53.22,1429,48.0,1,Ananya Sharma,India,Rajasthan,Female,1975-07-20 05:54:14,,,,
+CUST-00238,2023-10-03,Paid,2024-05-12,Standard,Annual,,,38.12,609,21.0,0,Karan Verma,India,Gujarat,Female,1972-09-03 17:14:46,,,,
+CUST-00239,2022-09-20,Organic,2023-03-12,Basic,Monthly,2024-05-20,Forgot to cancel trial,91.35,1021,99.0,1,Simran Singh,India,Madhya Pradesh,Male,1996-02-01 03:22:37,2025-06-05,Y,27,1.0
+CUST-00240,2026-01-14,Paid,2026-12-22,Standard,Annual,,,61.77,1588,19.0,0,Kabir Mehta,India,Rajasthan,Female,1987-07-23 13:10:01,,,,
+CUST-00241,2024-08-24,Referral,2025-06-18,Basic,Annual,,,44.35,413,39.0,0,Karan Verma,India,Karnataka,Male,1999-07-29 04:52:31,,,,
+CUST-00242,2025-11-13,Paid,2026-08-26,Premium,Annual,,,16.85,285,25.0,0,Pooja Rao,India,Gujarat,Female,1973-07-30 22:25:45,2026-01-11,N,34,1.0
+CUST-00243,2022-04-21,Organic,2022-11-21,Premium,Annual,,,22.64,589,44.0,0,Sneha Joshi,India,Uttar Pradesh,Female,1981-04-07 05:14:14,,,,
+CUST-00244,2025-08-10,Paid,2025-11-27,Standard,Monthly,2026-04-30,Too expensive,25.11,542,41.0,1,Karan Mehta,India,Karnataka,Male,1965-06-23 19:58:05,2024-06-07,N,49,1.0
+CUST-00245,2022-10-12,Referral,2023-07-08,Premium,Monthly,2026-07-07,Not enough content,44.73,868,76.0,1,Priya Verma,India,Gujarat,Male,2003-09-17 06:09:57,,,,
+CUST-00246,2023-07-14,Referral,2024-05-15,Premium,Annual,,,65.83,1039,22.0,0,Vivaan Singh,India,Tamil Nadu,Female,1983-01-12 23:49:25,,,,
+CUST-00247,2025-09-23,Organic,2025-12-01,Basic,Annual,,,39.75,384,47.0,0,Neha Verma,India,Tamil Nadu,Female,1984-11-19 07:43:20,2025-10-17,N,52,2.0
+CUST-00248,2022-12-13,Organic,2023-11-21,Basic,Monthly,2023-11-14,Switched to competitor,18.69,557,61.0,1,Vivaan Rao,India,Delhi,Male,1978-08-13 00:38:11,2022-06-30,N,91,1.0
+CUST-00249,2022-05-18,Organic,2022-10-20,Standard,Monthly,2025-02-16,Not enough content,36.03,427,65.0,1,Rahul Joshi,India,Gujarat,Male,1972-03-10 20:20:31,2026-08-07,N,100,2.0
+CUST-00250,2026-01-12,Organic,2027-01-10,Basic,Monthly,,,48.55,661,53.0,0,Priya Mishra,India,Maharashtra,Male,2002-09-04 23:49:50,2025-01-12,Y,32,1.0
+CUST-00251,2026-04-20,Refferal,2026-07-01,Basic,Monthly,2026-08-17,Forgot to cancel trial,99.32,1310,66.0,1,Sneha Singh,India,Tamil Nadu,Female,1982-01-01 19:14:15,,,,
+CUST-00252,2022-09-17,Paid,2023-02-25,Basic,Monthly,,,47.18,1320,36.0,0,Riya Khan,India,Karnataka,Female,1990-05-13 13:08:19,,,,
+CUST-00253,2022-09-07,Paid,2023-03-28,Premium,Annual,,,20.75,515,16.0,0,Riya Khan,India,Tamil Nadu,Female,1961-09-05 05:34:01,,,,
+CUST-00254,2022-04-02,Organic,2022-09-24,Standard,Annual,,,63.55,1148,27.0,0,Vivaan Yadav,India,Telangana,Female,1972-06-01 04:33:37,2023-09-07,N,68,1.0
+CUST-00255,2021-02-17,Paid,2021-08-17,Standard,Monthly,,,93,2699,44.0,0,Aarav Yadav,India,Madhya Pradesh,Male,1996-03-06 13:30:49,,,,
+CUST-00256,2024-01-15,Refferal,2024-04-07,Basic,Monthly,,,81.43,746,58.0,0,Aarav Gupta,India,Delhi,,1963-12-14 15:43:10,,,,
+CUST-00257,2022-05-27,Paid,2022-12-27,Basic,Monthly,2024-03-02,Forgot to cancel trial,85.74,2372,53.0,1,Ananya Das,India,Haryana,Male,1964-07-25 04:28:33,2024-03-15,Y,91,1.0
+CUST-00258,2025-09-01,Organic,2026-07-11,Premium,Monthly,,,93.75,875,49.0,0,Karan Verma,India,Madhya Pradesh,Female,1996-06-10 12:13:45,,,,
+CUST-00259,2021-12-10,Organic,2022-04-16,Basic,Monthly,,,68.37,1135,70.0,0,Kabir Rao,India,Bihar,Male,1973-11-22 14:09:49,,,,
+CUST-00260,2024-06-28,Refferal,2024-11-13,Basic,Monthly,,,99.55,915,74.0,0,Sneha Verma,India,Telangana,Male,1972-04-28 11:20:15,,,,
+CUST-00261,2023-10-15,Refferal,2023-11-24,Basic,Monthly,,,15.89,476,54.0,0,Rahul Singh,India,Telangana,Female,1985-06-09 13:01:34,2024-04-25,N,39,3.0
+CUST-00262,2024-05-13,Organic,2025-02-13,Standard,Monthly,,,85.62,2407,59.0,0,Arjun Rao,India,Uttar Pradesh,Female,1968-10-08 17:34:35,2023-11-01,N,75,1.0
+CUST-00263,2021-08-15,Paid,2021-10-06,Basic,Monthly,,,87.55,1827,51.0,0,Isha Gupta,India,Telangana,Female,1961-12-07 08:08:23,2023-05-29,N,78,1.0
+CUST-00264,2023-07-26,Organic,2023-11-27,Basic,Monthly,2026-05-25,Customer service issue,92.74,1186,99.0,1,Isha Khan,India,Tamil Nadu,,1960-03-14 03:17:55,2022-12-13,N,77,2.0
+CUST-00265,2024-06-10,Paid,2025-01-29,Basic,Monthly,,,54.59,769,86.0,0,Vivaan Patel,India,Karnataka,Female,1963-07-27 15:39:40,,,,
+CUST-00266,2022-11-16,Organic,2023-08-30,Basic,Monthly,,,81.52,1458,65.0,0,Arjun Gupta,India,Delhi,Female,1967-02-18 14:47:26,,,,
+CUST-00267,2025-10-22,Referral,2026-09-13,Basic,Monthly,,,29.96,452,94.0,0,Riya Mishra,India,Tamil Nadu,Male,1991-04-29 08:50:34,,,,
+CUST-00268,2023-11-29,Referral,2024-08-07,Standard,Monthly,2025-03-11,Switched to competitor,65.46,554,55.0,1,Aditya Rao,India,Karnataka,Male,1973-05-29 02:46:47,,,,
+CUST-00269,2022-12-29,Organic,2023-09-20,Basic,Monthly,,,44.19,992,36.0,0,Ananya Rao,India,Gujarat,Female,1963-03-25 17:28:45,2025-01-21,Y,82,1.0
+CUST-00270,2021-03-03,Paid,2021-06-24,Basic,Monthly,,,64.86,1394,44.0,0,Sneha Khan,India,Madhya Pradesh,Male,1960-08-25 01:56:51,,,,
+CUST-00271,2021-12-05,Organic,2022-08-16,Standard,Annual,,,71.76,2002,30.0,0,Priya Mehta,India,Bihar,Female,1981-06-20 08:00:56,2025-05-25,N,49,1.0
+CUST-00272,2023-08-15,Organic,2023-10-26,Standard,Monthly,,,43.18,798,82.0,0,Aisha Gupta,India,Telangana,Male,1997-10-21 08:13:21,,,,
+CUST-00273,2023-03-14,Organic,2023-05-01,Basic,Monthly,,,31.8,496,51.0,0,Rohan Gupta,India,Maharashtra,Male,1975-03-29 19:14:03,2022-04-03,N,79,2.0
+CUST-00274,2025-10-16,Organic,2026-03-15,Basic,Monthly,2026-01-20,Switched to competitor,40.98,789,60.0,1,Rohan Verma,India,Delhi,Female,1962-11-15 10:54:40,2026-06-07,N,60,2.0
+CUST-00275,2025-04-27,Refferal,2026-03-14,Basic,Annual,2025-11-29,Customer service issue,70.75,869,46.0,1,Aarav Das,India,Haryana,Male,1970-04-06 17:06:56,2022-08-22,N,90,1.0
+CUST-00276,2021-11-16,Organic,2022-03-30,Premium,Annual,,,71.88,1564,50.0,0,Vivaan Rao,India,West Bengal,Male,1982-06-21 14:28:52,2022-09-04,N,62,1.0
+CUST-00277,2024-04-02,Referral,2024-06-22,Basic,Monthly,2024-11-01,Switched to competitor,77.48,1932,96.0,1,Aarav Yadav,India,Karnataka,Female,1968-06-29 18:28:44,2024-05-12,N,54,1.0
+CUST-00278,2023-07-01,Organic,2024-03-06,Basic,Annual,,,24,273,26.0,0,Rohan Mehta,India,Delhi,Male,2004-01-12 06:31:07,2024-10-29,N,95,2.0
+CUST-00279,2021-07-22,Paid,2022-06-30,Standard,Monthly,2023-11-03,Switched to competitor,84.2,1263,45.0,1,Rohan Patel,India,Rajasthan,Female,1994-05-09 10:16:20,2024-08-28,N,72,2.0
+CUST-00280,2024-08-29,Paid,2024-10-23,Basic,Monthly,2025-04-02,Switched to competitor,72.86,1974,64.0,1,Neha Mehta,India,West Bengal,Female,1975-07-04 12:02:36,2025-08-22,N,55,1.0
+CUST-00281,2023-12-15,Referral,2024-07-24,Basic,Monthly,2025-07-01,Switched to competitor,15.64,299,99.0,1,Karan Mehta,India,Delhi,Female,2002-10-26 13:08:22,,,,
+CUST-00282,2021-06-25,Organic,2021-10-25,Basic,Monthly,,,42.19,831,65.0,0,Pooja Patel,India,Bihar,Female,1974-08-17 01:01:43,2022-05-10,N,56,1.0
+CUST-00283,2023-07-29,Organic,2023-09-12,Standard,Annual,,,53.59,1280,26.0,0,Rahul Verma,Nepal,Gujarat,Female,1966-04-22 23:51:42,,,,
+CUST-00284,2025-01-08,Referral,2025-06-01,Standard,Annual,,,44.36,919,53.0,0,Rahul Verma,India,Bihar,Female,2002-03-22 15:11:36,2023-09-07,N,71,1.0
+CUST-00285,2022-10-19,Referral,2023-03-07,Standard,Monthly,,,23.21,221,76.0,0,Arjun Das,India,Maharashtra,Male,2003-03-09 07:41:32,2023-02-27,N,60,1.0
+CUST-00286,2022-12-18,Paid,2023-11-13,Standard,Annual,,,31.03,797,24.0,0,Vivaan Patel,India,Bihar,Female,1974-01-25 19:55:15,,,,
+CUST-00287,2021-08-10,Organic,2022-07-04,Basic,Monthly,2023-08-31,Switched to competitor,15.13,428,73.0,1,Riya Das,India,Haryana,,1986-10-06 12:23:46,2026-02-19,N,69,2.0
+CUST-00288,2022-02-15,Organic,2022-10-05,Premium,Monthly,,,21.09,193,38.0,0,Aditya Verma,India,Maharashtra,Female,1967-10-19 05:38:53,,,,
+CUST-00289,2026-05-24,Referral,2026-10-29,Standard,Annual,,,36.16,386,21.0,0,Rahul Mehta,India,Delhi,Female,1988-11-15 07:55:48,2025-09-05,Y,65,1.0
+CUST-00290,2024-05-30,Paid,2025-03-08,Premium,Monthly,2026-08-03,Too expensive,84.33,1977,51.0,1,Nisha Gupta,India,Madhya Pradesh,Female,1991-01-20 18:56:08,,,,
+CUST-00291,2021-12-20,Paid,2022-02-26,Standard,Monthly,,,58.81,1253,25.0,0,Aditya Singh,India,Bihar,Female,1991-12-12 08:23:55,2024-04-01,N,58,1.0
+CUST-00292,2023-08-27,Organic,2024-07-13,Basic,Monthly,2024-12-14,Forgot to cancel trial,49.92,819,47.0,1,Riya Sharma,India,Madhya Pradesh,Female,1985-08-04 17:36:13,2025-12-07,Y,37,1.0
+CUST-00293,2022-01-22,Organic,2022-06-09,Basic,Monthly,2024-01-23,Too expensive,70.6,1402,97.0,1,Rahul Verma,India,West Bengal,Male,1991-09-07 21:33:14,2024-05-29,N,100,2.0
+CUST-00294,2023-06-08,Referral,2023-10-20,Standard,Monthly,,,60.1,1411,24.0,0,Aditya Das,India,Madhya Pradesh,Male,1984-12-22 18:51:16,,,,
+CUST-00295,2021-10-20,Referral,2022-08-28,Basic,Monthly,,,24.43,467,84.0,0,Aarav Singh,India,Bihar,Female,1996-11-21 09:58:08,,,,
+CUST-00296,2024-05-26,Organic,2024-12-15,Standard,Monthly,2024-07-11,Customer service issue,32.36,359,54.0,1,Simran Joshi,India,Uttar Pradesh,Female,1968-01-30 16:39:54,,,,
+CUST-00297,2024-02-19,Referral,2024-06-02,Basic,Monthly,,,32.35,322,81.0,0,Vivaan Patel,India,Tamil Nadu,Female,1981-10-03 06:58:41,2022-06-15,N,66,1.0
+CUST-00298,2024-06-25,Paid,2024-09-26,Basic,Monthly,2025-12-11,Poor streaming quality,65.19,1151,68.0,1,Nisha Khan,India,Gujarat,Male,1978-09-26 20:56:28,2025-10-01,Y,70,1.0
+CUST-00299,2023-06-10,Organic,2024-02-29,Premium,Annual,,,53.15,1504,2.0,0,Priya Mehta,India,Uttar Pradesh,Male,1984-01-01 06:45:42,,,,
+CUST-00300,2022-07-28,Organic,2022-10-29,Standard,Monthly,,,46.71,947,66.0,0,Isha Gupta,India,Rajasthan,Female,1966-05-24 06:39:49,2025-12-12,N,80,1.0
+CUST-00301,2022-05-16,Referral,2023-01-13,Standard,Monthly,2025-06-09,Switched to competitor,61.42,975,86.0,1,Riya Das,India,Gujarat,Female,1974-07-28 10:05:40,,,,
+CUST-00302,2022-03-08,Organic,2023-01-27,Basic,Annual,,,97.39,2726,27.0,0,Aditya Yadav,India,Maharashtra,Female,2002-12-08 06:08:36,2023-04-04,N,60,1.0
+CUST-00303,2023-05-12,Paid,2024-05-10,Standard,Annual,,,40.32,667,20.0,0,Pooja Mishra,India,Haryana,Female,1964-09-26 00:19:52,,,,
+CUST-00304,2023-06-26,Paid,2023-09-20,Premium,Monthly,,,58.25,1118,33.0,0,Rahul Patel,India,Karnataka,Female,1988-08-02 21:47:55,,,,
+CUST-00305,2024-09-13,Organic,2025-06-14,Standard,Annual,,,54.78,579,23.0,0,Riya Verma,India,Delhi,Female,1989-11-28 00:37:41,2023-07-12,Y,39,1.0
+CUST-00306,2021-04-16,Referral,2021-10-30,Standard,Annual,2024-01-27,Forgot to cancel trial,75.34,1825,53.0,1,Pooja Das,India,Gujarat,Female,1981-05-09 03:22:00,,,,
+CUST-00307,2022-07-20,Organic,2023-01-14,Standard,Monthly,,,76.53,1791,50.0,0,Aisha Khan,India,Tamil Nadu,Female,1961-07-06 09:55:22,,,,
+CUST-00308,2025-09-08,Organic,2026-04-22,Basic,Annual,,,76.42,1947,14.0,0,Ananya Sharma,India,Madhya Pradesh,Female,1961-07-18 16:15:48,,,,
+CUST-00309,2026-01-11,Paid,2026-09-21,Standard,Annual,,,30.52,463,16.0,0,Simran Khan,India,Tamil Nadu,Male,1972-05-27 08:06:17,2022-05-09,N,65,1.0
+CUST-00310,2026-02-12,Paid,2026-09-14,Premium,Monthly,,,52.06,916,58.0,0,Vivaan Yadav,India,Karnataka,Male,1964-08-11 22:06:10,2025-06-18,N,57,1.0
+CUST-00311,2022-09-07,Paid,2023-07-28,Standard,Monthly,,,83.56,978,52.0,0,Isha Joshi,India,Telangana,Female,1964-03-28 18:17:21,,,,
+CUST-00312,2021-10-03,Paid,2022-01-18,Basic,Annual,2026-03-05,Switched to competitor,46.18,1349,46.0,1,Aarav Yadav,India,Tamil Nadu,Male,1967-03-16 18:01:54,,,,
+CUST-00313,2022-02-02,Referral,2022-10-16,Standard,Annual,,,98.62,976,19.0,0,Isha Yadav,India,Gujarat,Female,1968-07-31 18:59:50,2022-10-19,Y,41,1.0
+CUST-00314,2021-09-22,Referral,2022-03-30,Standard,Monthly,,,44.73,997,38.0,0,Pooja Gupta,India,West Bengal,Male,1997-09-24 04:26:00,,,,
+CUST-00315,2026-03-31,Referral,2026-05-12,Premium,Annual,2026-08-22,Too expensive,56.29,1324,64.0,1,Arjun Das,India,Uttar Pradesh,Female,1988-09-28 04:21:02,,,,
+CUST-00316,2025-11-08,Organic,2026-09-07,Standard,Annual,2026-06-12,Too expensive,54.27,622,26.0,1,Priya Patel,India,Tamil Nadu,Male,1961-05-14 19:34:19,,,,
+CUST-00317,2025-06-15,Organic,2026-02-24,Basic,Annual,,,50.72,813,44.0,0,Rohan Joshi,India,Haryana,Female,1988-04-12 15:24:19,,,,
+CUST-00318,2025-01-04,Paid,2025-12-07,Basic,Annual,,,86.56,775,42.0,0,Sneha Sharma,India,Gujarat,Female,1966-02-24 22:41:29,2023-06-09,N,88,1.0
+CUST-00319,2022-11-20,Organic,2023-05-12,Standard,Monthly,,,26.5,537,51.0,0,Priya Das,India,West Bengal,Female,1978-12-12 11:00:18,,,,
+CUST-00320,2023-08-13,Referral,2024-05-11,Basic,Monthly,2026-04-01,Too expensive,62.38,1864,62.0,1,Rohan Singh,India,Gujarat,Female,1961-09-17 07:34:36,2023-04-11,N,55,1.0
+CUST-00321,2025-08-16,Organic,2026-07-09,Standard,Monthly,,,66.81,1166,42.0,0,Riya Sharma,India,Uttar Pradesh,Male,1964-01-22 01:35:54,,,,
+CUST-00322,2025-06-23,Organic,2026-03-02,Premium,Monthly,2026-07-20,Forgot to cancel trial,87.05,2592,73.0,1,Karan Patel,India,Bihar,Female,1965-12-19 07:59:51,2026-04-19,Y,66,1.0
+CUST-00323,2023-11-08,Organic,2024-06-29,Standard,Monthly,2024-07-10,Customer service issue,65.99,711,57.0,1,Pooja Verma,India,Madhya Pradesh,Male,1979-07-02 22:24:30,2022-02-05,N,97,1.0
+CUST-00324,2025-08-08,Organic,2025-11-02,Basic,Annual,,,96.51,1605,46.0,0,Karan Verma,India,Haryana ,Female,1980-11-02 04:44:18,2026-03-05,N,64,3.0
+CUST-00325,2022-11-27,Organic,2023-03-16,Standard,Annual,,,88.87,2474,40.0,0,Pooja Joshi,India,Haryana,Female,1975-11-15 17:09:11,,,,
+CUST-00326,2023-04-10,Paid,2023-10-06,Standard,Monthly,,,43.33,1182,80.0,0,Neha Khan,India,Gujarat,Male,1987-11-28 02:29:36,,,,
+CUST-00327,2025-08-13,Paid,2026-06-02,Basic,Annual,,,87.8,1327,45.0,0,Aditya Das,India,Haryana,Male,1992-06-02 11:11:57,,,,
+CUST-00328,2023-01-26,Organic,2023-07-17,Standard,Monthly,,,96.38,2210,26.0,0,Isha Singh,India,West Bengal,Male,1992-10-16 10:52:52,,,,
+CUST-00329,2025-02-18,Organic,2025-04-07,Standard,Monthly,2025-09-27,Switched to competitor,35.37,973,82.0,1,Karan Mishra,India,Bihar,Male,1986-01-20 21:09:06,2025-04-27,Y,41,1.0
+CUST-00330,2023-06-29,Referral,2024-03-31,Premium,Monthly,2025-03-07,Too expensive,66.08,1643,62.0,1,Aisha Patel,India,Bihar,Male,1984-07-19 18:12:09,,,,
+CUST-00331,2022-08-21,Organic,2023-05-28,Basic,Monthly,,,37.51,819,85.0,0,Rohan Joshi,India,Haryana,Female,1982-02-13 08:59:55,,,,
+CUST-00332,2022-03-16,Paid,2022-09-03,Basic,Monthly,,,69.5,789,77.0,0,Isha Joshi,India,Madhya Pradesh,Female,1970-09-15 16:40:58,2025-01-13,N, ,1.0
+CUST-00333,2024-05-02,Paid,2024-09-03,Standard,Annual,,,21.14,203,17.0,0,Vivaan Patel,India,Maharashtra,Male,1981-11-30 00:54:00,2022-09-19,N,52,1.0
+CUST-00334,2023-08-21,Paid,2024-04-24,Basic,Monthly,2024-02-12,Too expensive,76.86,1654,92.0,1,Isha Das,India,Uttar Pradesh,Male,1960-06-14 23:18:24,2023-02-27,N,90,1.0
+CUST-00335,2023-01-12,Referral,2023-07-26,Standard,Monthly,2026-06-30,Not enough content,49.51,941,56.0,1,Priya Khan,India,Rajasthan,Male,2003-06-26 01:20:07,2023-11-28,N,94,1.0
+CUST-00336,2025-01-31,Paid,2025-06-30,Standard,Monthly,2026-08-13,Forgot to cancel trial,64.09,848,65.0,1,Ananya Gupta,India,West Bengal,Female,1976-08-26 20:33:44,,,,
+CUST-00337,2021-01-03,Refferal,2021-09-13,Basic,Monthly,,, ,220,65.0,0,Vivaan Mishra,India,Madhya Pradesh,Male,1994-01-12 10:50:37,,,,
+CUST-00338,2021-07-05,Referral,2021-08-30,Standard,Annual,2024-02-09,Poor streaming quality,73.49,1222,68.0,1,Nisha Rao,India,Gujarat,Female,2003-01-19 09:17:06,2024-03-09,Y,53,2.0
+CUST-00339,2026-04-15,Organic,2027-02-24,Premium,Annual,,,56.14,1061,38.0,0,Ananya Sharma,India,West Bengal,Female,1982-05-13 08:32:42,2024-06-06,N,77,1.0
+CUST-00340,2024-08-24,Organic,2024-10-17,Standard,Monthly,,,67.39,1118,48.0,0,Nisha Patel,India,Haryana,Male,1998-10-12 23:46:29,2022-06-07,Y,76,1.0
+CUST-00341,2024-01-09,Organic,2024-03-30,Standard,Monthly,,,40.45,668,84.0,0,Rohan Rao,India,Rajasthan,Female,1981-07-25 12:04:07,,,,
+CUST-00342,2021-01-30,Organic,2022-01-14,Standard,Monthly,,,25.68,271,42.0,0,Sneha Mishra,India,Gujarat,Female,1965-12-14 07:16:33,2024-01-21,N,75,1.0
+CUST-00343,2024-04-16,Paid,2024-10-26,Basic,Annual,,,50.87,1376,9.0,0,Kabir Das,India,West Bengal,Male,1961-03-11 05:03:07,2022-05-14,Y,34,1.0
+CUST-00344,2023-05-23,Organic,2023-10-04,Basic,Monthly,2023-12-16,Switched to competitor,95.12,2036,60.0,1,Neha Mehta,India,Gujarat,Male,1966-02-07 02:10:36,,,,
+CUST-00345,2024-04-18,Organic,2024-09-12,Standard,Monthly,2024-10-17,Customer service issue,32.81,368,87.0,1,Sneha Joshi,India,Haryana,Male,2002-05-31 01:58:26,,,,
+CUST-00346,2021-03-24,Organic,2021-05-19,Basic,Monthly,2025-08-11,Switched to competitor,71.79,1244,80.0,1,Arjun Singh,India,Haryana,Male,1981-05-18 21:08:37,,,,
+CUST-00347,2024-01-11,Paid,2024-04-29,Basic,Monthly,2025-07-15,Forgot to cancel trial,17.33,298,75.0,1,Rahul Das,India,West Bengal,Female,1974-05-12 22:38:29,,,,
+CUST-00348,2024-03-05,Paid,2024-06-02,Basic,Monthly,2025-02-07,Forgot to cancel trial,75.46,1601,73.0,1,Aisha Khan,India,Gujarat,Female,1980-01-27 10:59:51,2023-09-20,N,88,3.0
+CUST-00349,2022-08-06,Refferal,2023-05-24,Premium,Monthly,2025-06-11,Forgot to cancel trial,33.73,722,58.0,1,Sneha Mishra,India,Bihar,Male,1971-07-08 14:45:14,,,,
+CUST-00350,2021-04-20,Organic,2022-03-04,Basic,Monthly,2023-01-15,Too expensive,52.27,1160,61.0,1,Karan Khan,India,Karnataka,Female,1999-03-05 09:48:23,2026-01-13,N,68,1.0
+CUST-00351,2026-05-04,Organic,2026-11-09,Standard,Monthly,,,44.98,1050,54.0,0,Simran Mehta,India,Gujarat,Female,2004-12-21 06:50:32,,,,
+CUST-00352,2024-11-24,Refferal,2025-09-07,Basic,Monthly,2025-07-13,Switched to competitor,22.81,234,72.0,1,Aditya Mishra,India,Karnataka,Male,1963-10-27 16:20:28,2023-09-08,N,73,1.0
+CUST-00353,2024-06-01,Paid,2024-10-25,Standard,Monthly,,,43.06,633,54.0,0,Ananya Mehta,India,Maharashtra,Female,1992-05-04 09:12:09,2025-04-27,N,46,1.0
+CUST-00354,2025-03-20,Paid,2025-12-14,Basic,Monthly,,,43.45,364,60.0,0,Sneha Rao,India,Maharashtra,Female,1975-02-06 22:11:08,2026-01-04,Y,54,2.0
+CUST-00355,2024-09-08,Paid,2024-11-05,Basic,Annual,2024-10-25,Too expensive,58.41,1052,45.0,1,Rohan Patel,India,Bihar,Female,1962-02-17 11:18:12,,,,
+CUST-00356,2021-09-27,Organic,2022-03-15,Standard,Annual,,,97.58,1703,11.0,0,Arjun Joshi,India,Uttar Pradesh,Male,2001-07-01 10:46:37,2025-08-02,N,100,2.0
+CUST-00357,2023-07-02,Referral,2024-03-16,Standard,Monthly,,,53.88,1301,24.0,0,Karan Khan,India,Bihar,Male,1962-10-14 03:35:33,2025-10-03,N,84,3.0
+CUST-00358,2025-11-19,Paid,2026-06-08,Basic,Annual,,,92.55,1081,86.0,0,Aisha Khan,India,Gujarat,Female,1969-04-07 05:06:09,,,,
+CUST-00359,2022-08-01,Paid,2022-10-09,Standard,Annual,2025-07-21,Too expensive,53.15,1164,65.0,1,Neha Patel,India,Rajasthan,Female,1961-02-23 03:26:56,,,,
+CUST-00360,2026-05-06,Paid,2026-06-19,Standard,Annual,,,22.35,330,45.0,0,Kabir Verma,India,Tamil Nadu,Female,1981-03-17 00:13:27,2026-03-13,N,72,2.0
+CUST-00361,2021-05-10,Organic,2021-11-26,Basic,Monthly,,,33.01,541,45.0,0,Pooja Verma,India,West Bengal,Female,1986-12-25 08:04:10,2023-07-01,N,57,1.0
+CUST-00362,2022-10-26,Organic,2023-07-13,Standard,Monthly,,,48.44,1154,47.0,0,Rohan Mishra,India,Madhya Pradesh,Female,1974-06-06 13:59:22,,,,
+CUST-00363,2022-12-04,Referral,2023-08-08,Basic,Monthly,2023-07-08,Too expensive,41.3,395,61.0,1,Aditya Joshi,India,Madhya Pradesh,,1963-03-22 05:37:08,2025-01-02,N,55,2.0
+CUST-00364,2024-05-24,Paid,2024-10-14,Standard,Annual,2024-12-24,Customer service issue,88.32,1373,31.0,1,Sneha Joshi,Nepal,Uttar Pradesh,Male,1965-03-24 02:59:34,,,,
+CUST-00365,2021-12-20,Organic,2022-10-19,Basic,Monthly,,,72.03,1196,54.0,0,Rohan Sharma,India,Karnataka,Male,2002-01-01 04:06:17,,,,
+CUST-00366,2022-04-05,Organic,2022-07-09,Standard,Monthly,2022-05-26,Forgot to cancel trial,63.3,1503,85.0,1,Riya Singh,India,West Bengal,Male,1996-04-07 01:11:13,2023-10-28,N,77,1.0
+CUST-00367,2024-08-21,Referral,2024-09-29,Basic,Monthly,2025-02-17,Too expensive,55.73,690,86.0,1,Pooja Gupta,India,Haryana,Female,2002-02-27 23:54:04,2026-06-13,N,52,1.0
+CUST-00368,2022-07-26,Organic,2023-06-14,Standard,Monthly,,,47.55,1371,32.0,0,Aditya Yadav,India,Maharashtra,Male,1983-11-20 07:00:03,2026-07-24,N,100,1.0
+CUST-00369,2025-10-31,Organic,2026-03-13,Standard,Monthly,,,66.25,1984,42.0,0,Simran Rao,India,Maharashtra,Male,1984-07-27 22:40:16,2026-08-17,Y,60,1.0
+CUST-00370,2025-10-13,Paid,2026-02-07,Premium,Monthly,2026-06-23,Poor streaming quality,23.83,620,76.0,1,Sneha Gupta,India,Haryana,Female,1995-05-15 15:26:47,,,,
+CUST-00371,2022-08-31,Referral,2022-11-30,Standard,Monthly,2023-12-06,Forgot to cancel trial,27.13,396,56.0,1,Simran Mishra,India,Haryana,Male,1987-10-01 01:51:33,,,,
+CUST-00372,2024-01-29,Paid,2024-05-20,Premium,Annual,,,39.36,890,26.0,0,Arjun Verma,India,Karnataka,Male,1979-08-22 08:09:57,,,,
+CUST-00373,2022-10-31,Referral,2023-06-03,Basic,Monthly,,,27.88,274,61.0,0,Riya Singh,India,Rajasthan,Female,1973-02-18 13:49:59,2026-02-04,N,82,1.0
+CUST-00374,2022-11-24,Organic,2023-09-26,Basic,Monthly,,,71.9,1953,69.0,0,Sneha Verma,India,Bihar,Male,1981-11-05 19:11:37,,,,
+CUST-00375,2024-09-07,Referral,2025-07-15,Basic,Annual,,,15.14,293,37.0,0,Rohan Singh,India,Karnataka,Female,1962-11-17 10:51:53,,,,
+CUST-00376,2022-08-12,Referral,2023-03-26,Standard,Monthly,2025-12-27,Forgot to cancel trial,26.93,320,55.0,1,Rohan Mishra,India,Delhi,Male,1968-08-29 01:56:29,2026-04-27,N,85,2.0
+CUST-00377,2021-10-27,Paid,2021-11-27,Standard,Annual,,,91.52,1391,25.0,0,Simran Rao,India,Rajasthan,Male,1993-03-08 21:35:49,,,,
+CUST-00378,2022-06-05,Paid,2022-08-19,Premium,Annual,,,99.78,2556,16.0,0,Sneha Gupta,India,Bihar,Male,1999-01-23 08:01:41,,,,
+CUST-00379,2026-02-09,Organic,2026-11-09,Standard,Monthly,2026-05-23,Too expensive,55.41,1504,42.0,1,Nisha Mehta,India,Delhi,Male,1964-07-30 22:54:29,,,,
+CUST-00380,2022-06-05,Paid,2023-03-25,Standard,Monthly,,,56.09,1090,45.0,0,Priya Mishra,India,Rajasthan,Female,1964-05-11 18:16:04,,,,
+CUST-00381,2023-01-01,Organic,2023-05-22,Basic,Monthly,,,80.28,1491,75.0,0,Sneha Das,Nepal,Delhi,Female,1963-11-07 05:24:33,2024-12-14,N,75,1.0
+CUST-00382,2024-06-16,Organic,2025-03-09,Basic,Monthly,2026-07-02,Forgot to cancel trial,16.14,396,52.0,1,Ananya Joshi,India,Tamil Nadu,Female,1995-08-15 09:05:36,,,,
+CUST-00383,2021-07-23,Refferal,2022-05-18,Standard,Monthly,,,50.14,1312,51.0,0,Sneha Singh,India,Maharashtra,Female,1974-01-02 06:18:44,,,,
+CUST-00384,2022-06-23,Organic,2023-05-18,Basic,Monthly,2024-12-10,Not enough content,21.68,538,85.0,1,Rohan Joshi,India,Karnataka,Female,1974-09-14 16:44:42,,,,
+CUST-00385,2021-12-17,Paid,2022-10-09,Basic,Monthly,,,47.87,788,27.0,0,Vivaan Singh,India,Karnataka,Male,1960-07-23 21:15:14,2023-06-25,Y,53,1.0
+CUST-00386,2026-01-30,Organic,2026-07-20,Premium,Monthly,2026-07-31,Forgot to cancel trial,98.58,2181,69.0,1,Aisha Das,India,Telangana,Female,2003-10-07 15:35:26,2026-06-15,N,59,3.0
+CUST-00387,2026-02-16,Organic,2026-11-07,Premium,Monthly,,,78.56,2110,80.0,0,Priya Khan,India,Haryana,Female,1979-07-13 19:25:30,,,,
+CUST-00388,2025-02-25,Organic,2026-01-04,Standard,Monthly,2026-02-03,Switched to competitor,98.69,1119,81.0,1,Karan Mishra,India,West Bengal,Female,1995-11-19 19:58:47,,,,
+CUST-00389,2022-05-11,Organic,2023-03-17,Basic,Monthly,,,77.9,1288,35.0,0,Priya Sharma,India,Maharashtra,Male,1991-11-05 10:38:32,2024-11-06,Y,40,2.0
+CUST-00390,2024-05-22,Paid,2024-06-24,Premium,Annual,,,65.9,609,35.0,0,Priya Khan,India,Tamil Nadu,Male,1966-05-19 05:10:47,2026-04-01,N,64,2.0
+CUST-00391,2024-08-22,Refferal,2025-02-28,Basic,Monthly,,,78.61,1336,52.0,0,Aisha Rao,India,Gujarat,Female,1996-01-22 23:18:17,2024-08-24,N,77,1.0
+CUST-00392,2025-10-11,Paid,2026-06-04,Standard,Monthly,,,70.33,1758,65.0,0,Nisha Joshi,India,Telangana,Female,1984-10-05 19:02:02,,,,
+CUST-00393,2021-11-10,Refferal,2022-02-24,Basic,Monthly,2025-11-23,Too expensive,53.36,658,63.0,1,Rahul Patel,India,Rajasthan,Female,1987-03-12 09:28:34,2025-03-27,N,72,1.0
+CUST-00394,2025-01-17,Paid,2025-06-01,Premium,Monthly,,,38.44,766,46.0,0,Arjun Das,India,Haryana,Male,1969-01-05 09:26:16,2022-04-10,Y,41,1.0
+CUST-00395,2022-01-25,Paid,2022-07-05,Premium,Monthly,2023-02-26,Not enough content,58.25,513,57.0,1,Riya Rao,India,Tamil Nadu,Male,1998-02-09 05:23:08,2025-01-11,N,62,2.0
+CUST-00396,2024-02-16,Organic,2025-01-25,Standard,Annual,,,35.48,985,25.0,0,Rohan Singh,India,Karnataka,Female,2001-12-03 21:04:55,2024-08-15,N,59,2.0
+CUST-00397,2025-10-31,Organic,2026-05-27,Basic,Monthly,2026-01-29,Switched to competitor,55.33,1441,64.0,1,Riya Mehta,India,Madhya Pradesh,Male,1978-04-17 06:29:06,,,,
+CUST-00398,2021-05-05,Referral,2021-06-05,Standard,Monthly,2023-04-17,Too expensive,25.7,502,62.0,1,Aisha Patel,India,Delhi,Female,1964-02-28 22:59:05,2022-11-28,Y,10,1.0
+CUST-00399,2021-10-25,Paid,2022-08-11,Basic,Monthly,,,62.18,1463,37.0,0,Karan Joshi,India,Rajasthan,Male,1998-03-12 10:01:54,,,,
+CUST-00400,2025-06-20,Organic,2026-02-25,Premium,Annual,2025-11-23,Poor streaming quality,34.33,353,50.0,1,Pooja Khan,India,Delhi,Male,1999-12-07 04:25:48,,,,
+CUST-00401,2021-02-07,Referral,2021-09-22,Basic,Monthly,,,38.53,1025,58.0,0,Pooja Gupta,India,Madhya Pradesh,Male,1982-10-16 09:29:16,2022-09-08,Y,60,1.0
+CUST-00402,2024-10-07,Organic,2024-12-25,Basic,Monthly,2025-12-16,Too expensive,56.41,1339,49.0,1,Karan Rao,India,Delhi,Female,1986-01-22 21:19:54,2025-04-06,N,84,1.0
+CUST-00403,2023-10-03,Referral,2024-01-24,Standard,Annual,,,27.13,289,40.0,0,Nisha Das,India,Bihar,Female,1970-01-13 19:43:23,,,,
+CUST-00404,2022-11-27,Organic,2023-02-21,Standard,Annual,,,96.72,2861,30.0,0,Rohan Rao,India,West Bengal,,1963-01-13 23:45:08,,,,
+CUST-00405,2025-09-28,Referral,2026-04-09,Premium,Monthly,,,51.87,441,49.0,0,Simran Das,India,Tamil Nadu,Female,2002-06-26 23:28:06,2023-10-11,N,87,1.0
+CUST-00406,2025-08-31,Organic,2025-11-22,Basic,Annual,2025-12-21,Customer service issue,43.64,953,62.0,1,Aarav Mishra,India,Haryana,Male,1981-09-24 21:22:46,2026-04-24,N,90,1.0
+CUST-00407,2022-10-17,Organic,2022-12-17,Premium,Annual,2023-09-13,Poor streaming quality,15.53,183,48.0,1,Nisha Yadav,India,Uttar Pradesh,Female,1972-05-16 10:06:38,2024-10-17,N,67,1.0
+CUST-00408,2021-01-09,Paid,2021-03-18,Basic,Monthly,2025-02-27,Too expensive,86.35,2057,98.0,1,Kabir Yadav,India,Haryana,Male,1991-03-12 23:17:32,,,,
+CUST-00409,2021-09-15,Organic,2021-12-12,Basic,Annual,2023-09-22,Not enough content,67.44,644,47.0,1,Vivaan Patel,India,Maharashtra,Male,1961-03-06 15:32:31,,,,
+CUST-00410,2021-08-04,Referral,2021-10-25,Standard,Monthly,,,49.22,482,63.0,0,Isha Patel,India,West Bengal,Female,1963-08-06 21:27:44,,,,
+CUST-00411,2026-05-26,Paid,2027-05-18,Basic,Monthly,2026-08-07,Customer service issue,34.35,627,75.0,1,Aisha Gupta,India,Rajasthan,Male,1970-12-02 14:10:25,2025-11-10,N,89,1.0
+CUST-00412,2024-04-12,Organic,2025-04-02,Standard,Monthly,2024-08-28,Poor streaming quality,77.82,2324,81.0,1,Ananya Joshi,India,Bihar,Female,1980-04-11 20:49:51,2025-07-01,Y,73,1.0
+CUST-00413,2024-09-20,Organic,2025-07-21,Basic,Annual,2026-03-30,Switched to competitor,95.25,1341,65.0,1,Isha Singh,India,Madhya Pradesh,Female,1976-07-01 21:02:31,2023-03-27,N,65,1.0
+CUST-00414,2022-04-09,Referral,2022-09-06,Basic,Monthly,,,46.12,990,74.0,0,Rohan Singh,India,Telangana,Female,1968-06-06 05:39:02,,,,
+CUST-00415,2025-09-04,Paid,2025-10-28,Standard,Monthly,2026-01-16,Too expensive,24.72,480,76.0,1,Neha Joshi,India,Rajasthan,Female,1975-10-23 18:48:05,2023-01-05,N,46,1.0
+CUST-00416,2024-12-21,Referral,2025-03-11,Basic,Monthly,2025-08-22,Switched to competitor,22.49,597,66.0,1,Rahul Khan,India,Haryana,Female,1975-01-10 04:04:17,2023-06-04,N,67,1.0
+CUST-00417,2025-02-18,Organic,2026-01-10,Standard,Monthly,,,13.54,194,37.0,0,Rohan Gupta,India,Delhi,Male,1983-08-11 10:26:39,,,,
+CUST-00418,2023-07-29,Referral,2024-01-29,Standard,Annual,2025-03-25,Customer service issue,77.71,1570,50.0,1,Isha Yadav,India,Karnataka,Male,1985-04-28 05:17:00,,,,
+CUST-00419,2024-11-02,Paid,2025-05-25,Basic,Annual,,,98.37,2844,30.0,0,Rohan Rao,India,Rajasthan,Male,1999-09-28 01:45:44,,,,
+CUST-00420,2023-12-28,Paid,2024-05-29,Standard,Monthly,2025-01-14,Too expensive,99.37,1522,57.0,1,Ananya Gupta,India,West Bengal,Female,1996-04-21 05:05:37,2023-04-12,N,71,1.0
+CUST-00421,2023-02-11,Organic,2023-10-15,Basic,Annual,,,81.22,1435,9.0,0,Rahul Sharma,India,Madhya Pradesh,Female,1973-02-25 20:54:22,,,,
+CUST-00422,2024-04-08,Organic,2025-01-20,Basic,Annual,,,27.1,747,10.0,0,Aarav Khan,India,Tamil Nadu,Male,2000-08-14 05:54:21,,,,
+CUST-00423,2022-10-13,Refferal,2023-04-21,Basic,Monthly,,,98.05,1502,93.0,0,Neha Yadav,India,Karnataka,Female,1983-06-08 09:15:25,2026-06-09,N,68,1.0
+CUST-00424,2026-03-28,Refferal,2026-06-12,Premium,Monthly,,,41.51,680,37.0,0,Aditya Rao,India,Delhi,Female,1968-06-11 16:05:05,,,,
+CUST-00425,2024-12-09,Organic,2025-02-07,Standard,Monthly,,,42.01,617,76.0,0,Kabir Verma,India,Haryana,Female,1975-04-22 12:34:19,,,,
+CUST-00426,2025-01-23,Referral,2025-06-13,Standard,Monthly,,,72.79,1879,61.0,0,Aisha Yadav,India,Gujarat,Female,1993-05-18 14:35:23,,,,
+CUST-00427,2024-12-09,Organic,2025-03-30,Premium,Monthly,,,17.26,491,46.0,0,Ananya Verma,India,Karnataka,Female,1996-12-23 15:53:16,2022-08-12,N,100,2.0
+CUST-00428,2023-06-19,Organic,2023-08-21,Basic,Monthly,,,84.83,1856,40.0,0,Aditya Khan,India,Haryana,Female,1976-11-01 02:37:18,2026-01-30,N,57,3.0
+CUST-00429,2026-03-23,Organic,2026-07-27,Premium,Annual,,,99.75,2167,33.0,0,Neha Das,India,Gujarat,Female,1967-02-03 08:07:23,2022-12-04,Y,51,1.0
+CUST-00430,2022-02-22,Organic,2022-12-27,Standard,Monthly,,,80.42,1333,83.0,0,Rohan Gupta,India,Haryana,Male,1968-08-19 20:28:28,2024-03-31,N,95,2.0
+CUST-00431,2024-02-16,Organic,2024-11-11,Premium,Annual,2024-09-20,Customer service issue,81,670,74.0,1,Nisha Verma,India,Haryana,Male,1964-08-28 07:04:28,,,,
+CUST-00432,2021-05-20,Organic,2022-01-30,Premium,Annual,,,46.95,555,29.0,0,Aarav Patel,India,Telangana,Male,1991-06-11 10:52:24,,,,
+CUST-00433,2022-08-15,Organic,2022-12-04,Premium,Monthly,2022-12-12,Forgot to cancel trial,18.73,211,48.0,1,Karan Joshi,India,West Bengal,Female,1982-08-20 05:31:10,2022-02-02,Y,29,1.0
+CUST-00434,2024-02-28,Referral,2024-09-30,Basic,Monthly,2024-05-16,Customer service issue,81.95,865,67.0,1,Riya Das,India,Tamil Nadu,Male,1980-04-20 15:24:54,2023-04-15,N,99,2.0
+CUST-00435,2023-09-10,Referral,2024-04-08,Standard,Annual,,,64.94,1454,12.0,0,Rohan Das,India,Haryana,Male,1990-03-27 03:27:52,2023-08-19,Y,53,1.0
+CUST-00436,2026-03-04,Paid,2026-12-06,Premium,Annual,2026-04-30,Not enough content,92.1,1013,70.0,1,Isha Sharma,India,Delhi,Male,1997-04-15 22:59:02,2022-12-27,N,51,1.0
+CUST-00437,2024-05-16,Organic,2024-12-29,Standard,Monthly,,,23.08,228,71.0,0,Simran Verma,India,Uttar Pradesh,Female,1995-10-19 06:03:10,2022-03-02,N,90,1.0
+CUST-00438,2023-04-06,Referral,2023-05-17,Basic,Monthly,,,39.54,649,58.0,0,Ananya Yadav,India,Delhi,Male,1966-03-04 02:39:08,,,,
+CUST-00439,2023-05-07,Organic,2024-02-14,Premium,Monthly,,,44.37,598,42.0,0,Kabir Singh,India,Bihar,Male,1986-07-14 01:46:40,,,,
+CUST-00440,2024-05-12,Referral,2025-02-10,Basic,Annual,,,72.44,812,64.0,0,Neha Rao,India,West Bengal,Female,1999-09-17 23:59:34,2025-03-07,N,58,3.0
+CUST-00441,2025-05-07,Paid,2026-02-08,Standard,Annual,2026-03-26,Customer service issue,81.52,914,36.0,1,Kabir Joshi,India,Uttar Pradesh,Male,1994-10-27 23:52:19,2025-08-31,N,46,1.0
+CUST-00442,2022-07-09,Organic,2022-09-21,Standard,Monthly,2026-01-28,Not enough content,96.6,1317,74.0,1,Neha Verma,India,West Bengal,Female,1974-10-28 05:26:06,,,,
+CUST-00443,2024-03-19,Organic,2024-05-12,Basic,Monthly,,,38.69,766,62.0,0,Aisha Yadav,India,Karnataka,Male,1977-09-02 13:58:49,2026-01-12,Y,30,1.0
+CUST-00444,2024-02-28,Referral,2024-07-22,Standard,Monthly,,,55.94,1380,34.0,0,Ananya Gupta,India,West Bengal,Female,2000-01-22 06:17:43,2023-04-11,N,62,1.0
+CUST-00445,2021-01-19,Referral,2021-09-21,Basic,Annual,,,15.51,415,23.0,0,Aditya Patel,India,West Bengal,Male,1961-06-24 05:06:45,,,,
+CUST-00446,2026-01-06,Paid,2026-12-08,Standard,Annual,,,35,859,14.0,0,Priya Mehta,India,Bihar,Male,1983-08-23 19:12:10,,,,
+CUST-00447,2024-02-18,Refferal,2024-12-18,Premium,Annual,,,45.53,993,46.0,0,Kabir Mehta,India,Rajasthan,Male,1965-03-23 04:59:50,,,,
+CUST-00448,2022-05-01,Referral,2022-07-19,Basic,Monthly,,,64.65,1808,84.0,0,Rohan Mishra,India,Rajasthan,Male,2000-04-03 10:48:18,2024-10-30,N,88,1.0
+CUST-00449,2024-06-25,Organic,2024-12-26,Standard,Monthly,,,53.95,1048,49.0,0,Pooja Joshi,India,Madhya Pradesh,Male,1961-09-28 10:40:19,,,,
+CUST-00450,2024-09-22,Referral,2025-08-31,Basic,Monthly,,,44.7,980,51.0,0,Aarav Das,India,Madhya Pradesh,Female,1961-01-19 10:58:09,2022-02-03,Y,75,1.0
+CUST-00451,2026-01-11,Organic,2026-04-28,Premium,Monthly,2026-08-02,Switched to competitor,67.28,1148,56.0,1,Aarav Das,India,Tamil Nadu,Female,1974-10-20 12:25:41,2025-08-01,Y,44,2.0
+CUST-00452,2021-03-10,Paid,2021-09-19,Premium,Monthly,2025-06-23,Not enough content,85.08,1293,73.0,1,Aarav Mehta,India,Rajasthan,Male,1969-01-02 22:16:17,,,,
+CUST-00453,2023-04-11,Organic,2023-11-03,Basic,Annual,,,34.02,520,25.0,0,Vivaan Verma,India,Gujarat,Female,1982-04-18 21:29:47,,,,
+CUST-00454,2021-12-28,Refferal,2022-02-24,Standard,Monthly,,,42.82,482,46.0,0,Aisha Mishra,India,Delhi,Female,1973-06-24 17:15:52,,,,
+CUST-00455,2024-02-27,Referral,2024-12-14,Standard,Monthly,,,74.32,1897,61.0,0,Aditya Das,India,West Bengal,Female,1976-01-13 10:25:11,,,,
+CUST-00456,2023-10-04,Organic,2024-02-19,Standard,Annual,,,80.67,744,27.0,0,Rohan Singh,India,Maharashtra,Male,1985-06-03 01:27:19,,,,
+CUST-00457,2023-08-12,Organic,2023-11-28,Standard,Annual,,,,1937,30.0,0,Rohan Patel,India,Gujarat,Male,1985-03-24 00:18:40,2024-07-17,N,47,1.0
+CUST-00458,2026-05-25,Paid,2027-03-12,Standard,Monthly,,,31.2,843,44.0,0,Arjun Patel,India,Karnataka,Female,2002-01-26 12:42:09,,,,
+CUST-00459,2023-12-04,Referral,2024-03-08,Standard,Annual,,,59.91,1135,20.0,0,Arjun Sharma,India,West Bengal,Male,1981-08-17 07:00:25,,,,
+CUST-00460,2023-04-05,Referral,2023-12-19,Basic,Monthly,,,91.29,871,56.0,0,Rahul Mishra,India,Telangana,Female,1985-05-22 17:02:08,,,,
+CUST-00461,2021-05-16,Organic,2021-11-19,Basic,Monthly,2025-02-10,Switched to competitor,47.09,821,84.0,1,Sneha Khan,India,Haryana,Male,1990-07-04 16:01:45,2025-08-05,N,100,1.0
+CUST-00462,2022-08-05,Paid,2022-09-19,Premium,Monthly,2026-02-24,Not enough content,50.39,784,38.0,1,Rohan Yadav,India,Gujarat,Male,1967-11-03 16:28:44,2025-04-04,N,78,2.0
+CUST-00463,2025-12-06,Paid,2026-05-02,Basic,Annual,,,98.67,2929,65.0,0,Aisha Yadav,India,Uttar Pradesh ,Female,1990-01-05 04:33:46,,,,
+CUST-00464,2023-06-26,Organic,2023-08-11,Standard,Monthly,2024-05-26,Not enough content,22.83,530,67.0,1,Simran Yadav,Nepal,Karnataka,Female,1998-10-14 09:02:43,2026-08-07,Y,54,2.0
+CUST-00465,2026-01-02,Paid,2026-09-25,Basic,Monthly,2026-08-06,Not enough content,74.38,1775,90.0,1,Simran Khan,India,Maharashtra,Female,1974-04-24 16:51:20,2026-06-09,N,49,2.0
+CUST-00466,2023-12-05,Organic,2024-01-21,Premium,Monthly,2024-10-08,Too expensive,86.96,1683,84.0,1,Karan Singh,India,Tamil Nadu,Male,1968-01-10 04:43:15,,,,
+CUST-00467,2024-01-05,Organic,2024-06-02,Standard,Monthly,2024-06-11,Not enough content,26.11,616,54.0,1,Kabir Mishra,India,Haryana,Female,1975-07-31 09:08:20,,,,
+CUST-00468,2023-05-13,Organic,2024-01-13,Standard,Annual,,,75.15,1796,19.0,0,Aisha Yadav,India,West Bengal,Male,1972-05-17 12:55:52,2023-01-15,N,95,2.0
+CUST-00469,2024-01-23,Referral,2024-10-07,Basic,Monthly,,,53.86,510,40.0,0,Arjun Patel,India,Karnataka,Male,1986-05-01 11:45:01,,,,
+CUST-00470,2021-05-14,Organic,2021-08-25,Standard,Monthly,2021-09-03,Too expensive,87.19,1125,69.0,1,Arjun Rao,India,Uttar Pradesh,Female,1998-11-13 08:42:53,,,,
+CUST-00471,2021-04-26,Organic,2021-09-09,Premium,Monthly,2022-11-10,Switched to competitor,91.94,762,83.0,1,Kabir Verma,India,Haryana,Male,1986-11-02 23:08:12,,,,
+CUST-00472,2023-08-13,Referral,2023-10-31,Standard,Monthly,2026-07-17,Switched to competitor,88.9,1708,64.0,1,Ananya Rao,India,Delhi,Male,1965-08-24 21:45:00,2025-10-30,N,75,1.0
+CUST-00473,2024-04-15,Referral,2024-09-07,Standard,Monthly,,,18.59,507,56.0,0,Simran Verma,India,Maharashtra,Female,1974-02-28 09:47:12,,,,
+CUST-00474,2024-01-11,Paid,2024-02-29,Standard,Monthly,,,78.84,1688,19.0,0,Rohan Verma,India,Karnataka,Male,1991-01-07 14:00:32,,,,
+CUST-00475,2023-05-12,Organic,2024-04-07,Basic,Monthly,,,93.16,1770,57.0,0,Rohan Mehta,India,Delhi,Female,1974-11-12 02:30:51,,,,
+CUST-00476,2022-08-14,Paid,2023-01-07,Standard,Monthly,,,67.05,1902,65.0,0,Rohan Sharma,India,Bihar,Female,1986-05-21 22:07:14,2025-05-04,Y,61,2.0
+CUST-00477,2024-11-24,Organic,2025-09-11,Basic,Annual,,,65.27,769,30.0,0,Priya Sharma,India,Telangana,Male,1991-03-26 07:46:19,,,,
+CUST-00478,2024-04-28,Paid,2024-07-10,Basic,Annual,,,16.91,163,21.0,0,Kabir Sharma,India,Delhi,Female,1974-10-24 04:50:52,,,,
+CUST-00479,2021-04-05,Organic,2021-10-25,Standard,Monthly,2021-12-02,Switched to competitor,87.46,2465,63.0,1,Vivaan Patel,India,Madhya Pradesh,Male,1989-02-17 20:15:46,2024-02-07,N,75,1.0
+CUST-00480,2023-06-27,Organic,2024-05-10,Premium,Monthly,,,17.03,474,2.0,0,Riya Yadav,India,Uttar Pradesh,Male,1977-11-30 10:38:17,,,,
+CUST-00481,2024-11-27,Organic,2025-04-07,Premium,Monthly,,,40.27,927,32.0,0,Vivaan Sharma,India,Uttar Pradesh,Male,1966-01-28 16:40:50,2023-02-14,N,88,2.0
+CUST-00482,2025-04-23,Paid,2026-01-30,Premium,Monthly,2025-07-04,Poor streaming quality,93.54,1255,89.0,1,Rahul Joshi,India,Uttar Pradesh,Male,1976-09-30 04:23:07,,,,
+CUST-00483,2022-07-30,Organic,2023-01-31,Standard,Monthly,,,95.62,2805,46.0,0,Sneha Yadav,India,Haryana,Female,1979-11-05 23:08:38,,,,
+CUST-00484,2026-01-31,Organic,2026-08-16,Basic,Annual,,,99.29,2466,34.0,0,Rahul Gupta,India,West Bengal,Male,1960-02-09 05:36:14,,,,
+CUST-00485,2024-07-31,Paid,2025-04-13,Standard,Annual,,,54.44,1243,1.0,0,Aarav Verma,India,Tamil Nadu,Female,2000-03-03 12:24:38,,,,
+CUST-00486,2023-05-29,Referral,2023-07-21,Premium,Monthly,2025-09-12,Switched to competitor,28.43,367,41.0,1,Vivaan Rao,India,Uttar Pradesh,Female,1983-10-03 09:34:54,2025-09-07,N,84,3.0
+CUST-00487,2024-06-12,Organic,2025-04-26,Standard,Annual,,,55.44,1069,43.0,0,Kabir Yadav,India,Uttar Pradesh,Male,1961-08-19 17:16:55,,,,
+CUST-00488,2025-10-16,Paid,2026-03-11,Standard,Monthly,2026-08-20,Forgot to cancel trial,21.89,571,74.0,1,Priya Mehta,India,Telangana,Female,1999-01-22 07:34:07,,,,
+CUST-00489,2022-04-01,Paid,2023-03-02,Standard,Monthly,,,88.9,2394,36.0,0,Neha Yadav,India,Maharashtra,Male,1998-06-25 11:23:27,2022-08-17,Y,72,1.0
+CUST-00490,2021-10-29,Organic,2022-04-21,Standard,Monthly,,,61.76,1257,38.0,0,Aarav Verma,India,Maharashtra,Female,1960-07-17 00:45:01,2026-02-16,N,36,1.0
+CUST-00491,2023-06-03,Refferal,2023-08-13,Premium,Monthly,2024-03-23,Customer service issue,48.18,940,65.0,1,Karan Khan,India,West Bengal,Male,1967-05-05 23:54:30,2022-11-18,N,81,1.0
+CUST-00492,2021-06-18,Referral,2021-10-17,Standard,Annual,,,19.91,465,7.0,0,Priya Mishra,India,Bihar,Female,1976-05-15 07:42:00,,,,
+CUST-00493,2025-08-05,Organic,2026-01-01,Standard,Monthly,2026-07-09,Not enough content,48.25,947,35.0,1,Ananya Singh,India,Karnataka,Female,1982-10-29 03:19:28,2024-12-18,N,63,2.0
+CUST-00494,2026-05-02,Organic,2026-07-24,Basic,Monthly,,,88.35,1519,61.0,0,Rohan Yadav,India,Gujarat,Female,1992-08-28 15:29:06,,,,
+CUST-00495,2024-04-30,Organic,2025-04-24,Standard,Monthly,,,74.19,733,64.0,0,Arjun Mehta,Nepal,Madhya Pradesh,Male,1979-02-04 09:26:42,,,,
+CUST-00496,2026-05-21,Organic,2026-11-29,Basic,Annual,,,20.16,217,42.0,0,Priya Yadav,India,Gujarat,Male,1987-07-12 04:31:59,,,,
+CUST-00497,2021-05-18,Paid,2021-12-07,Premium,Monthly,2025-05-07,Customer service issue,26.9,665,78.0,1,Aisha Patel,India,Rajasthan,Male,1960-06-15 11:39:31,2023-01-15,Y,60,1.0
+CUST-00498,2024-06-23,Referral,2025-03-13,Standard,Monthly,2026-05-28,Customer service issue,47.12,403,42.0,1,Rohan Khan,India,Uttar Pradesh,Female,1989-08-19 18:00:41,,,,
+CUST-00499,2023-06-08,Referral,2023-10-12,Standard,Monthly,2025-07-16,Not enough content,21.81,200,66.0,1,Karan Gupta,India,Gujarat,Female,2001-03-11 11:08:14,2026-07-07,Y,59,1.0
+CUST-00500,2022-07-11,Organic,2023-01-04,Basic,Annual,,,94.25,2630,37.0,0,Isha Gupta,India,Tamil Nadu,Female,1983-09-05 18:09:09,2022-08-03,N,77,1.0
+CUST-00501,2022-09-18,Paid,2023-09-13,Standard,Monthly,,,69.74,1638,46.0,0,Isha Yadav,India,Bihar,Female,1980-06-21 03:37:29,,,,
+CUST-00502,2023-12-31,Organic,2024-08-01,Standard,Monthly,2026-07-24,Customer service issue,21.24,172,62.0,1,Nisha Verma,India,Telangana,Female,1973-05-15 10:29:11,2026-02-09,N,,2.0
+CUST-00503,2024-07-11,Paid,2024-10-04,Basic,Annual,,,,1212,31.0,0,Sneha Verma,India,Maharashtra,Male,2002-12-10 08:28:53,2023-06-04,N,57,1.0
+CUST-00504,2021-11-26,Organic,2022-09-11,Premium,Monthly,,,45.04,1117,2.0,0,Rahul Gupta,India,Uttar Pradesh,Female,1961-06-29 17:27:38,2026-06-15,N,82,1.0
+CUST-00505,2024-05-18,Referral,2024-09-07,Basic,Monthly,,,34.29,589,72.0,0,Aditya Gupta,India,West Bengal,Female,1972-11-25 22:08:46,,,,
+CUST-00506,2026-02-03,Referral,2026-09-13,Standard,Monthly,,,62.58,1146,52.0,0,Aarav Yadav,Nepal,Karnataka,Female,1966-03-29 19:20:02,,,,
+CUST-00507,2021-01-21,Organic,2021-07-31,Basic,Monthly,,,14.15,256,33.0,0,Vivaan Khan,India,Bihar,Male,1998-12-25 02:36:24,2026-02-03,N,62,1.0
+CUST-00508,2025-10-29,Paid,2026-02-21,Standard,Monthly,2026-08-27,Too expensive,53.48,666,72.0,1,Aisha Das,India,Telangana,Male,1981-09-19 02:23:39,2026-08-24,N,54,1.0
+CUST-00509,2024-05-04,Paid,2025-03-23,Standard,Monthly,2024-10-31,Switched to competitor,86.4,2062,66.0,1,Riya Verma,India,Rajasthan,Female,2001-07-04 09:28:51,,,,
+CUST-00510,2022-11-18,Referral,2023-03-02,Premium,Monthly,,,93.73,962,49.0,0,Nisha Joshi,India,West Bengal,Male,1989-12-06 12:54:14,2025-03-07,Y,46,1.0
+CUST-00511,2025-01-14,Paid,2025-02-26,Basic,Monthly,,,42.79,820,43.0,0,Arjun Patel,India,Madhya Pradesh,Male,1985-01-21 02:20:32,,,,
+CUST-00512,2024-05-24,Organic,2025-01-04,Premium,Monthly,,,68.88,809,55.0,0,Simran Khan,India,Maharashtra,Female,1983-04-15 04:16:50,2023-12-25,N,77,1.0
+CUST-00513,2025-03-23,Paid,2026-03-06,Standard,Annual,2026-01-25,Too expensive,32.72,295,31.0,1,Arjun Rao,India,Telangana,Male,1969-02-13 05:05:27,2022-07-12,N,76,2.0
+CUST-00514,2021-06-13,Organic,2022-05-03,Basic,Monthly,2022-01-04,Switched to competitor,61.73,688,57.0,1,Nisha Das,India,Karnataka,Male,1985-04-16 19:46:28,2024-08-24,N,63,2.0
+CUST-00515,2021-04-29,Paid,2021-07-12,Basic,Monthly,,,35.09,952,72.0,0,Nisha Rao,India,Tamil Nadu,Male,1990-11-01 17:26:34,,,,
+CUST-00516,2024-07-12,Organic,2024-12-04,Basic,Monthly,,,62.7,745,52.0,0,Neha Gupta,India,Bihar,Female,2003-06-10 09:22:21,2024-12-13,N,71,1.0
+CUST-00517,2022-09-02,Paid,2022-10-01,Premium,Annual,,,27.93,394,23.0,0,Isha Gupta,India,Maharashtra,Female,1984-09-14 00:05:02,2025-04-08,N,68,1.0
+CUST-00518,2022-04-24,Referral,2022-05-26,Basic,Monthly,2023-03-11,Switched to competitor,94.88,1047,91.0,1,neha joshi,India,Madhya Pradesh,Male,2002-03-31 17:12:38,,,,
+CUST-00519,2023-04-26,Organic,2024-01-12,Standard,Monthly,,,90.15,2180,45.0,0,Nisha Singh,India,Karnataka,Male,2002-07-03 06:57:00,,,,
+CUST-00520,2024-12-26,Organic,2025-08-28,Standard,Monthly,,,42.3,753,40.0,0,Kabir Mishra,India,Bihar,Female,1983-07-07 16:20:29,2025-10-01,N,71,3.0
+CUST-00521,2021-12-27,Referral,2022-05-22,Premium,Monthly,,,80.56,2317,60.0,0,Aarav Mehta,India,Haryana,Female,1979-10-07 21:00:52,2024-06-11,N,72,3.0
+CUST-00522,2026-05-08,Organic,2026-10-28,Standard,Annual,,,21.3,482,2.0,0,Sneha Mehta,India,Haryana,Female,1966-06-03 11:20:34,2022-11-08,N,72,1.0
+CUST-00523,2023-04-25,Paid,2023-09-12,Standard,Annual,,,77.4,1524,36.0,0,Rahul Yadav,India,Telangana,Female,1972-01-31 06:58:02,,,,
+CUST-00524,2021-10-30,Paid,2022-09-23,Basic,Annual,2024-04-02,Customer service issue,37.56,843,40.0,1,Rahul Mishra,India,Gujarat,Male,1999-07-23 18:42:39,,,,
+CUST-00525,2021-05-23,Organic,2022-01-27,Premium,Monthly,,,24.79,220,60.0,0,Neha Sharma,India,West Bengal,Female,1966-03-22 21:14:37,2022-07-04,N,71,1.0
+CUST-00526,2025-09-17,Referral,2025-12-04,Basic,Monthly,,,71.99,2082,71.0,0,Priya Sharma,India,Delhi,Female,1977-11-13 01:06:23,,,,
+CUST-00527,2021-08-16,Paid,2021-11-15,Basic,Monthly,,,53.86,1564,61.0,0,Simran Joshi,India,Haryana,Female,1991-06-09 17:47:31,2025-08-13,Y,76,1.0
+CUST-00528,2023-04-21,Paid,2023-09-10,Premium,Annual,,,59.11,832,1.0,0,Rahul Patel,India,Gujarat,Female,1970-10-29 20:41:33,2022-03-01,N,49,1.0
+CUST-00529,2024-09-04,Organic,2024-11-03,Basic,Annual,,,58.28,1272,,0,Isha Singh,India,Tamil Nadu,Female,2003-11-01 11:10:36,,,,
+CUST-00530,2023-10-27,Organic,2024-07-14,Basic,Annual,,,18.16,226,,0,Rohan Patel,India,Rajasthan,Female,1989-03-23 22:05:50,2025-12-28,N,74,1.0
+CUST-00531,2022-06-11,Organic,2022-12-22,Standard,Monthly,2022-09-15,Customer service issue,17.46,350,64.0,1,Kabir Yadav,India,Madhya Pradesh,Male,1961-04-10 20:35:49,2023-12-22,Y,42,1.0
+CUST-00532,2021-08-05,Referral,2022-07-04,Basic,Annual,,,65.29,1629,1.0,0,Vivaan Yadav,India,Karnataka,Female,1971-02-14 12:31:39,,,,
+CUST-00533,2024-11-28,Referral,2025-11-15,Basic,Monthly,2026-07-15,Forgot to cancel trial,67.27,1929,50.0,1,Rahul Mehta,India,Madhya Pradesh,Female,1993-04-26 23:02:11,2023-03-19,N,90,1.0
+CUST-00534,2023-09-12,Referral,2024-05-01,Standard,Annual,2025-08-12,Switched to competitor,17.09,264,61.0,1,Aditya Khan,India,Uttar Pradesh,Male,1998-11-04 09:59:17,,,,
+CUST-00535,2021-04-07,Organic,2021-09-21,Standard,Monthly,,,45.91,1068,53.0,0,Sneha Singh,India,Maharashtra,Female,2001-09-17 00:39:30,2025-06-29,N,68,2.0
+CUST-00536,2021-12-30,Paid,2022-03-24,Standard,Monthly,,,66.31,1576,42.0,0,Aditya Mehta,India,Rajasthan,Male,1998-04-20 19:57:22,2022-03-06,N,75,1.0
+CUST-00537,2024-02-04,Referral,2024-04-07,Basic,Monthly,,,70.12,902,49.0,0,Aditya Singh,India,Gujarat,Female,1963-05-14 02:37:22,,,,
+CUST-00538,2021-12-04,Paid,2022-07-11,Standard,Annual,,,85.05,1857,17.0,0,Neha Mehta,India,Madhya Pradesh,Male,1992-11-01 03:16:55,2025-07-06,N,69,2.0
+CUST-00539,2023-02-25,Organic,2023-04-05,Premium,Monthly,,,49.59,1112,50.0,0,Isha Mishra,India,Rajasthan,Female,1964-12-15 18:06:59,,,,
+CUST-00540,2021-09-07,Referral,2021-11-13,Basic,Monthly,2022-11-19,Not enough content,60.69,1506,68.0,1,Riya Sharma,India,Uttar Pradesh,Male,1963-06-12 04:37:22,,,,
+CUST-00541,2025-05-19,Organic,2025-12-05,Basic,Monthly,,,63.32,1900,78.0,0,Rahul Sharma,India,Delhi,Female,1991-02-20 00:09:53,,,,
+CUST-00542,2024-06-19,Organic,2025-01-04,Basic,Monthly,,,40.14,357,52.0,0,Aarav Gupta,India,Gujarat,Female,1981-07-08 03:07:45,2022-09-02,Y,29,2.0
+CUST-00543,2025-04-23,Referral,2026-04-21,Standard,Annual,,,17.67,220,26.0,0,Ananya Rao,India,West Bengal,Male,1989-02-26 22:13:30,2025-10-26,Y,66,2.0
+CUST-00544,2021-04-16,Paid,2021-07-26,Basic,Monthly,,,13.36,150,34.0,0,Sneha Joshi,India,Bihar,Male,1998-04-26 00:08:51,2024-09-20,N,91,3.0
+CUST-00545,2023-01-24,Organic,2023-07-30,Standard,Monthly,,,85.73,977,50.0,0,Pooja Gupta,India,Karnataka,Female,1963-02-05 05:56:14,2023-02-18,N,63,1.0
+CUST-00546,2022-06-22,Paid,2023-02-11,Premium,Annual,,,30.41,547,28.0,0,Riya Rao,India,Bihar,Male,1983-09-27 11:52:02,2024-04-06,N,90,1.0
+CUST-00547,2024-06-03,Refferal,2024-10-01,Basic,Monthly,,,67.82,1853,49.0,0,Vivaan Patel,Nepal,Bihar,Male,1997-07-19 13:44:11,,,,
+CUST-00548,2025-07-07,Organic,2025-10-04,Standard,Monthly,2025-08-24,Too expensive,63.19,1129,58.0,1,Pooja Patel,India,Tamil Nadu,Female,1979-10-24 15:41:03,,,,
+CUST-00549,2022-04-02,Referral,2022-08-17,Basic,Monthly,2023-07-05,Not enough content,47.76,1084,78.0,1,Riya Das,India,West Bengal,Male,1983-07-21 23:51:52,2022-01-27,Y,54,1.0
+CUST-00550,2025-03-25,Organic,2025-12-12,Basic,Monthly,2025-05-26,Too expensive,85.5,1392,99.0,1,Neha Sharma,India,Tamil Nadu,Male,1982-05-27 17:15:45,,,,
+CUST-00551,2024-03-10,Organic,2024-12-11,Standard,Monthly,2025-08-19,Forgot to cancel trial,73.75,1109,75.0,1,Rahul Gupta,India,Karnataka,Male,2000-10-27 16:42:16,,,,
+CUST-00552,2025-07-12,Paid,2025-12-30,Standard,Monthly,,,14.97,395,64.0,0,Neha Joshi,India,Madhya Pradesh,Female,1962-03-31 01:12:39,2025-02-20,Y,36,3.0
+CUST-00553,2021-06-13,Paid,2021-08-10,Premium,Monthly,,,80.56,1806,64.0,0,Neha Gupta,India,Uttar Pradesh,Female,1999-07-05 15:47:41,2026-07-21,N,88,2.0
+CUST-00554,2026-06-12,Organic,2026-07-28,Standard,Annual,,,57.1,898,41.0,0,Rohan Mishra,India,Maharashtra,Male,1996-09-26 01:44:17,,,,
+CUST-00555,2023-05-23,Organic,2024-01-03,Basic,Annual,,,43.18,1214,24.0,0,Aarav Gupta,India,Telangana,Female,1996-07-24 09:03:52,2026-06-30,N,40,3.0
+CUST-00556,2022-07-17,Paid,2023-01-01,Standard,Annual,,,76.23,1446,30.0,0,Simran Verma,India,Gujarat,Female,1978-07-21 08:27:58,,,,
+CUST-00557,2022-01-02,Paid,2022-10-27,Basic,Monthly,2022-04-09,Too expensive,72.68,882,78.0,1,Karan Gupta,India,Bihar,Female,1983-03-20 07:32:31,2026-05-23,N,85,2.0
+CUST-00558,2026-05-31,Referral,2026-07-11,Premium,Monthly,2026-07-29,Too expensive,40.01,745,73.0,1,Vivaan Patel,India,Bihar,,1976-08-08 14:48:50,,,,
+CUST-00559,2025-11-08,Referral,2026-09-15,Standard,Annual,,,98.51,2250,45.0,0,Priya Gupta,India,Madhya Pradesh,Male,1971-04-30 02:47:11,,,,
+CUST-00560,2021-09-21,Organic,2022-04-11,Basic,Annual,,,69.43,1116,,0,Vivaan Verma,India,Karnataka,Male,1999-05-24 15:25:38,,,,
+CUST-00561,2023-06-12,Paid,2023-12-18,Standard,Monthly,,,65.69,1745,60.0,0,Isha Rao,India,Karnataka,Female,1982-10-08 05:07:15,2026-06-25,N,98,1.0
+CUST-00562,2025-01-12,Paid,2025-12-16,Standard,Monthly,2025-08-16,Too expensive,19.07,376,57.0,1,Arjun Singh,India,Uttar Pradesh,Female,1992-07-19 22:02:43,,,,
+CUST-00563,2024-03-31,Paid,2024-07-04,Standard,Monthly,,,37.29,682,60.0,0,Rahul Khan,India,Telangana,Male,1964-07-14 22:27:33,,,,
+CUST-00564,2022-01-15,Organic,2022-12-02,Basic,Monthly,,,51.88,1395,70.0,0,Kabir Sharma,India,Karnataka,Male,1995-07-02 18:56:31,2025-11-24,N,69,1.0
+CUST-00565,2022-12-25,Organic,2023-10-27,Basic,Monthly,,,67.85,1234,65.0,0,Priya Khan,India,West Bengal,Male,1989-08-24 19:05:13,,,,
+CUST-00566,2023-01-09,Organic,2024-01-01,Basic,Monthly,2024-09-28,Forgot to cancel trial,57.6,986,75.0,1,Rahul Singh,India,Gujarat,Male,2004-11-21 17:21:50,,,,
+CUST-00567,2022-08-03,Organic,2022-10-14,Basic,Annual,,,79.37,816,52.0,0,Simran Joshi,India,Maharashtra,Male,1966-01-11 01:11:22,,,,
+CUST-00568,2026-04-13,Refferal,2026-08-22,Standard,Monthly,,,35.83,572,34.0,0,Karan Gupta,India,Rajasthan,Female,1984-04-20 02:29:07,2023-04-22,N,57,1.0
+CUST-00569,2022-02-12,Paid,2022-08-18,Basic,Monthly,,,74.08,1240,66.0,0,Pooja Rao,India,Uttar Pradesh,Female,1983-01-01 15:19:53,,,,
+CUST-00570,2024-11-19,Paid,2025-07-16,Standard,Monthly,,,84.03,1006,60.0,0,Aarav Das,India,Karnataka,Male,1984-03-24 03:16:31,,,,
+CUST-00571,2026-01-05,Paid,2026-09-18,Standard,Annual,,,79.55,1665,13.0,0,Aisha Verma,India,Maharashtra,Female,1962-06-12 19:43:51,,,,
+CUST-00572,2025-05-15,Paid,2026-04-19,Basic,Annual,,,80.05,894,48.0,0,Sneha Verma,India,Tamil Nadu,Female,1981-04-16 05:39:05,,,,
+CUST-00573,2025-05-24,Paid,2025-12-02,Premium,Monthly,,,90.29,1167,36.0,0,Aarav Verma,India,West Bengal,Female,1973-06-23 18:53:41,,,,
+CUST-00574,2021-11-15,Paid,2022-02-08,Standard,Monthly,2022-10-28,Poor streaming quality,20.31,413,59.0,1,Neha Joshi,India,Haryana,Male,1987-10-12 19:41:29,,,,
+CUST-00575,2021-09-25,Paid,2022-07-19,Basic,Monthly,,,73.65,1025,64.0,0,Karan Verma,India,Gujarat,Male,1970-06-11 11:23:12,2024-05-24,N,61,1.0
+CUST-00576,2025-04-21,Organic,2025-11-24,Standard,Annual,,,97.27,2147,22.0,0,Arjun Rao,India,Karnataka,Male,1979-07-30 12:24:15,,,,
+CUST-00577,2025-02-07,Paid,2025-12-05,Basic,Monthly,,,62.9,1459,56.0,0,Nisha Yadav,India,Bihar,Female,1987-11-25 20:07:20,,,,
+CUST-00578,2025-01-28,Paid,2025-05-09,Premium,Annual,,,31.9,467,26.0,0,Vivaan Yadav,India,Haryana,Female,1962-11-18 15:35:58,,,,
+CUST-00579,2023-04-20,Referral,2023-07-14,Standard,Monthly,,,99.88,991,43.0,0,Aisha Mehta,India,West Bengal,Male,1995-05-28 15:02:00,,,,
+CUST-00580,2023-11-17,Refferal,2024-08-18,Standard,Monthly,,,28.19,529,56.0,0,Aditya Das,India,Uttar Pradesh,Male,1992-03-16 19:35:39,,,,
+CUST-00581,2021-01-31,Referral,2021-07-24,Premium,Monthly,,,42.18,424,36.0,0,Karan Sharma,India,Delhi,Male,1962-07-30 19:57:09,2026-08-23,N,93,2.0
+CUST-00582,2022-08-08,Paid,2023-06-06,Premium,Monthly,,,27.96,541,81.0,0,Arjun Khan,India,Haryana,Male,1962-11-29 23:59:46,2022-11-16,N,63,2.0
+CUST-00583,2023-11-27,Organic,2024-02-06,Premium,Monthly,,,53.4,1280,45.0,0,Vivaan Singh,India,West Bengal,Male,1998-04-06 06:18:12,,,,
+CUST-00584,2021-09-10,Paid,2022-01-07,Basic,Monthly,,,49.43,1070,37.0,0,Neha Das,India,Haryana,Female,1972-09-30 19:48:12,,,,
+CUST-00585,2021-09-19,Referral,2022-09-05,Basic,Annual,,, ,995,18.0,0,Vivaan Mehta,India,West Bengal,Male,1998-09-25 13:52:04,,,,
+CUST-00586,2021-04-01,Referral,2022-02-07,Standard,Monthly,2021-08-13,Too expensive,93.72,2700,90.0,1,Simran Yadav,India,Uttar Pradesh,Male,1982-06-19 17:12:06,2026-03-16,N,58,3.0
+CUST-00587,2022-02-26,Referral,2022-05-05,Standard,Annual,,,54.6,559,19.0,0,simran gupta,India,Telangana,Female,1975-05-27 12:49:41,,,,
+CUST-00588,2026-06-16,Organic,2027-05-12,Standard,Monthly,2026-07-21,Poor streaming quality,57.76,1580,45.0,1,Pooja Das,India,Tamil Nadu,Male,1972-04-23 05:42:40,2024-07-15,N,56,2.0
+CUST-00589,2024-10-28,Paid,2025-03-06,Standard,Monthly,2025-01-02,Poor streaming quality,90.13,2308,86.0,1,Rohan Patel,India,Madhya Pradesh,Female,1989-08-27 09:22:47,,,,
+CUST-00590,2026-03-19,Referral,2026-07-21,Basic,Annual,,,84.13,1450,35.0,0,Priya Patel,India,Haryana,Female,1964-12-08 11:19:15,,,,
+CUST-00591,2022-06-01,Paid,2022-12-13,Basic,Annual,,,33.85,385,43.0,0,Rohan Das,India,Karnataka,Female,1978-02-12 08:20:48,,,,
+CUST-00592,2024-04-16,Paid,2024-07-17,Standard,Monthly,,,14.11,161,61.0,0,Nisha Khan,India,Telangana,Male,1975-07-25 11:49:06,2026-08-07,N,51,1.0
+CUST-00593,2025-11-26,Paid,2026-05-29,Basic,Annual,,,67.76,1916,37.0,0,Pooja Khan,India,Karnataka,Female,1966-12-09 06:45:07,,,,
+CUST-00594,2022-12-08,Paid,2023-06-08,Standard,Monthly,2024-04-22,Switched to competitor,86.49,1137,99.0,1,Pooja Joshi,India,Haryana,Male,1975-11-16 23:45:52,2024-01-23,N,67,1.0
+CUST-00595,2024-08-11,Organic,2025-03-06,Standard,Monthly,2026-03-28,Too expensive,61.09,1664,39.0,1,Neha Verma,India,Karnataka,Female,1983-10-16 02:17:32,2024-03-28,N,68,1.0
+CUST-00596,2024-10-22,Organic,2025-02-11,Standard,Monthly,2026-02-17,Too expensive,31.36,598,53.0,1,Isha Singh,India,West Bengal,Male,1990-06-28 10:16:18,,,,
+CUST-00597,2025-07-29,Referral,2026-04-20,Standard,Monthly,2026-02-10,Switched to competitor,77.49,1407,69.0,1,Arjun Gupta,India,Tamil Nadu,Female,1963-11-20 09:46:57,2024-05-06,N,47,1.0
+CUST-00598,2026-04-30,Referral,2026-09-03,Standard,Monthly,,,71.24,1541,89.0,0,Nisha Verma,India,Uttar Pradesh,Male,1999-04-04 17:37:56,2024-01-09,N,56,1.0
+CUST-00599,2024-05-19,Referral,2024-11-03,Standard,Monthly,,,62.15,791,74.0,0,Pooja Rao,India,Uttar Pradesh,Male,1999-07-13 13:38:24,,,,
+CUST-00600,2024-03-15,Organic,2024-09-12,Basic,Annual,,,88.1,1535,60.0,0,Aarav Joshi,India,Telangana,Female,1991-02-20 08:07:27,2022-11-26,N,92,1.0
+CUST-00601,2025-10-10,Organic,2026-07-21,Standard,Annual,2026-06-04,Not enough content,81.22,2327,39.0,1,Ananya Khan,India,Uttar Pradesh,Male,2001-08-04 15:02:08,,,,
+CUST-00602,2024-10-05,Organic,2025-08-05,Standard,Annual,,,71.1,941,23.0,0,Aisha Khan,India,Bihar,Male,1979-04-04 17:17:24,2022-08-11,N,50,1.0
+CUST-00603,2022-12-27,Referral,2023-11-13,Basic,Annual,2024-12-14,Customer service issue,70.82,2002,47.0,1,Karan Patel,India,Haryana,Female,1996-12-21 00:48:15,,,,
+CUST-00604,2024-06-18,Paid,2025-03-02,Standard,Monthly,,,70.6,2109,43.0,0,Pooja Joshi,India,Bihar,Female,1992-09-22 08:44:37,,,,
+CUST-00605,2024-01-08,Refferal,2024-05-08,Premium,Monthly,,,58.68,536,69.0,0,Rahul Das,India,Gujarat,Male,1985-04-24 17:05:33,,,,
+CUST-00606,2022-04-05,Organic,2022-12-30,Basic,Monthly,2024-04-08,Forgot to cancel trial,53.35,1050,69.0,1,Pooja Das,India,Gujarat,Male,1968-01-29 08:19:45,2026-05-22,N,100,3.0
+CUST-00607,2023-11-02,Paid,2024-01-19,Standard,Monthly,,,74.73,880,53.0,0,Sneha Khan,India,Bihar,Female,1985-02-02 16:34:14,,,,
+CUST-00608,2024-06-05,Referral,2025-05-21,Premium,Monthly,,,66.1,1433,59.0,0,Sneha Singh,India,West Bengal,Male,2000-07-23 13:56:46,2025-07-15,N,56,2.0
+CUST-00609,2025-12-19,Organic,2026-10-08,Premium,Monthly,2026-08-29,Too expensive,55.62,1656,40.0,1,Kabir Patel,India,West Bengal,Female,2004-04-22 00:09:50,2025-03-13,N,66,2.0
+CUST-00610,2024-03-11,Refferal,2024-10-18,Standard,Monthly,,,24.01,666,48.0,0,Nisha Mehta,India,Maharashtra,Female,1980-02-29 10:09:54,2026-07-26,N,83,3.0
+CUST-00611,2021-11-27,Paid,2022-04-04,Standard,Monthly,,,74.06,2099,39.0,0,Rahul Patel,India,Bihar,Female,1971-02-26 12:17:31,2026-02-09,N,70,3.0
+CUST-00612,2026-06-06,Organic,2026-08-31,Premium,Monthly,2026-08-28,Switched to competitor,69.19,878,61.0,1,Rohan Joshi,India,Madhya Pradesh,Female,1993-08-21 00:53:31,,,,
+CUST-00613,2024-03-06,Organic,2024-10-27,Standard,Monthly,2025-03-25,Switched to competitor,42.77,852,56.0,1,Rahul Mehta,India,Madhya Pradesh ,Male,1963-06-02 06:53:46,,,,
+CUST-00614,2022-07-31,Referral,2023-04-12,Basic,Monthly,,,43.99,579,45.0,0,Rahul Singh,India,Uttar Pradesh,Male,1966-10-19 08:46:49,2026-02-13,Y,47,2.0
+CUST-00615,2025-02-23,Paid,2025-07-08,Basic,Annual,,,34.45,957,36.0,0,Nisha Khan,India,Madhya Pradesh,Male,1985-04-15 01:27:52,2024-08-23,N,75,2.0
+CUST-00616,2023-02-12,Referral,2023-08-31,Standard,Monthly,,,96.68,1180,58.0,0,Vivaan Khan,India,Madhya Pradesh,Male,2004-07-22 23:31:43,,,,
+CUST-00617,2023-01-13,Referral,2023-03-07,Standard,Annual,,,87.83,1000,30.0,0,Priya Verma,Nepal,Karnataka,Female,1974-10-17 22:04:55,2026-06-07,Y,32,2.0
+CUST-00618,2025-08-12,Paid,2025-11-11,Basic,Annual,,,61.8,511,39.0,0,Rohan Verma,India,Telangana,Female,1979-12-13 11:23:37,2024-11-16,N,57,1.0
+CUST-00619,2025-10-08,Referral,2025-11-19,Basic,Monthly,,,47.93,575,42.0,0,Priya Mishra,India,West Bengal,Female,1974-07-03 23:02:29,,,,
+CUST-00620,2023-11-18,Referral,2024-02-06,Standard,Monthly,2024-07-01,Customer service issue,77.09,939,83.0,1,Nisha Khan,India,Gujarat,Female,1979-10-28 03:07:16,,,,
+CUST-00621,2023-01-19,Organic,2023-03-13,Standard,Monthly,,,58.9,572,44.0,0,Riya Gupta,India,Madhya Pradesh,Female,1960-04-26 10:55:01,2026-07-03,N,51,3.0
+CUST-00622,2025-09-29,Referral,2025-12-27,Premium,Monthly,,,97.89,2652,48.0,0,Pooja Mehta,India,West Bengal,Male,1986-10-05 20:39:58,,,,
+CUST-00623,2021-12-14,Organic,2022-07-17,Standard,Monthly,,,17.79,448,35.0,0,Sneha Yadav,India,West Bengal,Female,1986-10-30 18:58:56,,,,
+CUST-00624,2025-02-08,Organic,2025-04-10,Premium,Annual,,,15.97,217,21.0,0,Priya Singh,India,Delhi,Male,1974-03-14 14:23:11,,,,
+CUST-00625,2024-03-18,Organic,2025-02-28,Premium,Annual,2024-11-10,Customer service issue,62.46,1576,71.0,1,Priya Yadav,India,Haryana,Male,1971-11-18 15:47:25,,,,
+CUST-00626,2025-09-11,Referral,2026-06-18,Basic,Monthly,,,30.68,530,54.0,0,Nisha Das,India,Haryana,Female,1994-04-09 17:42:34,2025-01-01,N,54,1.0
+CUST-00627,2023-04-25,Organic,2023-12-21,Standard,Monthly,,,65.56,1643,30.0,0,Arjun Joshi,India,Maharashtra,Male,1968-06-14 15:26:03,,,,
+CUST-00628,2025-07-28,Paid,2026-02-12,Basic,Monthly,2026-06-08,Forgot to cancel trial,80.97,1223,95.0,1,Vivaan Mishra,India,Madhya Pradesh,Female,1962-02-12 14:15:59,,,,
+CUST-00629,2021-01-31,Paid,2021-11-29,Premium,Annual,2025-09-07,Too expensive,25.01,511,36.0,1,Nisha Sharma,India,Uttar Pradesh,Female,1961-10-26 12:56:28,2025-05-07,N,100,2.0
+CUST-00630,2025-03-02,Organic,2025-11-28,Basic,Monthly,,,51.32,841,59.0,0,Isha Das,India,Rajasthan,,1999-09-05 12:04:16,2024-12-08,N,66,3.0
+CUST-00631,2021-05-21,Referral,2021-12-17,Standard,Monthly,,,72.9,884,46.0,0,Riya Khan,India,Haryana,Male,1976-05-24 15:31:29,2025-03-28,N,72,1.0
+CUST-00632,2024-07-13,Referral,2025-03-17,Premium,Annual,,,85.54,1786,52.0,0,Vivaan Das,India,Karnataka,Male,1964-07-31 17:10:08,2024-06-02,Y,55,3.0
+CUST-00633,2022-01-27,Organic,2023-01-02,Basic,Monthly,2022-09-12,Too expensive,56.17,1377,64.0,1,Simran Mehta,India,Rajasthan,Male,1999-07-21 17:34:38,2026-05-05,N,93,3.0
+CUST-00634,2026-04-18,Organic,2026-09-13,Premium,Monthly,,,30.93,760,68.0,0,Nisha Sharma,India,Karnataka,Female,1966-09-08 18:23:45,,,,
+CUST-00635,2025-03-25,Refferal,2025-12-11,Basic,Monthly,2025-09-15,Too expensive,63.95,1013,57.0,1,Isha Sharma,India,Madhya Pradesh,Male,1975-02-24 12:30:48,,,,
+CUST-00636,2021-07-29,Organic,2022-06-03,Standard,Monthly,2022-11-02,Forgot to cancel trial,52.53,1020,61.0,1,Simran Mishra,India,Gujarat,Male,1960-12-06 00:27:37,,,,
+CUST-00637,2025-11-26,Organic,2026-01-17,Standard,Monthly,,,80.15,1988,76.0,0,Simran Mehta,India,Bihar,Female,1990-07-23 06:19:45,2025-10-22,N,79,3.0
+CUST-00638,2022-05-21,Refferal,2023-01-06,Basic,Monthly,2023-01-08,Too expensive,61.33,564,76.0,1,Vivaan Sharma,India,Haryana,Female,1991-06-20 17:02:41,2023-01-22,N,95,1.0
+CUST-00639,2024-01-01,Referral,2024-07-12,Standard,Monthly,,,37.3,357,81.0,0,Rahul Mishra,India,West Bengal,Female,1994-01-16 14:32:28,2023-06-13,N,45,1.0
+CUST-00640,2021-06-21,Paid,2022-03-18,Premium,Annual,,,78.62,1280,29.0,0,Aditya Rao,India,Madhya Pradesh,Female,1971-11-02 09:16:16,2026-05-31,N,72,1.0
+CUST-00641,2021-07-31,Paid,2021-10-17,Basic,Monthly,2025-07-16,Not enough content,58.03,750,77.0,1,Kabir Patel,India,Maharashtra,Male,1974-10-06 15:57:27,2025-11-13,N,82,2.0
+CUST-00642,2022-04-30,Referral,2023-01-07,Standard,Annual,2024-09-15,Switched to competitor,28.44,462,72.0,1,arjun patel,India,Karnataka,Female,2002-03-19 22:31:19,,,,
+CUST-00643,2023-12-09,Paid,2024-05-29,Premium,Monthly,,,61.98,624,24.0,0,Neha Sharma,India,Haryana,Male,1996-12-21 11:41:26,,,,
+CUST-00644,2023-12-26,Paid,2024-04-12,Standard,Annual,2024-10-30,Customer service issue,95.49,2008,26.0,1,Ananya Yadav,India,Telangana,Female,1961-09-02 17:04:25,2024-05-07,Y,41,3.0
+CUST-00645,2025-09-14,Referral,2026-06-23,Basic,Monthly,2026-01-28,Switched to competitor,74.37,1694,69.0,1,Simran Singh,India,Bihar,Female,1991-02-18 17:37:05,2026-03-12,N,76,3.0
+CUST-00646,2021-11-28,Paid,2022-04-13,Premium,Annual,,,38.99,991,37.0,0,Riya Rao,India,Rajasthan,Female,1996-07-28 04:35:45,,,,
+CUST-00647,2025-02-13,Paid,2025-09-26,Basic,Monthly,2025-08-05,Too expensive,74.84,1670,57.0,1,Nisha Khan,India,Karnataka,Female,1985-03-01 16:55:35,,,,
+CUST-00648,2021-01-12,Organic,2021-06-27,Standard,Monthly,,,37.58,628,56.0,0,Riya Mehta,India,Telangana,Female,1988-10-17 12:15:27,2024-02-01,N,63,2.0
+CUST-00649,2022-08-08,Paid,2022-12-08,Standard,Monthly,,,60.2,1720,55.0,0,Vivaan Singh,India,Tamil Nadu,Male,1960-01-17 07:29:28,,,,
+CUST-00650,2021-12-18,Paid,2022-06-30,Standard,Monthly,2022-02-28,Customer service issue,58.8,1410,95.0,1,Aisha Verma,India,Karnataka,Female,1961-05-08 22:35:40,2026-07-18,Y,68,1.0
+CUST-00651,2021-09-06,Organic,2022-07-19,Basic,Annual,,,34.51,677,49.0,0,Karan Yadav,India,Bihar,Female,1961-07-30 18:02:37,,,,
+CUST-00652,2024-03-19,Paid,2024-07-11,Basic,Annual,,,43.26,543,38.0,0,Aditya Patel,India,Bihar,Female,1967-02-25 22:34:35,,,,
+CUST-00653,2025-12-13,Referral,2026-06-03,Standard,Annual,,,94.96,2115,53.0,0,Arjun Mehta,India,Gujarat,Female,2004-08-02 20:54:15,2024-04-05,N,100,1.0
+CUST-00654,2024-08-31,Organic,2025-05-18,Basic,Monthly,2025-08-21,Customer service issue,34.79,731,81.0,1,Kabir Das,India,Haryana,Male,1988-07-18 05:36:30,,,,
+CUST-00655,2025-09-11,Organic,2026-04-10,Standard,Annual,,,82.68,1904,26.0,0,Vivaan Das,India,Maharashtra,Female,1995-03-15 14:50:43,,,,
+CUST-00656,2024-04-02,Organic,2024-11-28,Standard,Annual,,,71.05,1789,16.0,0,Pooja Rao,India,Delhi,Male,1973-04-20 05:38:55,,,,
+CUST-00657,2021-04-18,Organic,2022-04-04,Standard,Monthly,,,59.33,1669,38.0,0,Riya Gupta,India,Maharashtra,Male,2002-03-10 19:44:31,2022-02-13,N,49,1.0
+CUST-00658,2022-11-26,Referral,2023-09-12,Basic,Monthly,2024-05-03,Too expensive,24.95,721,72.0,1,Simran Joshi,India,Madhya Pradesh,Male,1968-12-13 08:41:56,,,,
+CUST-00659,2025-07-12,Paid,2026-03-06,Basic,Monthly,,,30.79,673,58.0,0,Nisha Rao,India,Bihar,Female,2000-08-08 06:07:53,2023-07-08,N,61,2.0
+CUST-00660,2021-03-30,Organic,2022-01-04,Premium,Monthly,2022-12-11,Switched to competitor,28.56,835,33.0,1,Ananya Khan,India,Haryana,Male,1961-05-21 03:11:26,,,,
+CUST-00661,2021-07-15,Referral,2021-08-19,Standard,Monthly,,,64.04,1796,44.0,0,Aditya Verma,India,West Bengal,Male,1960-12-02 00:01:15,2026-07-11,N,79,1.0
+CUST-00662,2025-08-01,Organic,2026-03-13,Basic,Annual,,,97.67,787,41.0,0,Karan Yadav,India,Maharashtra,Male,1963-07-20 18:07:27,2026-03-13,N,66,2.0
+CUST-00663,2021-05-08,Organic,2021-06-22,Basic,Monthly,2021-09-19,Too expensive,89.31,1967,89.0,1,Priya Patel,India,Gujarat,Male,1995-08-19 19:14:57,,,,
+CUST-00664,2026-04-10,Referral,2027-03-06,Basic,Monthly,2026-05-21,Not enough content,15.19,181,97.0,1,Kabir Mehta,India,Maharashtra,Female,1971-08-03 05:23:42,2026-04-30,Y,43,3.0
+CUST-00665,2025-03-03,Paid,2025-09-13,Premium,Monthly,,,36.8,533,50.0,0,Isha Das,India,Madhya Pradesh,Male,1980-04-20 00:45:17,,,,
+CUST-00666,2024-08-27,Referral,2025-07-15,Basic,Annual,,,26.67,388,19.0,0,Sneha Joshi,India,Madhya Pradesh,Male,1981-03-17 12:00:21,,,,
+CUST-00667,2023-12-13,Referral,2024-08-16,Basic,Annual,,,97.87,1823,14.0,0,Simran Patel,India,Telangana,Female,1995-07-13 04:17:14,2026-04-25,N,100,2.0
+CUST-00668,2021-06-29,Referral,2022-02-19,Standard,Annual,,,33.49,276,35.0,0,Simran Khan,India,Rajasthan,Male,1975-09-10 19:00:10,2025-07-11,N,52,2.0
+CUST-00669,2023-04-12,Organic,2023-08-15,Basic,Monthly,2025-08-12,Customer service issue,30.5,402,60.0,1,Aditya Patel,India,Delhi,Female,1960-04-20 09:08:06,,,,
+CUST-00670,2025-06-10,Referral,2026-04-28,Basic,Monthly,,,67.01,579,68.0,0,Aditya Verma,India,Uttar Pradesh,Female,1977-05-23 03:16:14,,,,
+CUST-00671,2025-12-20,Paid,2026-11-09,Premium,Monthly,2026-04-26,Switched to competitor,61.38,1370,86.0,1,Riya Yadav,India,Rajasthan,Male,1972-12-19 20:14:56,,,,
+CUST-00672,2023-06-17,Organic,2023-09-18,Standard,Monthly,2026-02-02,Customer service issue,32.64,900,42.0,1,Arjun Rao,India,Gujarat,Male,1992-11-20 17:42:42,,,,
+CUST-00673,2025-08-12,Referral,2025-12-24,Basic,Monthly,2026-01-30,Switched to competitor,71.31,2136,89.0,1,vivaan singh,India,Tamil Nadu,Female,1993-10-22 18:10:54,,,,
+CUST-00674,2025-04-08,Organic,2026-02-02,Standard,Annual,,,21.43,383,44.0,0,Aisha Singh,India,Tamil Nadu,Male,1964-02-20 10:01:54,,,,
+CUST-00675,2021-04-26,Referral,2021-06-06,Basic,Annual,,,14.68,201,48.0,0,Sneha Rao,India,Maharashtra,Female,1995-09-08 02:09:08,,,,
+CUST-00676,2024-05-29,Paid,2024-06-29,Basic,Monthly,,,20.16,540,24.0,0,Vivaan Sharma,India,Delhi,Female,1963-03-04 14:30:36,,,,
+CUST-00677,2024-05-21,Paid,2024-07-15,Standard,Annual,2025-01-11,Too expensive,44.73,469,30.0,1,Simran Mehta,India,West Bengal,Female,1987-11-20 15:06:01,2026-08-19,N,69,1.0
+CUST-00678,2023-12-26,Organic,2024-02-10,Standard,Monthly,2026-01-12,Customer service issue,97.82,2879,54.0,1,Priya Patel,India,Rajasthan,Female,1977-07-08 06:19:32,2025-06-10,N,61,3.0
+CUST-00679,2025-03-30,Referral,2025-06-17,Standard,Monthly,,,60.6,1438,55.0,0,Karan Mishra,India,Uttar Pradesh ,Male,1973-07-22 10:43:17,,,,
+CUST-00680,2025-11-21,Paid,2026-08-09,Premium,Monthly,,,78.65,1501,61.0,0,Ananya Verma,India,Telangana,Female,1981-09-28 15:31:39,,,,
+CUST-00681,2024-01-10,Organic,2024-11-01,Basic,Monthly,2026-02-02,Poor streaming quality,40.96,415,33.0,1,Isha Mishra,India,Madhya Pradesh,,1973-12-19 02:52:08,,,,
+CUST-00682,2022-10-06,Organic,2023-08-14,Premium,Monthly,2024-08-20,Too expensive,75.57,635,68.0,1,Aditya Khan,India,West Bengal,Male,1995-09-21 22:37:45,2025-09-29,N,79,2.0
+CUST-00683,2026-05-27,Referral,2027-01-20,Standard,Monthly,,,97.05,1939,67.0,0,Pooja Joshi,India,Delhi,Female,2003-07-03 17:34:48,,,,
+CUST-00684,2026-04-19,Organic,2027-03-26,Basic,Monthly,,,44.12,755,57.0,0,Aditya Sharma,India,Telangana,Female,1996-09-16 11:25:06,,,,
+CUST-00685,2024-10-08,Paid,2025-06-28,Premium,Monthly,,,99.91,2651,57.0,0,Ananya Patel,India,Uttar Pradesh,Female,1979-10-06 21:23:34,,,,
+CUST-00686,2024-07-09,Paid,2025-03-31,Basic,Monthly,2025-03-07,Not enough content,68.53,1517,68.0,1,Nisha Mehta,India,Gujarat,Female,1982-08-24 23:52:22,,,,
+CUST-00687,2021-07-29,Organic,2021-09-20,Standard,Annual,,,78.12,1367,17.0,0,Simran Gupta,India,Tamil Nadu,Female,1980-02-13 22:55:58,2023-04-30,N,56,1.0
+CUST-00688,2023-03-18,Paid,2024-03-01,Standard,Annual,,,34.93,453,25.0,0,Neha Verma,India,Haryana,Female,1995-09-16 15:12:28,,,,
+CUST-00689,2022-02-02,Organic,2023-01-30,Basic,Monthly,,,68.94,1280,56.0,0,Ananya Gupta,India,Delhi,Male,1984-11-08 03:23:09,,,,
+CUST-00690,2023-10-31,Referral,2024-09-16,Premium,Monthly,,,57.45,666,56.0,0,Neha Khan,India,Bihar,Male,1981-01-24 02:28:24,2025-08-20,N,43,3.0
+CUST-00691,2025-07-17,Referral,2026-01-21,Basic,Monthly,2025-11-12,Customer service issue,96.2,2181,91.0,1,Arjun Verma,India,Karnataka,Male,1978-06-05 13:55:47,2023-02-25,N,57,1.0
+CUST-00692,2022-03-27,Organic,2023-02-18,Premium,Monthly,,,,1956,56.0,0,Priya Das,India,Maharashtra,Female,1976-11-16 05:57:29,2023-12-28,N,72,1.0
+CUST-00693,2026-06-24,Paid,2026-08-26,Basic,Monthly,2026-08-19,Too expensive,,1227,89.0,1,Arjun Khan,India,Rajasthan,Female,1984-11-13 17:02:09,,,,
+CUST-00694,2021-09-17,Paid,2021-10-24,Basic,Monthly,2026-04-03,Poor streaming quality,95.37,1706,75.0,1,Kabir Yadav,India,Telangana,Female,1991-01-02 07:50:37,2022-01-01,N,74,1.0
+CUST-00695,2021-07-17,Refferal,2021-10-10,Basic,Monthly,,,89.97,1271,41.0,0,Karan Das,India,Madhya Pradesh,Male,1979-06-15 20:45:36,2024-08-31,N,70,1.0
+CUST-00696,2026-05-10,Organic,2027-03-19,Premium,Annual,,,64.35,1699,32.0,0,Kabir Sharma,India,Gujarat,Male,1996-04-19 06:52:08,2024-08-29,N,83,1.0
+CUST-00697,2021-07-21,Paid,2021-12-18,Basic,Monthly,,,20.13,467,57.0,0,Ananya Joshi,India,Delhi,Female,1997-03-14 21:16:26,2024-05-28,N,68,2.0
+CUST-00698,2025-01-15,Referral,2026-01-08,Premium,Annual,,,26.98,635,32.0,0,Nisha Rao,India,Maharashtra,Male,1979-04-23 07:59:50,,,,
+CUST-00699,2025-03-13,Organic,2025-04-15,Basic,Monthly,2025-12-06,Not enough content,19.68,386,54.0,1,Riya Joshi,India,Delhi,Male,2000-11-27 03:54:05,2024-04-21,N,52,2.0
+CUST-00700,2022-10-25,Paid,2023-10-20,Standard,Monthly,,,22.39,611,74.0,0,Rahul Patel,India,Maharashtra,Female,1967-10-15 02:37:51,,,,
+CUST-00701,2021-05-10,Organic,2021-11-03,Basic,Annual,,,97.98,1275,52.0,0,Aditya Patel,India,Karnataka,Male,2001-12-11 03:56:29,,,,
+CUST-00702,2022-09-12,Paid,2023-02-19,Basic,Monthly,2025-10-06,Not enough content,31.45,530,69.0,1,Rahul Sharma,India,Madhya Pradesh,Male,1973-03-26 19:53:35,,,,
+CUST-00703,2021-05-18,Organic,2021-12-06,Premium,Monthly,,,73.09,1865,41.0,0,Arjun Mehta,India,Maharashtra,Female,1985-05-23 18:32:18,,,,
+CUST-00704,2024-09-11,Refferal,2025-09-10,Standard,Annual,,,68.37,747,41.0,0,Rahul Das,India,Uttar Pradesh,Female,1972-10-04 23:48:17,,,,
+CUST-00705,2025-11-19,Organic,2026-05-24,Standard,Monthly,2026-07-10,Forgot to cancel trial,67.9,1750,48.0,1,Neha Das,India,West Bengal,Male,1979-11-24 03:41:18,2026-04-03,N,94,1.0
+CUST-00706,2026-06-25,Organic,2027-02-14,Standard,Monthly,,,30.97,488,81.0,0,Isha Sharma,India,Delhi,Female,1975-04-21 06:03:02,,,,
+CUST-00707,2025-05-26,Referral,2025-09-07,Standard,Monthly,,,63.39,682,38.0,0,Arjun Mishra,India,Gujarat,Female,1991-09-26 07:48:52,,,,
+CUST-00708,2025-04-04,Referral,2025-08-11,Standard,Monthly,2025-09-27,Too expensive,67.41,657,91.0,1,Priya Singh,India,Maharashtra,Female,1963-08-27 10:22:56,2022-10-22,Y,67,1.0
+CUST-00709,2025-11-05,Paid,2026-05-16,Premium,Monthly,,,62.62,1662,44.0,0,Priya Rao,India,Karnataka,Female,1997-09-21 16:28:37,,,,
+CUST-00710,2025-03-26,Referral,2026-02-18,Standard,Monthly,2026-06-23,Switched to competitor,29.19,734,89.0,1,Rahul Sharma,India,Gujarat,Female,2000-09-02 14:28:51,2026-06-19,N,61,2.0
+CUST-00711,2024-07-29,Organic,2025-05-31,Standard,Annual,2025-03-15,Forgot to cancel trial,75.9,1088,40.0,1,Rohan Das,India,Madhya Pradesh,Female,1985-05-02 04:13:37,2026-07-22,N,71,2.0
+CUST-00712,2026-06-23,Paid,2027-05-28,Standard,Monthly,,,19.36,204,47.0,0,Sneha Rao,India,Rajasthan,Male,1984-08-17 00:13:28,2025-03-08,N,56,2.0
+CUST-00713,2022-10-10,Organic,2023-05-22,Standard,Monthly,,,64.42,866,59.0,0,Simran Verma,India,West Bengal,Female,1991-07-01 21:18:49,2025-10-08,N,59,1.0
+CUST-00714,2023-04-09,Organic,2023-07-03,Standard,Monthly,2023-10-05,Switched to competitor,50.94,646,75.0,1,Rohan Sharma,India,West Bengal,Male,1968-12-15 23:38:27,,,,
+CUST-00715,2025-12-24,Referral,2026-09-07,Standard,Annual,,,34.76,839,42.0,0,Aarav Rao,India,Delhi,Male,1993-09-26 13:14:18,,,,
+CUST-00716,2022-09-17,Referral,2023-02-11,Standard,Annual,,,83.23,1061,26.0,0,Simran Verma,India,Delhi,Male,1969-11-03 02:36:09,,,,
+CUST-00717,2022-08-23,Organic,2023-03-06,Standard,Monthly,,,28.29,361,48.0,0,Aisha Mehta,India,Gujarat,Male,1990-06-09 04:59:40,2024-02-27,N,82,1.0
+CUST-00718,2021-11-02,Organic,2022-10-28,Premium,Monthly,,,94.16,820,74.0,0,Vivaan Rao,India,Uttar Pradesh,Male,1973-10-01 11:31:54,2025-11-18,N,37,3.0
+CUST-00719,2022-07-07,Referral,2023-02-19,Premium,Annual,,,89.95,1901,22.0,0,Riya Mehta,India,Madhya Pradesh,Female,1993-07-29 10:49:36,2026-06-28,N,59,3.0
+CUST-00720,2024-04-06,Organic,2024-09-26,Premium,Annual,,,44.36,1027,34.0,0,Aisha Khan,India,Bihar,Female,1995-08-06 19:38:52,2023-01-16,Y,88,1.0
+CUST-00721,2025-11-15,Organic,2026-05-02,Standard,Annual,,,39.54,885,22.0,0,Pooja Patel,India,Delhi,Male,1969-05-22 07:04:20,,,,
+CUST-00722,2021-10-01,Organic,2022-01-14,Standard,Monthly,,,24.95,512,50.0,0,Nisha Sharma,India,Rajasthan,Female,1987-10-14 03:45:12,2025-01-17,N,69,1.0
+CUST-00723,2024-09-28,Organic,2025-05-01,Basic,Monthly,,,,2712,64.0,0,Arjun Das,India,Delhi,Female,1982-06-05 06:49:02,,,,
+CUST-00724,2025-03-19,Organic,2025-10-24,Standard,Monthly,,,67.59,1244,35.0,0,Rohan Singh,India,Bihar,Male,1973-03-25 20:16:12,2023-03-02,N,88,1.0
+CUST-00725,2025-12-03,Refferal,2026-02-01,Basic,Monthly,2026-04-09,Too expensive,15.76,424,69.0,1,Pooja Gupta,India,Tamil Nadu,Male,1986-06-21 18:46:01,,,,
+CUST-00726,2025-02-14,Organic,2026-02-06,Basic,Annual,2026-06-18,Too expensive,57.45,1276,53.0,1,priya singh,India,Maharashtra,Male,2004-09-01 10:03:25,2026-05-03,N,32,2.0
+CUST-00727,2021-11-09,Paid,2022-05-30,Premium,Monthly,,,20.45,201,45.0,0,Arjun Das,India,Rajasthan,Male,1960-02-10 17:27:15,,,,
+CUST-00728,2023-09-09,Referral,2024-08-04,Premium,Monthly,,,62.91,1624,71.0,0,Arjun Verma,Nepal,Uttar Pradesh,Male,2003-01-22 05:11:42,,,,
+CUST-00729,2026-03-27,Paid,2026-05-01,Standard,Annual,,,57.27,1194,40.0,0,Aisha Rao,India,Gujarat,Male,1998-07-08 14:23:41,2025-02-22,N,81,1.0
+CUST-00730,2025-12-29,Referral,2026-10-19,Basic,Annual,,,20.2,452,37.0,0,Aditya Mishra,India,Karnataka,Female,1983-10-27 18:50:32,,,,
+CUST-00731,2024-05-14,Paid,2025-03-20,Standard,Monthly,2024-08-13,Customer service issue,83.97,1005,62.0,1,Priya Yadav,India,Rajasthan,Male,1987-06-14 08:42:27,,,,
+CUST-00732,2026-04-18,Paid,2027-03-19,Standard,Annual,2026-08-07,Poor streaming quality,35.81,631,31.0,1,Aditya Das,India,Gujarat,Male,1976-08-12 00:37:32,2025-04-24,N,67,2.0
+CUST-00733,2024-09-02,Paid,2025-03-25,Premium,Monthly,,,60.1,1645,77.0,0,Isha Rao,India,Delhi,Male,1965-10-23 11:38:02,,,,
+CUST-00734,2021-05-11,Referral,2021-12-19,Premium,Monthly,,,68.59,874,32.0,0,Rahul Das,India,Rajasthan ,Female,1985-09-18 18:46:27,2024-02-25,N,77,2.0
+CUST-00735,2026-01-09,Paid,2026-10-23,Basic,Monthly,,,96.71,774,65.0,0,Isha Verma,India,Tamil Nadu,Male,1996-09-25 15:28:34,,,,
+CUST-00736,2021-12-04,Referral,2022-01-17,Basic,Annual,2022-12-19,Customer service issue,55.95,765,56.0,1,Simran Yadav,India,Tamil Nadu,Female,1970-05-26 12:05:00,2025-11-10,N,75,1.0
+CUST-00737,2023-02-04,Organic,2023-03-24,Basic,Annual,,,92.8,1738,36.0,0,Rohan Mehta,India,Uttar Pradesh,Male,1992-04-07 13:09:33,,,,
+CUST-00738,2022-04-23,Paid,2022-06-07,Basic,Monthly,,,43.86,1143,40.0,0,Rahul Mehta,India,Rajasthan,Male,1993-08-29 23:35:20,,,,
+CUST-00739,2024-12-15,Referral,2025-02-16,Basic,Monthly,2025-06-20,Not enough content,87.59,1940,69.0,1,Nisha Rao,India,Telangana,Female,1994-02-14 09:52:15,,,,
+CUST-00740,2021-03-02,Organic,2021-06-19,Basic,Monthly,2022-11-19,Customer service issue,33.51,946,65.0,1,Arjun Das,India,West Bengal,Male,1975-04-20 05:46:34,,,,
+CUST-00741,2024-07-09,Referral,2024-09-30,Basic,Monthly,,,74.54,1343,52.0,0,Karan Mishra,India,Karnataka,Male,1977-08-22 14:38:15,2026-02-24,N,100,3.0
+CUST-00742,2025-10-01,Organic,2026-06-01,Basic,Annual,,,20.7,344,53.0,0,Sneha Patel,India,Bihar,Male,1978-09-23 20:44:09,2024-03-30,N,42,2.0
+CUST-00743,2025-05-01,Organic,2026-02-25,Basic,Monthly,,,98.78,1293,63.0,0,Neha Patel,India,Maharashtra,Female,1998-06-09 16:08:15,2024-11-20,N,76,1.0
+CUST-00744,2022-09-09,Referral,2023-08-11,Standard,Annual,,,95.98,1228,25.0,0,Riya Khan,India,Uttar Pradesh,Female,2000-07-08 19:06:21,,,,
+CUST-00745,2025-12-06,Organic,2026-10-13,Basic,Monthly,,,51.46,1245,57.0,0,Rohan Khan,India,Bihar,Female,1978-08-18 22:58:33,,,,
+CUST-00746,2022-12-28,Organic,2023-09-01,Premium,Monthly,2023-04-02,Not enough content,58.57,572,75.0,1,Arjun Khan,India,West Bengal,Female,2003-08-25 13:04:54,,,,
+CUST-00747,2024-09-26,Organic,2025-06-21,Basic,Monthly,,,65,867,50.0,0,Aditya Verma,India,Tamil Nadu,Male,1985-09-02 21:19:20,,,,
+CUST-00748,2023-10-14,Referral,2024-08-22,Basic,Annual,,,36.92,1015,47.0,0,Sneha Sharma,India,Rajasthan,Female,1977-04-29 19:27:17,2026-03-04,N,68,1.0
+CUST-00749,2021-05-16,Paid,2022-01-14,Basic,Monthly,2023-02-11,Poor streaming quality,71.67,1483,62.0,1,Ananya Yadav,India,Telangana,Male,1960-01-11 13:21:56,2023-10-06,N,63,1.0
+CUST-00750,2021-01-06,Paid,2021-10-29,Standard,Monthly,,,73.76,666,73.0,0,Sneha Patel,India,Gujarat,Female,1987-07-01 15:27:38,2026-06-02,N,73,1.0
+CUST-00751,2022-01-03,Referral,2022-08-17,Basic,Monthly,,,58.67,1378,55.0,0,Arjun Das,India,Madhya Pradesh,Male,1989-01-07 03:13:41,2026-01-07,N,89,1.0
+CUST-00752,2026-02-19,Paid,2026-10-22,Standard,Annual,2026-05-16,Switched to competitor,25.84,495,42.0,1,Riya Joshi,India,Maharashtra,Male,2003-07-30 08:02:09,,,,
+CUST-00753,2026-03-30,Referral,2026-07-22,Basic,Annual,,,92.96,2491,31.0,0,Vivaan Sharma,India,Maharashtra,Female,1992-04-25 22:29:44,,,,
+CUST-00754,2023-04-04,Referral,2023-12-07,Premium,Annual,,,23,529,7.0,0,Rohan Verma,India,Tamil Nadu,Male,1961-05-02 17:25:54,,,,
+CUST-00755,2026-04-29,Organic,2026-10-03,Basic,Monthly,2026-06-10,Forgot to cancel trial,67.73,548,48.0,1,Riya Gupta,India,Telangana,Female,1985-07-09 00:13:43,,,,
+CUST-00756,2021-04-10,Refferal,2021-10-01,Standard,Annual,,,21.96,275,14.0,0,Rohan Das,India,Haryana,Male,1993-06-04 07:22:09,2024-10-31,N,86,1.0
+CUST-00757,2026-04-26,Paid,2026-12-04,Premium,Monthly,,,25.7,351,56.0,0,Pooja Gupta,India,Delhi,Female,1982-05-06 10:34:37,,,,
+CUST-00758,2022-04-09,Organic,2023-03-07,Basic,Annual,2022-10-31,Poor streaming quality,14.78,347,37.0,1,Rahul Mehta,India,Uttar Pradesh,Female,1979-04-27 19:35:54,2022-02-14,N,83,1.0
+CUST-00759,2021-03-15,Organic,2021-11-13,Basic,Monthly,2023-04-04,Switched to competitor,44.6,857,50.0,1,Isha Das,India,Haryana,Male,1996-06-12 02:46:52,,,,
+CUST-00760,2025-03-02,Paid,2025-07-09,Premium,Monthly,,,68.63,1678,33.0,0,Riya Das,India,Bihar,Male,1987-07-06 12:09:04,2024-02-22,N,85,2.0
+CUST-00761,2023-02-07,Organic,2024-01-24,Basic,Annual,,,58.36,1125,27.0,0,Aarav Gupta,India,Karnataka,Female,1990-08-30 01:00:26,,,,
+CUST-00762,2022-08-10,Paid,2022-12-08,Basic,Annual,,,71.67,1090,36.0,0,Ananya Sharma,India,Tamil Nadu,Female,1980-11-19 00:21:45,2024-12-29,N,52,1.0
+CUST-00763,2025-03-05,Organic,2025-11-30,Standard,Monthly,,,71.72,737,53.0,0,Rahul Verma,India,Telangana,Male,1972-07-06 10:11:52,,,,
+CUST-00764,2022-10-31,Paid,2023-10-07,Basic,Monthly,,,25.19,314,70.0,0,Simran Sharma,India,Delhi ,Female,1983-05-11 18:44:18,2023-03-01,N,74,1.0
+CUST-00765,2025-02-20,Organic,2025-10-05,Premium,Annual,,,17.98,302,44.0,0,Aditya Gupta,India,Tamil Nadu,Female,2003-02-27 07:54:18,,,,
+CUST-00766,2022-01-27,Referral,2022-06-04,Standard,Annual,2025-12-25,Not enough content,67.4,1357,73.0,1,Aditya Mehta,India,Tamil Nadu,Female,1987-02-13 11:39:18,2025-09-10,Y,55,2.0
+CUST-00767,2021-06-22,Organic,2021-08-27,Standard,Annual,,,69.82,2000,1.0,0,Rahul Rao,India,West Bengal,Male,1991-10-29 15:26:47,,,,
+CUST-00768,2022-10-15,Organic,2023-04-09,Basic,Monthly,2024-07-04,Too expensive,61.42,815,60.0,1,Kabir Mehta,India,Bihar,Male,1965-08-02 05:59:14,,,,
+CUST-00769,2024-05-08,Paid,2024-08-07,Standard,Monthly,,,34.37,779,57.0,0,Isha Joshi,India,Delhi,Female,2004-06-15 18:20:29,2025-07-16,Y,26,1.0
+CUST-00770,2022-03-28,Paid,2022-12-14,Standard,Annual,,,83.53,949,26.0,0,Pooja Gupta,India,Haryana,Male,1971-01-04 22:22:22,2023-10-22,N,61,1.0
+CUST-00771,2021-10-14,Paid,2022-04-05,Basic,Annual,,,19.57,464,46.0,0,Priya Yadav,India,Haryana,Female,2003-09-15 15:37:25,2025-11-07,N,84,1.0
+CUST-00772,2025-02-12,Paid,2025-11-13,Premium,Annual,,,68,561,28.0,0,Riya Joshi,India,Haryana,Female,1980-01-22 12:49:20,2026-05-29,N,39,3.0
+CUST-00773,2023-09-17,Organic,2024-03-16,Standard,Monthly,,,23.47,526,71.0,0,Isha Rao,India,Madhya Pradesh,Male,2001-05-08 04:48:17,2024-07-22,N,57,1.0
+CUST-00774,2023-05-16,Referral,2024-02-08,Standard,Monthly,,,69.93,811,63.0,0,Isha Das,India,Uttar Pradesh,Male,2000-02-17 19:47:01,2025-04-21,Y,84,2.0
+CUST-00775,2022-04-27,Paid,2023-01-27,Basic,Monthly,2023-01-31,Poor streaming quality,49.33,590,89.0,1,Aditya Khan,India,Rajasthan,Female,1993-12-28 06:52:46,,,,
+CUST-00776,2021-02-05,Organic,2021-07-31,Basic,Annual,,,75.46,1532,35.0,0,Aditya Verma,India,Gujarat,Male,2001-03-28 01:50:09,,,,
+CUST-00777,2021-04-17,Referral,2021-07-28,Standard,Monthly,2025-03-08,Forgot to cancel trial,17.53,285,64.0,1,Neha Gupta,India,Haryana,Female,1987-06-04 13:56:46,,,,
+CUST-00778,2024-09-29,Paid,2025-06-22,Standard,Annual,,,61.28,1126,20.0,0,Karan Patel,India,West Bengal,Female,1998-03-12 11:00:53,,,,
+CUST-00779,2021-06-10,Paid,2021-10-24,Basic,Annual,,,25.59,379,10.0,0,Isha Das,India,West Bengal,Female,1967-09-30 19:07:42,,,,
+CUST-00780,2022-05-11,Paid,2022-08-12,Basic,Annual,,,72.36,2097,63.0,0,Riya Khan,India,Maharashtra,Male,1963-03-01 04:35:52,2024-07-24,N,91,1.0
+CUST-00781,2026-01-03,Organic,2026-11-30,Premium,Monthly,2026-05-23,Too expensive,23.43,337,76.0,1,Rohan Yadav,India,Tamil Nadu,Female,1984-06-13 12:34:24,,,,
+CUST-00782,2022-11-22,Paid,2023-09-17,Basic,Annual,,,19.39,386,28.0,0,Aditya Mehta,India,Rajasthan,Female,1996-06-10 15:37:47,2022-07-25,N,67,1.0
+CUST-00783,2025-02-03,Organic,2025-10-19,Basic,Monthly,,,75.03,2010,83.0,0,Karan Gupta,India,Maharashtra,Male,1994-06-10 17:29:04,,,,
+CUST-00784,2022-11-21,Organic,2023-04-10,Standard,Monthly,2026-04-29,Poor streaming quality,18.52,419,56.0,1,Isha Singh,India,Haryana,Female,1983-10-03 11:47:18,,,,
+CUST-00785,2026-02-14,Refferal,2026-05-26,Basic,Monthly,,,32.52,491,27.0,0,Arjun Joshi,India,Karnataka,Male,1983-06-09 19:23:53,,,,
+CUST-00786,2025-07-08,Paid,2026-02-07,Basic,Monthly,,,84.74,1708,78.0,0,Arjun Mishra,India,Uttar Pradesh,Female,1987-06-11 09:50:18,,,,
+CUST-00787,2023-08-02,Organic,2024-03-04,Basic,Annual,2024-06-15,Customer service issue,83.43,820,40.0,1,Aditya Patel,India,Uttar Pradesh,Female,1999-01-26 09:04:46,,,,
+CUST-00788,2024-10-05,Organic,2025-04-17,Premium,Annual,,,87.3,1746,30.0,0,Pooja Gupta,India,Gujarat,Male,1997-11-18 02:28:55,,,,
+CUST-00789,2023-04-10,Referral,2024-04-03,Basic,Monthly,,,41.36,723,58.0,0,Sneha Mishra,India,Maharashtra,Male,1964-12-07 07:18:16,,,,
+CUST-00790,2026-03-11,Organic,2026-07-29,Standard,Annual,2026-08-13,Forgot to cancel trial,58.93,1454,49.0,1,Simran Gupta,India,Telangana,Male,1986-10-22 14:26:33,2025-03-19,N,80,1.0
+CUST-00791,2022-12-21,Organic,2023-05-26,Premium,Monthly,,,80.27,2140,68.0,0,Aisha Das,India,West Bengal,Male,1977-02-21 03:15:12,,,,
+CUST-00792,2025-08-06,Organic,2025-10-28,Standard,Annual,,,24.91,309,34.0,0,Sneha Gupta,India,Delhi,Female,1995-12-22 03:21:47,,,,
+CUST-00793,2024-05-21,Referral,2025-05-11,Standard,Annual,,,76.01,744,41.0,0,Pooja Verma,India,Uttar Pradesh,Male,1982-10-08 00:44:54,2024-04-30,N,78,2.0
+CUST-00794,2024-07-15,Paid,2025-03-04,Standard,Monthly,,,21.47,356,35.0,0,Ananya Patel,India,Gujarat,Female,2004-08-10 17:12:25,,,,
+CUST-00795,2022-12-07,Organic,2023-09-22,Basic,Monthly,,,92.44,1826,67.0,0,Priya Mehta,India,Maharashtra,Male,1979-06-15 16:45:55,,,,
+CUST-00796,2025-07-30,Organic,2026-03-10,Standard,Monthly,,,68.44,1115,24.0,0,Aarav Mehta,India,Haryana,Male,1990-07-23 20:48:15,,,,
+CUST-00797,2025-02-06,Paid,2025-05-18,Premium,Monthly,,,55.91,1220,70.0,0,Simran Patel,India,Delhi,Male,1964-11-19 17:29:02,,,,
+CUST-00798,2025-06-25,Paid,2026-06-19,Standard,Annual,,,55.16,1055,4.0,0,Kabir Das,India,Gujarat,Male,2001-12-15 06:30:35,,,,
+CUST-00799,2025-05-28,Paid,2025-08-01,Standard,Monthly,,,28.77,823,42.0,0,Vivaan Patel,India,Uttar Pradesh,Female,1966-11-28 09:23:05,,,,
+CUST-00800,2021-11-13,Organic,2022-09-09,Basic,Monthly,,,43.08,733,35.0,0,Priya Patel,India,Maharashtra,Female,1977-01-09 22:02:42,2024-04-29,N,46,1.0
+CUST-00801,2025-10-24,Referral,2026-01-30,Premium,Monthly,,,76.25,748,44.0,0,Simran Patel,India,Karnataka,Male,1997-09-10 01:52:03,,,,
+CUST-00802,2025-08-17,Referral,2026-06-05,Basic,Annual,2026-02-10,Switched to competitor,60.05,879,51.0,1,Nisha Sharma,India,Uttar Pradesh,Male,2003-07-14 12:01:57,,,,
+CUST-00803,2022-05-03,Paid,2022-09-15,Premium,Monthly,2026-03-31,Poor streaming quality,59.04,1259,57.0,1,Sneha Joshi,India,Madhya Pradesh,Female,1981-10-18 08:09:08,,,,
+CUST-00804,2026-05-25,Organic,2027-01-20,Basic,Annual,,,29.98,409,50.0,0,Kabir Gupta,India,Haryana,Male,1981-10-23 20:59:46,,,,
+CUST-00805,2023-11-24,Paid,2024-05-10,Standard,Annual,,,73.05,1017,36.0,0,Aisha Joshi,India,Haryana,Male,1962-03-11 19:14:35,,,,
+CUST-00806,2022-10-09,Organic,2023-09-05,Premium,Monthly,,,47.1,729,40.0,0,Isha Sharma,India,Delhi,Female,2004-01-18 18:14:07,2022-01-22,Y,45,1.0
+CUST-00807,2022-03-25,Organic,2022-07-23,Standard,Monthly,,,28.89,705,45.0,0,Ananya Das,India,Tamil Nadu,Male,1960-09-28 01:12:28,2023-09-01,Y,51,1.0
+CUST-00808,2023-01-02,Organic,2023-12-13,Basic,Monthly,2024-06-12,Not enough content,95.1,2728,99.0,1,Aarav Patel,India,West Bengal,Male,1961-03-04 18:01:05,,,,
+CUST-00809,2021-03-17,Referral,2021-12-22,Premium,Monthly,,,57.08,897,61.0,0,Neha Rao,India,Uttar Pradesh,Male,1981-04-22 01:00:03,2024-10-12,N,77,1.0
+CUST-00810,2024-10-18,Organic,2025-07-13,Basic,Annual,,,58.93,725,16.0,0,Rohan Patel,India,Maharashtra,Male,1960-02-29 17:06:57,,,,
+CUST-00811,2024-11-21,Referral,2025-09-03,Basic,Annual,,,98.37,1697,31.0,0,Aisha Sharma,India,West Bengal,Male,1967-05-25 17:29:23,,,,
+CUST-00812,2024-09-02,Paid,2024-10-30,Standard,Monthly,2025-01-22,Too expensive,44.87,706,72.0,1,Pooja Yadav,India,Gujarat,Female,1988-03-31 04:55:02,,,,
+CUST-00813,2024-01-07,Paid,2024-11-16,Standard,Monthly,,,95.03,2830,60.0,0,Aisha Joshi,India,Uttar Pradesh,Female,1991-09-24 10:48:03,,,,
+CUST-00814,2022-12-30,Organic,2023-11-27,Standard,Monthly,2024-01-08,Forgot to cancel trial,73.45,1337,,1,Sneha Yadav,India,Haryana,Male,1973-06-01 18:42:00,,,,
+CUST-00815,2024-12-23,Paid,2025-08-22,Basic,Monthly,,,68.07,1562,66.0,0,Simran Patel,India,Madhya Pradesh ,Female,1995-10-15 22:28:27,2025-05-11,N,69,1.0
+CUST-00816,2025-10-15,Organic,2026-01-15,Standard,Annual,,,33.38,938,,0,Neha Joshi,India,West Bengal,Male,1987-05-07 09:50:59,2025-09-03,N,100,3.0
+CUST-00817,2021-06-25,Paid,2022-04-14,Premium,Annual,,,17.49,382,45.0,0,Arjun Rao,India,Haryana,Female,1970-04-10 06:49:57,,,,
+CUST-00818,2023-02-08,Organic,2023-04-11,Basic,Annual,,,51.08,689,41.0,0,Sneha Joshi,India,Haryana,Male,1992-01-22 17:08:35,,,,
+CUST-00819,2026-06-22,Organic,2026-11-09,Standard,Monthly,,,13.87,296,30.0,0,Rohan Khan,India,Haryana,Male,1986-08-25 00:29:10,2025-06-28,Y,48,2.0
+CUST-00820,2025-09-26,Paid,2026-05-27,Standard,Monthly,2025-11-15,Too expensive,19.17,323,57.0,1,Karan Joshi,India,Delhi,Female,1996-07-17 21:10:39,2024-10-15,N,97,3.0
+CUST-00821,2026-06-19,Organic,2026-11-26,Premium,Monthly,,,64.78,1120,39.0,0,Pooja Mishra,India,Telangana,Male,1966-12-13 10:51:06,2024-11-24,N,65,2.0
+CUST-00822,2022-01-03,Organic,2022-06-03,Standard,Annual,2022-02-08,Too expensive,76.02,2246,53.0,1,Simran Das,India,West Bengal,Female,1970-05-22 07:53:01,2025-02-04,N,100,1.0
+CUST-00823,2023-07-23,Refferal,2023-11-22,Premium,Monthly,,,27.6,390,44.0,0,Aisha Khan,Nepal,Madhya Pradesh,Female,1973-08-29 16:25:37,,,,
+CUST-00824,2021-09-19,Organic,2022-04-11,Basic,Annual,,,76.72,1405,24.0,0,Ananya Patel,India,Telangana,Male,1975-05-13 11:53:34,,,,
+CUST-00825,2025-10-05,Organic,2026-01-13,Basic,Monthly,,,95.62,1101,42.0,0,Isha Yadav,India,Maharashtra,Female,1999-12-30 05:49:32,,,,
+CUST-00826,2023-11-08,Organic,2024-02-21,Premium,Monthly,,,77.65,926,63.0,0,Rahul Mehta,India,Gujarat,Female,1992-12-18 01:14:47,,,,
+CUST-00827,2022-05-04,Organic,2023-03-09,Premium,Annual,,,81.26,1729,37.0,0,Aarav Mishra,India,Maharashtra,Female,1984-06-25 19:06:34,2023-03-22,N,89,1.0
+CUST-00828,2021-07-01,Paid,2022-04-17,Standard,Monthly,,,73.95,1813,57.0,0,Neha Patel,India,Delhi,Female,1984-04-26 21:34:16,,,,
+CUST-00829,2025-01-20,Organic,2025-03-16,Standard,Monthly,2026-06-13,Too expensive,32.54,716,69.0,1,Priya Gupta,India,Rajasthan,Female,1999-11-12 11:11:53,,,,
+CUST-00830,2025-06-18,Paid,2026-05-17,Standard,Monthly,,,44.39,677,38.0,0,Ananya Mishra,India,Telangana,Female,1980-02-08 12:28:54,,,,
+CUST-00831,2025-10-31,Paid,2026-03-21,Basic,Annual,,,95.58,890,44.0,0,Rahul Verma,India,Telangana,Male,1970-02-19 04:08:59,,,,
+CUST-00832,2026-05-04,Organic,2026-09-18,Premium,Monthly,,,70.52,1294,93.0,0,Rahul Gupta,Nepal,Rajasthan,Female,1966-02-28 01:45:58,,,,
+CUST-00833,2025-06-24,Referral,2025-09-09,Premium,Annual,,,81.64,1559,51.0,0,Rahul Joshi,India,Delhi,Male,1974-11-07 06:43:21,2022-06-21,N,53,1.0
+CUST-00834,2025-04-28,Refferal,2026-03-20,Standard,Monthly,2025-10-07,Switched to competitor,97.27,2427,69.0,1,Aditya Mishra,India,West Bengal,Male,1989-05-25 12:42:28,2024-12-25,N,77,2.0
+CUST-00835,2025-06-18,Organic,2026-05-13,Basic,Monthly,2026-06-05,Switched to competitor,33.13,732,65.0,1,Kabir Rao,India,Telangana,Female,1981-03-11 13:39:51,,,,
+CUST-00836,2026-06-28,Organic,2027-03-03,Basic,Monthly,,,40.98,1113,12.0,0,Sneha Singh,India,Haryana,Male,1978-12-24 10:03:27,,,,
+CUST-00837,2023-07-19,Organic,2024-01-30,Basic,Monthly,2026-06-27,Customer service issue,69.09,1743,89.0,1,Ananya Verma,India,Karnataka,Male,1981-08-08 14:18:24,2025-10-14,N,59,1.0
+CUST-00838,2025-03-03,Organic,2025-11-13,Standard,Annual,,,15.11,243,37.0,0,Vivaan Das,India,Karnataka,Male,2003-11-14 01:00:20,,,,
+CUST-00839,2025-07-04,Paid,2025-10-04,Standard,Annual,,,62.69,1373,17.0,0,Pooja Verma,India,Madhya Pradesh,Female,2004-11-22 08:12:27,,,,
+CUST-00840,2021-08-22,Paid,2021-12-29,Basic,Annual,2023-09-19,Forgot to cancel trial,83.35,2037,38.0,1,Rohan Gupta,India,Delhi,Male,1967-04-05 00:04:10,2022-12-23,N,64,1.0
+CUST-00841,2024-10-18,Paid,2025-01-24,Standard,Annual,,,66.1,1920,8.0,0,Karan Singh,India,Karnataka,Female,1965-02-24 00:33:29,,,,
+CUST-00842,2022-11-12,Organic,2023-01-31,Premium,Monthly,,,38.69,669,54.0,0,Rohan Mehta,India,Uttar Pradesh,Female,1970-12-29 10:50:47,2026-06-16,N,45,3.0
+CUST-00843,2021-09-23,Organic,2022-02-05,Basic,Monthly,,,75.99,1692,62.0,0,Arjun Rao,India,Rajasthan,Female,1998-05-03 21:32:08,2024-05-31,N,78,1.0
+CUST-00844,2021-12-08,Refferal,2022-05-09,Standard,Annual,,,25.69,427,35.0,0,Sneha Yadav,India,Rajasthan,Male,1980-09-04 14:13:17,2025-04-15,N,80,3.0
+CUST-00845,2021-08-18,Referral,2022-04-29,Standard,Monthly,,,90.84,2201,56.0,0,Arjun Mishra,India,West Bengal,Female,1998-11-12 11:28:19,,,,
+CUST-00846,2025-12-07,Organic,2026-07-24,Basic,Annual,,,21.77,611,48.0,0,Riya Gupta,India,Karnataka,Female,1989-02-07 00:01:25,2022-03-28,N,87,1.0
+CUST-00847,2025-03-30,Paid,2025-12-11,Standard,Monthly,,,88.11,2487,61.0,0,Sneha Khan,India,Madhya Pradesh,Female,1984-11-22 08:56:41,2026-05-10,N,65,1.0
+CUST-00848,2021-07-25,Paid,2021-09-01,Standard,Monthly,,,56.3,645,59.0,0,Pooja Patel,India,Madhya Pradesh,Female,1972-08-31 23:28:52,,,,
+CUST-00849,2024-06-09,Paid,2024-12-27,Basic,Monthly,,,50.28,628,24.0,0,Pooja Verma,India,Gujarat,Male,1975-06-25 14:16:39,2024-08-02,Y,31,1.0
+CUST-00850,2024-08-18,Paid,2024-11-25,Basic,Monthly,2025-02-27,Too expensive,56.55,1392,54.0,1,Karan Singh,India,Karnataka,Female,1966-08-24 21:18:50,,,,
+CUST-00851,2023-11-09,Referral,2023-12-17,Premium,Monthly,2025-04-07,Not enough content,30.41,665,60.0,1,Kabir Singh,India,West Bengal,Male,1983-05-14 00:00:21,,,,
+CUST-00852,2024-05-01,Organic,2024-07-22,Basic,Monthly,,,52.81,1474,71.0,0,Rahul Verma,India,Madhya Pradesh,Female,1972-08-13 05:18:15,,,,
+CUST-00853,2025-12-26,Organic,2026-10-10,Standard,Monthly,,,86.92,1295,83.0,0,Aisha Mehta,India,Rajasthan,Female,1973-02-27 23:58:50,,,,
+CUST-00854,2023-11-08,Refferal,2024-04-12,Standard,Monthly,2025-11-15,Forgot to cancel trial,82.67,2204,71.0,1,Pooja Mishra,India,Delhi,Male,1961-10-11 23:49:03,,,,
+CUST-00855,2024-08-16,Organic,2024-12-17,Premium,Monthly,2026-08-11,Customer service issue,27.18,626,56.0,1,Aditya Sharma,India,West Bengal,Female,1995-12-17 03:07:13,2024-07-08,N,91,1.0
+CUST-00856,2024-02-21,Organic,2024-09-05,Standard,Monthly,,,71.58,880,26.0,0,Karan Patel,India,Rajasthan,Male,2002-04-07 16:51:20,,,,
+CUST-00857,2023-03-07,Referral,2023-04-29,Premium,Monthly,,,87.53,944,68.0,0,Kabir Yadav,India,Rajasthan,Female,1982-06-03 17:11:23,,,,
+CUST-00858,2025-11-23,Referral,2026-01-23,Standard,Annual,,,84.31,1978,25.0,0,Ananya Mishra,India,Rajasthan,Female,1984-02-14 05:25:01,2024-07-20,N,88,1.0
+CUST-00859,2023-04-11,Paid,2023-09-22,Standard,Monthly,2023-12-30,Poor streaming quality,50.02,575,99.0,1,Vivaan Yadav,India,Delhi,Male,2001-08-30 03:24:33,2024-01-04,Y,56,1.0
+CUST-00860,2025-05-25,Referral,2026-01-13,Basic,Monthly,,,17.17,437,44.0,0,Arjun Patel,India,Madhya Pradesh,Male,1983-01-06 17:30:48,,,,
+CUST-00861,2024-04-29,Paid,2024-08-04,Basic,Monthly,,,94,1904,95.0,0,Karan Yadav,India,Gujarat,Female,1988-01-08 13:19:06,,,,
+CUST-00862,2024-10-06,Organic,2025-01-03,Standard,Monthly,,,47.43,877,58.0,0,Kabir Gupta,India,Gujarat,Male,1979-04-07 04:11:37,2026-05-30,N,51,2.0
+CUST-00863,2025-03-06,Paid,2025-08-04,Basic,Monthly,2026-01-29,Switched to competitor,44.39,624,58.0,1,Rahul Khan,India,Bihar,Male,1983-02-22 08:27:40,2025-06-15,N,49,1.0
+CUST-00864,2025-01-17,Referral,2025-06-08,Standard,Monthly,,,79.07,2344,58.0,0,Arjun Gupta,India,Rajasthan,Female,1983-06-26 08:38:36,2022-05-08,N,53,1.0
+CUST-00865,2024-02-07,Referral,2024-06-28,Basic,Monthly,,,35.96,859,67.0,0,Kabir Patel,India,Maharashtra,Female,1991-12-31 03:15:41,,,,
+CUST-00866,2024-05-20,Organic,2024-10-31,Basic,Monthly,,,85.61,2150,60.0,0,Rahul Khan,India,Telangana,Male,1987-03-10 10:12:52,2024-03-09,N,72,1.0
+CUST-00867,2023-10-19,Organic,2024-08-23,Basic,Monthly,,,19.61,489,68.0,0,Aisha Gupta,India,Uttar Pradesh,Female,1982-09-04 15:24:46,,,,
+CUST-00868,2022-11-12,Referral,2023-06-22,Standard,Monthly,,,77.43,1614,67.0,0,Simran Yadav,India,West Bengal,Female,1963-05-31 12:48:05,2024-10-24,N,71,2.0
+CUST-00869,2024-12-29,Organic,2025-06-17,Standard,Monthly,2026-04-08,Not enough content,97.01,2782,82.0,1,Arjun Singh,India,Delhi,Male,2000-09-13 11:11:34,2022-03-06,N,77,1.0
+CUST-00870,2025-10-30,Organic,2026-05-23,Premium,Monthly,,,99.62,2076,55.0,0,Arjun Singh,India,Karnataka,Male,1999-12-21 17:56:49,2026-07-29,N,83,2.0
+CUST-00871,2024-11-16,Referral,2025-02-24,Standard,Monthly,,,93.36,1815,37.0,0,Rahul Verma,India,Uttar Pradesh,Male,1968-04-19 13:17:29,,,,
+CUST-00872,2025-03-30,Paid,2025-11-02,Premium,Annual,,,88.75,1244,32.0,0,Aarav Patel,India,Telangana,Male,1973-03-13 20:55:12,2022-06-05,Y,40,1.0
+CUST-00873,2025-07-25,Organic,2026-05-09,Standard,Monthly,2025-11-11,Poor streaming quality,37.25,529,68.0,1,Aisha Singh,India,Gujarat,Female,2003-10-19 23:00:54,2026-01-01,N,78,1.0
+CUST-00874,2023-01-08,Organic,2023-11-30,Basic,Monthly,,,97.09,2351,35.0,0,Riya Khan,India,Rajasthan,Female,1974-06-12 23:30:15,,,,
+CUST-00875,2021-05-06,Organic,2021-09-23,Premium,Monthly,,,93.72,1440,58.0,0,Simran Gupta,India,Madhya Pradesh,Female,1996-07-19 03:56:01,2024-10-05,N,84,1.0
+CUST-00876,2022-11-09,Referral,2023-05-26,Basic,Monthly,,,59.48,1429,54.0,0,Priya Yadav,India,Uttar Pradesh,Male,1995-05-11 13:29:37,2024-08-08,N,89,1.0
+CUST-00877,2025-02-24,Paid,2025-10-30,Standard,Monthly,2026-03-08,Forgot to cancel trial,47.97,1389,46.0,1,Vivaan Das,India,West Bengal,Male,1998-09-25 00:19:29,,,,
+CUST-00878,2025-06-26,Organic,2025-09-11,Standard,Annual,,,22.5,397,20.0,0,Rahul Patel,India,Gujarat,Male,1960-09-19 23:43:36,,,,
+CUST-00879,2023-10-29,Organic,2024-09-20,Basic,Annual,2026-01-14,Switched to competitor,64.38,653,46.0,1,Isha Joshi,India,West Bengal,Female,1981-09-24 01:45:18,,,,
+CUST-00880,2025-04-12,Organic,2025-05-27,Standard,Monthly,,,73.94,1676,84.0,0,Aarav Rao,India,Maharashtra,Female,1985-06-12 17:49:33,,,,
+CUST-00881,2021-05-30,Organic,2021-10-06,Basic,Monthly,,,48.14,395,58.0,0,Isha Das,India,Haryana,Male,1997-09-03 05:52:18,2026-02-19,N,98,1.0
+CUST-00882,2024-07-16,Organic,2025-05-31,Basic,Annual,,,48.31,1223,49.0,0,Neha Joshi,India,Karnataka,Female,1970-02-06 08:12:51,,,,
+CUST-00883,2024-09-24,Paid,2025-03-01,Basic,Monthly,,,62.87,1230,53.0,0,Karan Rao,India,Madhya Pradesh,Male,1973-10-21 03:19:55,2023-09-19,N,71,2.0
+CUST-00884,2023-10-17,Organic,2024-01-09,Basic,Monthly,2025-11-20,Poor streaming quality,15.41,289,45.0,1,Pooja Rao,India,Madhya Pradesh,Male,1968-02-04 20:19:57,2026-05-08,N,72,2.0
+CUST-00885,2024-12-09,Organic,2025-10-05,Basic,Annual,,,96.32,1977,51.0,0,Priya Yadav,India,Rajasthan,Male,1994-04-15 09:07:34,2025-03-13,Y,45,1.0
+CUST-00886,2023-09-14,Paid,2024-06-04,Standard,Monthly,,,38.21,740,37.0,0,Rahul Patel,India,Maharashtra,Female,2004-12-12 11:14:31,,,,
+CUST-00887,2023-11-17,Paid,2024-07-15,Standard,Monthly,,,25.25,382,42.0,0,Sneha Sharma,India,Delhi,Female,1966-04-27 10:31:52,2024-05-07,N,51,1.0
+CUST-00888,2024-04-27,Organic,2025-03-20,Standard,Monthly,2025-02-19,Poor streaming quality,13.47,191,49.0,1,Aisha Sharma,India,Tamil Nadu,Female,1970-06-28 11:38:42,,,,
+CUST-00889,2025-05-13,Organic,2025-11-10,Standard,Monthly,,,87.54,1500,56.0,0,Ananya Patel,India,Telangana,Male,1973-10-25 16:55:37,,,,
+CUST-00890,2022-05-15,Organic,2022-11-19,Basic,Monthly,2024-04-23,Poor streaming quality,88.09,2439,97.0,1,Neha Patel,India,Haryana,Male,2000-01-03 02:24:22,,,,
+CUST-00891,2022-08-26,Organic,2022-11-03,Basic,Monthly,2024-08-07,Customer service issue,21.28,234,87.0,1,Neha Khan,India,Karnataka,Female,1980-01-22 01:29:21,2024-03-11,N,74,2.0
+CUST-00892,2023-04-21,Paid,2023-10-26,Standard,Monthly,2023-05-27,Switched to competitor,26.23,397,89.0,1,Neha Mehta,Nepal,Bihar,Male,1972-09-07 21:16:11,,,,
+CUST-00893,2022-02-10,Organic,2022-07-16,Premium,Monthly,2023-07-09,Forgot to cancel trial,51.96,636,91.0,1,Sneha Mehta,India,Maharashtra,Male,1974-07-03 15:31:30,,,,
+CUST-00894,2022-11-02,Referral,2023-02-23,Standard,Monthly,2024-10-26,Switched to competitor,29.15,507,34.0,1,Isha Rao,India,Madhya Pradesh,Female,1986-11-30 16:32:11,,,,
+CUST-00895,2022-12-05,Paid,2023-11-13,Basic,Annual,,,77.01,842,23.0,0,Nisha Verma,India,Rajasthan,Female,1977-06-01 00:19:09,2025-01-21,N,84,1.0
+CUST-00896,2022-09-23,Organic,2023-03-06,Standard,Monthly,2026-06-18,Forgot to cancel trial,18.04,446,38.0,1,Aisha Gupta,India,Madhya Pradesh,Female,1966-04-26 18:38:36,2025-09-22,N,68,1.0
+CUST-00897,2023-04-03,Organic,2023-09-30,Premium,Annual,,,60.81,625,34.0,0,Arjun Yadav,India,Madhya Pradesh,Female,1996-11-26 05:47:52,2023-10-31,N,74,1.0
+CUST-00898,2023-10-11,Organic,2024-08-25,Standard,Monthly,,,46.29,1048,37.0,0,Vivaan Rao,Nepal,Haryana,Female,1978-12-31 19:49:57,,,,
+CUST-00899,2024-10-28,Organic,2025-10-15,Basic,Monthly,,,53.44,742,48.0,0,Sneha Das,India,Gujarat,Female,1971-07-20 17:23:56,2026-07-04,N,53,2.0
+CUST-00900,2022-09-01,Paid,2022-11-09,Basic,Monthly,,,49.94,918,52.0,0,Aisha Rao,India,Rajasthan,Male,1992-10-11 12:56:03,,,,
+CUST-00901,2025-08-24,Organic,2026-07-02,Standard,Monthly,,,26.31,326,53.0,0,Aditya Rao,India,West Bengal,Male,1993-07-15 10:35:32,2026-02-27,N,73,3.0
+CUST-00902,2023-08-21,Referral,2024-01-11,Premium,Monthly,2026-03-14,Too expensive,32.15,774,43.0,1,Aditya Singh,India,Maharashtra,Male,1966-12-23 04:18:48,,,,
+CUST-00903,2024-12-17,Paid,2025-05-19,Standard,Annual,,,18.63,538,6.0,0,Aditya Khan,India,Maharashtra,Male,1963-04-26 12:45:27,2022-03-06,N,44,1.0
+CUST-00904,2021-08-19,Referral,2021-12-15,Basic,Annual,,,23.02,296,33.0,0,Sneha Singh,India,West Bengal,Female,1962-01-16 10:12:56,,,,
+CUST-00905,2021-12-16,Referral,2022-04-25,Standard,Annual,,, ,2841,51.0,0,Pooja Joshi,India,Tamil Nadu,Female,1994-06-16 16:30:40,,,,
+CUST-00906,2023-06-30,Paid,2024-02-13,Premium,Monthly,,,37.33,566,47.0,0,Isha Das,India,West Bengal,Female,1988-02-27 16:30:09,,,,
+CUST-00907,2023-01-05,Referral,2023-06-20,Standard,Monthly,,,39.7,805,35.0,0,Karan Khan,India,Tamil Nadu,Female,1995-08-22 16:39:23,,,,
+CUST-00908,2023-09-23,Refferal,2024-05-29,Premium,Monthly,,,24.05,564,15.0,0,Nisha Mehta,India,Karnataka,Female,1988-03-09 14:51:48,,,,
+CUST-00909,2021-11-14,Organic,2022-07-27,Basic,Monthly,,,78.69,974,77.0,0,Isha Singh,India,Gujarat,Male,1978-01-28 07:42:20,2023-10-15,N,62,1.0
+CUST-00910,2023-08-09,Organic,2023-11-13,Basic,Annual,,,93.39,1661,30.0,0,Arjun Gupta,India,Bihar,Male,1986-07-12 23:02:48,,,,
+CUST-00911,2024-10-10,Organic,2024-11-21,Standard,Annual,,,81.7,776,16.0,0,Kabir Gupta,India,Rajasthan,Male,1992-07-05 15:29:31,,,,
+CUST-00912,2025-01-02,Organic,2025-10-08,Standard,Monthly,,,66.29,1547,21.0,0,Sneha Sharma,India,Uttar Pradesh,Female,1977-12-12 09:56:50,,,,
+CUST-00913,2022-05-14,Paid,2022-08-11,Premium,Annual,,,83.74,1437,11.0,0,Isha Das,India,Uttar Pradesh,Female,2001-03-07 05:09:18,2026-08-16,N,51,2.0
+CUST-00914,2022-11-23,Organic,2023-02-26,Standard,Annual,,,48.16,1330,11.0,0,Sneha Khan,India,Haryana,Male,2000-06-24 22:16:12,,,,
+CUST-00915,2023-11-21,Paid,2024-07-08,Basic,Monthly,,,87.77,1231,59.0,0,Vivaan Rao,India,Bihar,Male,1996-01-12 12:26:32,,,,
+CUST-00916,2023-11-06,Referral,2024-03-01,Basic,Annual,2024-06-12,Customer service issue,82.46,2335,41.0,1,Aarav Mishra,India,Delhi,Male,2004-08-25 21:28:56,2026-02-28,N,59,1.0
+CUST-00917,2025-05-09,Organic,2025-09-17,Standard,Monthly,2026-08-26,Not enough content,13.14,146,68.0,1,Aisha Gupta,India,Delhi,Female,1977-07-27 09:05:31,,,,
+CUST-00918,2023-02-23,Paid,2023-11-24,Basic,Monthly,,,55.43,1184,51.0,0,Sneha Gupta,India,Uttar Pradesh,Male,1965-02-18 10:42:05,,,,
+CUST-00919,2024-09-08,Organic,2025-02-20,Standard,Monthly,2026-04-29,Customer service issue,36.01,532,98.0,1,Kabir Yadav,India,Haryana,Male,1981-10-15 12:47:58,,,,
+CUST-00920,2025-11-09,Referral,2026-11-08,Basic,Monthly,,,20.49,246,29.0,0,Nisha Singh,India,Maharashtra,Female,1993-07-25 10:38:46,,,,
+CUST-00921,2022-08-22,Paid,2023-01-28,Basic,Monthly,,,86.61,872,65.0,0,Simran Rao,India,Tamil Nadu,Female,1995-01-26 12:29:40,2023-05-05,N,100,1.0
+CUST-00922,2025-07-10,Organic,2026-03-08,Standard,Annual,,,13.68,307,28.0,0,Sneha Verma,India,Karnataka,Male,1977-06-25 17:01:18,2026-03-03,N,58,3.0
+CUST-00923,2022-10-31,Paid,2023-08-18,Basic,Monthly,,,76.51,1005,48.0,0,Rohan Mishra,India,Rajasthan,Female,1973-03-02 02:01:56,2025-09-26,Y,26,1.0
+CUST-00924,2022-11-03,Organic,2023-08-22,Standard,Monthly,,,98.96,2039,56.0,0,Nisha Yadav,India,Delhi,Female,1980-01-17 18:57:28,,,,
+CUST-00925,2024-08-04,Referral,2024-11-09,Standard,Monthly,,,54.93,1623,59.0,0,Karan Gupta,India,Tamil Nadu,Female,1996-03-04 14:48:04,2025-12-17,N,91,3.0
+CUST-00926,2024-06-01,Paid,2025-05-19,Standard,Monthly,2025-08-03,Too expensive,45.29,677,66.0,1,Nisha Singh,India,Uttar Pradesh,Male,1962-09-22 23:06:51,2025-10-10,Y,77,1.0
+CUST-00927,2024-01-08,Organic,2024-10-07,Standard,Annual,,,65.7,576,46.0,0,Rahul Das,India,Rajasthan,Male,1974-10-06 04:15:18,,,,
+CUST-00928,2022-04-10,Paid,2022-09-28,Standard,Monthly,2022-10-27,Too expensive,83,925,40.0,1,Ananya Singh,India,Delhi,Male,1970-05-06 07:25:40,2025-05-25,N,75,2.0
+CUST-00929,2021-07-13,Referral,2022-02-01,Premium,Annual,,,33.89,360,12.0,0,Aarav Patel,India,Delhi,Female,1996-04-08 06:16:08,,,,
+CUST-00930,2025-12-30,Referral,2026-05-24,Basic,Annual,,,34.8,633,55.0,0,Nisha Patel,India,Karnataka,Female,1981-02-18 07:07:37,,,,
+CUST-00931,2025-10-21,Paid,2026-04-22,Basic,Monthly,,,65.81,1605,69.0,0,Aisha Singh,India,Telangana,Male,1963-11-27 15:39:00,2024-10-14,N,75,1.0
+CUST-00932,2025-11-15,Referral,2026-09-01,Standard,Monthly,,,94.76,1376,63.0,0,Sneha Yadav,India,Rajasthan,Male,1971-10-12 17:30:49,2024-12-27,Y,37,3.0
+CUST-00933,2023-10-26,Organic,2024-06-29,Standard,Monthly,,,38.95,437,65.0,0,Ananya Yadav,India,Gujarat,Male,1961-12-30 17:08:07,2024-09-16,N,61,1.0
+CUST-00934,2025-11-11,Referral,2026-01-07,Standard,Annual,,,45.77,1011,1.0,0,Ananya Khan,India,Rajasthan,Female,1981-05-26 05:44:02,2022-02-22,N,73,1.0
+CUST-00935,2023-08-09,Referral,2024-03-30,Standard,Annual,,,99.41,1454,45.0,0,Sneha Rao,India,Haryana,Female,2004-11-22 19:02:51,2025-03-09,Y,58,1.0
+CUST-00936,2021-06-01,Organic,2022-04-29,Standard,Monthly,,,28.32,585,63.0,0,Riya Gupta,India,Rajasthan,Female,1985-07-11 00:21:01,,,,
+CUST-00937,2022-02-03,Organic,2022-03-21,Basic,Monthly,2026-08-10,Switched to competitor,19.69,562,63.0,1,Aisha Sharma,India,Rajasthan,Male,1999-02-15 09:32:04,,,,
+CUST-00938,2022-07-02,Organic,2022-08-31,Standard,Annual,,,64.3,927,64.0,0,Ananya Mehta,India,Delhi,Male,1993-06-01 05:59:02,2026-01-21,N,89,3.0
+CUST-00939,2023-01-27,Organic,2023-10-28,Basic,Monthly,2026-02-11,Forgot to cancel trial,15.1,291,76.0,1,Rahul Das,India,Delhi,Female,1999-09-23 11:33:27,,,,
+CUST-00940,2026-02-28,Organic,2026-12-28,Standard,Annual,,,28.69,739,1.0,0,Riya Sharma,India,Maharashtra,Female,1973-12-29 20:30:29,2022-10-08,N,77,1.0
+CUST-00941,2022-10-30,Organic,2023-03-11,Standard,Annual,,,67.12,1558,31.0,0,Arjun Gupta,India,Bihar,Male,2002-10-22 05:41:35,2025-06-11,Y,40,1.0
+CUST-00942,2024-05-14,Paid,2024-11-14,Standard,Monthly,2026-01-16,Not enough content,70.37,1726,62.0,1,Simran Mehta,India,Uttar Pradesh,Male,1970-09-27 07:52:54,,,,
+CUST-00943,2022-06-28,Organic,2023-01-20,Basic,Monthly,,,57.4,1435,72.0,0,Sneha Yadav,India,Karnataka,Male,1979-09-22 04:00:16,2026-08-06,Y,35,2.0
+CUST-00944,2024-07-15,Organic,2025-07-09,Premium,Monthly,2024-09-20,Not enough content,46.38,922,73.0,1,Sneha Verma,India,Karnataka,Female,1990-08-28 10:00:24,,,,
+CUST-00945,2024-02-13,Paid,2024-04-12,Standard,Monthly,2025-07-23,Switched to competitor,63.12,1249,56.0,1,Aditya Khan,India,Delhi,Female,1972-11-27 10:18:00,2025-06-22,N,66,1.0
+CUST-00946,2021-10-29,Organic,2022-06-13,Standard,Annual,2023-10-25,Too expensive,68.96,1642,66.0,1,Rahul Mishra,India,Tamil Nadu,Female,1971-11-25 14:33:38,2024-01-01,N,71,1.0
+CUST-00947,2023-07-17,Paid,2023-08-29,Premium,Annual,2025-08-26,Poor streaming quality,82.89,1935,65.0,1,Aditya Khan,India,Bihar,Male,1965-11-07 02:10:46,2024-02-12,N,48,1.0
+CUST-00948,2021-07-31,Referral,2022-01-27,Standard,Annual,,,81.96,1864,21.0,0,Kabir Gupta,India,Haryana,Male,1960-03-10 01:35:47,,,,
+CUST-00949,2025-11-20,Refferal,2026-05-27,Standard,Monthly,,,70.83,1162,53.0,0,Arjun Gupta,India,Rajasthan,Male,1982-07-21 20:57:34,,,,
+CUST-00950,2024-11-14,Paid,2025-08-04,Basic,Monthly,,,90.79,2381,71.0,0,Ananya Khan,India,Haryana,Male,1969-11-25 17:08:26,,,,
+CUST-00951,2026-03-05,Organic,2026-05-11,Basic,Annual,,,85.9,1134,36.0,0,Karan Patel,India,Uttar Pradesh,Male,1979-10-22 11:08:06,,,,
+CUST-00952,2025-10-24,Organic,2026-01-20,Basic,Monthly,,,24.58,281,50.0,0,Sneha Rao,India,West Bengal,Female,2002-02-05 17:07:59,2022-09-06,N,92,1.0
+CUST-00953,2022-03-17,Refferal,2022-09-29,Basic,Monthly,,,96.22,1500,64.0,0,Priya Joshi,India,Tamil Nadu,Male,1994-10-02 17:09:55,2025-09-01,N,52,2.0
+CUST-00954,2024-11-20,Paid,2025-10-03,Standard,Monthly,,,90.57,1230,39.0,0,Sneha Mishra,India,West Bengal,Female,1960-03-06 19:06:12,,,,
+CUST-00955,2021-07-20,Referral,2022-05-20,Basic,Monthly,2023-05-11,Forgot to cancel trial,40.91,924,40.0,1,Aditya Das,India,Haryana,Female,1982-07-11 19:09:40,,,,
+CUST-00956,2026-04-12,Paid,2026-11-16,Standard,Annual,,,14.75,193,29.0,0,Aditya Khan,India,Delhi,Female,1966-06-11 13:57:28,,,,
+CUST-00957,2025-04-26,Organic,2025-07-02,Basic,Monthly,,,65.54,1471,25.0,0,Isha Khan,India,Uttar Pradesh,Female,1971-02-12 00:09:36,,,,
+CUST-00958,2024-09-27,Paid,2025-01-08,Basic,Annual,2026-05-13,Forgot to cancel trial,51.13,986,36.0,1,Kabir Das,India,Tamil Nadu,Male,1971-02-03 01:51:03,,,,
+CUST-00959,2026-06-20,Referral,2026-07-20,Premium,Monthly,,,78.2,888,28.0,0,Vivaan Gupta,India,Uttar Pradesh,Female,1987-07-24 16:14:06,2024-05-02,N,56,3.0
+CUST-00960,2025-08-27,Referral,2026-06-28,Standard,Monthly,,,58.63,802,22.0,0,Nisha Mishra,India,Tamil Nadu,Male,1968-12-14 01:15:36,,,,
+CUST-00961,2025-09-30,Organic,2025-12-04,Premium,Monthly,,,19.64,383,53.0,0,Vivaan Yadav,India,Madhya Pradesh,Female,1971-05-02 16:10:26,,,,
+CUST-00962,2021-07-20,Paid,2022-05-16,Standard,Annual,,,34.28,827,22.0,0,Nisha Verma,India,Telangana,Male,1970-02-27 21:27:54,2026-02-25,N,79,2.0
+CUST-00963,2021-02-17,Organic,2022-01-08,Basic,Monthly,2022-11-12,Poor streaming quality,89.77,1505,77.0,1,Karan Patel,India,Gujarat,Male,1976-01-22 18:33:41,2025-05-07,N,75,2.0
+CUST-00964,2026-04-13,Refferal,2026-06-03,Standard,Monthly,,,16.27,214,27.0,0,Aditya Gupta,India,Telangana,Female,1989-07-09 19:09:44,2024-09-18,N,90,3.0
+CUST-00965,2022-05-20,Organic,2022-12-29,Standard,Monthly,,,77.08,1117,45.0,0,Arjun Gupta,India,Karnataka,Female,1977-12-30 20:30:47,2022-01-06,Y,43,1.0
+CUST-00966,2023-05-06,Referral,2023-09-22,Basic,Annual,2024-10-19,Forgot to cancel trial,38.39,387,57.0,1,Karan Patel,India,Gujarat,Female,1974-09-26 23:43:27,2024-09-19,Y,52,1.0
+CUST-00967,2021-03-28,Organic,2021-09-07,Premium,Annual,,,52.37,448,24.0,0,Kabir Singh,India,Maharashtra,Female,1983-04-17 07:34:02,,,,
+CUST-00968,2024-06-04,Paid,2024-10-07,Standard,Monthly,,,59.19,1741,59.0,0,Arjun Yadav,India,Tamil Nadu,Male,1987-09-04 12:58:39,,,,
+CUST-00969,2025-07-06,Paid,2026-05-11,Standard,Annual,,,34.75,352,39.0,0,Arjun Rao,India,Madhya Pradesh,Female,1960-09-09 10:34:13,2023-12-15,N,79,1.0
+CUST-00970,2025-08-17,Organic,2026-01-31,Standard,Monthly,,,69.71,749,43.0,0,Priya Yadav,India,Tamil Nadu,Male,2000-01-23 06:42:19,,,,
+CUST-00971,2024-03-12,Referral,2024-06-15,Standard,Monthly,,,73.32,1991,27.0,0,Isha Singh,India,Tamil Nadu,Male,2001-03-28 10:56:26,2024-03-20,Y,36,1.0
+CUST-00972,2024-08-20,Referral,2025-07-18,Basic,Monthly,,,20.39,461,44.0,0,Ananya Singh,India,Delhi,Male,1987-02-11 14:57:06,2023-10-11,Y,55,2.0
+CUST-00973,2023-10-29,Referral,2024-10-25,Premium,Annual,2024-09-14,Too expensive,45.52,801,42.0,1,Aditya Singh,India,Uttar Pradesh,Male,1985-11-09 04:01:05,2025-10-11,N,89,2.0
+CUST-00974,2023-06-15,Organic,2024-01-30,Standard,Monthly,2024-07-03,Customer service issue,77.75,1732,61.0,1,Kabir Verma,India,Haryana,Male,1991-04-03 08:10:58,,,,
+CUST-00975,2024-01-18,Referral,2024-02-16,Basic,Monthly,2026-04-24,Too expensive,75.77,2165,65.0,1,Aarav Das,India,Gujarat,Female,1979-11-03 01:21:00,,,,
+CUST-00976,2026-02-22,Paid,2026-11-21,Basic,Monthly,,,60.37,615,56.0,0,Priya Khan,India,Maharashtra,Male,1976-06-12 09:53:34,2025-03-27,Y,47,2.0
+CUST-00977,2022-05-22,Paid,2023-01-14,Standard,Monthly,2026-07-29,Poor streaming quality,80.65,1078,99.0,1,Simran Gupta,Nepal,Haryana,Male,1975-11-14 19:47:27,2026-08-20,N,65,3.0
+CUST-00978,2023-08-02,Paid,2024-03-08,Premium,Monthly,,,22.36,602,40.0,0,Karan Rao,Nepal,Haryana,Female,1967-03-10 11:04:29,,,,
+CUST-00979,2024-04-22,Paid,2025-01-31,Premium,Annual,,,23.27,586,25.0,0,Isha Khan,India,Gujarat,Male,1997-11-07 10:45:00,2024-04-28,N,71,1.0
+CUST-00010,2022-08-21,Referral,2023-06-22,Standard,Annual,2022-11-23,Switched to competitor,81.59,775,39.0,1,Priya Mehta,India,Karnataka,Male,1984-04-16 00:28:05,2024-09-08,Y,47,1.0
